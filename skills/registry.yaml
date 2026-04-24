@@ -5,6 +5,7 @@ skills:
     submitted_by: liuyingxuvka
     status: approved
     source_repo: https://github.com/liuyingxuvka/khaos-org-kb-sandbox
+    content_hash: sha256:f2a9658c7d15b5d9c287ef10d75ebc675ffcb026e3d0ad62cb1afb8a9c10c82a
     description: Demo registry entry for testing organization Skill discovery.
   - id: org.kb-maintenance-review
     version: 0.1.0
