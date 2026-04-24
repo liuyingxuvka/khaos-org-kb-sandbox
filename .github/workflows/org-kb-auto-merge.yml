@@ -20,20 +20,21 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.workflow_run.pull_requests[0].number }}
+          REPO: ${{ github.repository }}
         shell: bash
         run: |
           if [ -z "$PR_NUMBER" ] || [ "$PR_NUMBER" = "null" ]; then
             echo "No pull request found for completed workflow."
             exit 0
           fi
-          labels="$(gh pr view "$PR_NUMBER" --json labels --jq '.labels[].name')"
+          labels="$(gh pr view "$PR_NUMBER" -R "$REPO" --json labels --jq '.labels[].name')"
           if ! printf '%s\n' "$labels" | grep -qx 'org-kb:auto-merge'; then
             echo "PR #$PR_NUMBER does not have org-kb:auto-merge label."
             exit 0
           fi
-          is_draft="$(gh pr view "$PR_NUMBER" --json isDraft --jq '.isDraft')"
+          is_draft="$(gh pr view "$PR_NUMBER" -R "$REPO" --json isDraft --jq '.isDraft')"
           if [ "$is_draft" != "false" ]; then
             echo "PR #$PR_NUMBER is draft; not merging."
             exit 0
           fi
-          gh pr merge "$PR_NUMBER" --squash --delete-branch
+          gh pr merge "$PR_NUMBER" -R "$REPO" --squash --delete-branch
