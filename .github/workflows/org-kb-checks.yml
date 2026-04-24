@@ -28,9 +28,10 @@ jobs:
           git diff --name-only "origin/${{ github.base_ref }}...HEAD" > changed-files.txt
           cat changed-files.txt
 
+      - name: Install check dependencies
+        shell: bash
+        run: python -m pip install pyyaml
+
       - name: Validate organization KB
-        uses: liuyingxuvka/Khaos-Brain/.github/actions/org-kb-check@main
-        with:
-          org-root: "."
-          changed-files-file: changed-files.txt
-          enforce-low-risk: "true"
+        shell: bash
+        run: python .github/scripts/org_kb_check.py --org-root . --changed-files-file changed-files.txt --enforce-low-risk
