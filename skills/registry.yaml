@@ -1,0 +1,15 @@
+skills:
+  - id: org.github-release
+    version: 0.1.0
+    owner: sandbox-maintainers
+    submitted_by: liuyingxuvka
+    status: approved
+    source_repo: https://github.com/liuyingxuvka/khaos-org-kb-sandbox
+    description: Demo registry entry for testing organization Skill discovery.
+  - id: org.kb-maintenance-review
+    version: 0.1.0
+    owner: sandbox-maintainers
+    submitted_by: liuyingxuvka
+    status: candidate
+    source_repo: https://github.com/liuyingxuvka/khaos-org-kb-sandbox
+    description: Demo candidate Skill for testing card-led Skill proposal flows.

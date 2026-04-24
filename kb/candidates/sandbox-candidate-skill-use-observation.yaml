@@ -1,0 +1,38 @@
+id: sandbox-candidate-skill-use-observation
+title: Record meaningful Skill-use evidence before sharing a Skill
+type: model
+scope: public
+domain_path:
+  - codex
+  - workflow
+  - skills
+cross_index:
+  - codex/skill-use/organization-sharing
+  - product/architecture/organization-kb
+tags:
+  - skills
+  - organization-kb
+  - evidence
+  - sandbox
+trigger_keywords:
+  - skill
+  - registry
+  - organization
+  - evidence
+if:
+  notes: A local Skill appears useful enough to share with an organization, but there is no card or observation explaining when it helps.
+action:
+  description: Propose the Skill directly to the organization registry without first recording task-conditioned evidence.
+predict:
+  expected_result: Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card.
+  alternatives:
+    - when: A Skill-use observation or card explains the scenario, action, observed result, and fallback first
+      result: The Skill candidate is easier to review and can be linked to practical organization experience.
+use:
+  guidance: Treat meaningful Skill-use evidence as a prerequisite for normal organization Skill sharing.
+confidence: 0.5
+source:
+  - origin: sanitized organization-mode planning discussion
+    date: 2026-04-24
+status: candidate
+updated_at: 2026-04-24

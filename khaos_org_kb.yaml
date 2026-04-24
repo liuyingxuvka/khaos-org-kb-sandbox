@@ -1,0 +1,16 @@
+kind: khaos-organization-kb
+schema_version: 1
+organization_id: sandbox
+name: Khaos Brain Organization KB Sandbox
+description: Private sandbox repository for testing Khaos Brain organization mode.
+kb:
+  trusted_path: kb/trusted
+  candidates_path: kb/candidates
+  imports_path: kb/imports
+skills:
+  registry_path: skills/registry.yaml
+  candidates_path: skills/candidates
+policies:
+  sharing_policy: docs/sharing-policy.md
+  privacy_policy: docs/privacy-policy.md
+  maintainer_policy: docs/maintainer-policy.md

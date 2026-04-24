@@ -1,0 +1,42 @@
+id: model-001
+title: Check release notes before deep debugging for version-change failures
+type: heuristic
+scope: public
+domain_path:
+  - engineering
+  - debugging
+  - version-change
+cross_index:
+  - engineering/integration/breaking-change
+  - troubleshooting/dependency/regression
+  - repository/github-publishing/release-hygiene
+tags:
+  - debugging
+  - release-notes
+  - dependency
+  - version
+trigger_keywords:
+  - upgrade
+  - version
+  - regression
+  - breaking
+  - dependency
+if:
+  notes: Use this when behavior changed after an upgrade or when an integration suddenly fails after a version shift.
+action:
+  description: Start deep root-cause analysis immediately without checking dependency version or changelog.
+predict:
+  expected_result: Investigation time will likely increase and obvious causes may be missed.
+  alternatives:
+    - when: The changelog and release notes are checked first
+      result: The root cause is often identified faster, especially for breaking changes and compatibility regressions.
+use:
+  guidance: Check the dependency version, release notes, and changelog before doing deep debugging.
+confidence: 0.88
+source:
+  - origin: engineering practice
+    date: 2026-04-19
+status: trusted
+updated_at: 2026-04-24
+related_cards:
+  - model-004
