@@ -1,0 +1,80 @@
+id: cand-2026-04-20-codex-runtime-kb-postflight
+title: KB postflight is more likely to be skipped when the done condition stays implicit
+  in this Codex runtime
+type: model
+scope: public
+domain_path:
+- codex
+- runtime-behavior
+- prompt-following
+cross_index:
+- codex/workflow/postflight
+- prompting/done-condition
+- system/knowledge-library/retrieval
+related_cards:
+- model-004
+tags:
+- codex
+- runtime
+- prompt-following
+- kb
+- postflight
+- done-condition
+trigger_keywords:
+- codex
+- runtime
+- postflight
+- done
+- kb
+- observation
+- feedback
+if:
+  notes: When the active Codex runtime is handling a non-trivial repository task that
+    has both a main deliverable and KB bookkeeping work such as postflight observation,
+    recorder steps, or structured write-back.
+action:
+  description: Leave the KB postflight requirement implicit instead of stating it
+    as an explicit completion condition.
+predict:
+  expected_result: The main task outcome is still likely to be completed, but KB write-back,
+    observation recording, or postflight checking becomes more likely to be skipped
+    or under-applied.
+  alternatives:
+  - when: KB postflight is written as an explicit done gate
+    result: KB bookkeeping is more likely to be completed before the task is closed.
+use:
+  guidance: When KB write-back matters, state it explicitly as part of done, then
+    verify whether an observation, miss, route gap, or card weakness should be recorded
+    before finalizing.
+confidence: 0.64
+source:
+- origin: Repeated observations from Codex task threads in this repository while tightening
+    KB preflight and postflight behavior.
+  date: '2026-04-20'
+status: candidate
+updated_at: '2026-04-24'
+i18n:
+  zh-CN:
+    title: 当完成条件保持隐含时，此 Codex 运行时更容易跳过 KB 事后记录
+    if:
+      notes: 当当前 Codex 运行时处理一个非平凡仓库任务，并且任务同时包含主要交付物与 KB 记录工作，例如事后观察、记录器步骤或结构化写回时适用。
+    action:
+      description: 不把 KB 事后记录要求明确写成完成条件，而是让它保持隐含。
+    predict:
+      expected_result: 主要任务结果仍然可能完成，但 KB 写回、观察记录或事后检查更容易被跳过或执行不足。
+      alternatives:
+      - when: KB 事后记录被写成明确的完成门槛
+        result: KB 记录工作更可能在任务关闭前完成。
+    use:
+      guidance: 当 KB 写回很重要时，把它明确写入完成条件，然后在最终结束前检查是否应该记录观察、遗漏、路线缺口或卡片弱点。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-20-codex-runtime-kb-postflight.yaml
+  created_at: '2026-04-25T08:20:23Z'
+  content_hash: 5138cabed7a12212e076277e98aa98a65e87be2497215c9c04f4241402e23d62
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-20-codex-runtime-kb-postflight
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
