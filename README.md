@@ -9,5 +9,10 @@ It intentionally contains only organization-shareable knowledge:
 - sanitized candidate cards;
 - demo Skill registry records.
 
+Knowledge exchange uses the current `kb/main` / `kb/imports` layout:
+
+- `kb/imports` is the incoming lane for uploaded proposals.
+- `kb/main` is the reviewed exchange surface that local machines read from.
+
 It must not contain private preference cards, credentials, local machine paths,
 customer secrets, or raw unsanitized observations.

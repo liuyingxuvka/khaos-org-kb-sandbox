@@ -4,8 +4,7 @@ organization_id: sandbox
 name: Khaos Brain Organization KB Sandbox
 description: Private sandbox repository for testing Khaos Brain organization mode.
 kb:
-  trusted_path: kb/trusted
-  candidates_path: kb/candidates
+  main_path: kb/main
   imports_path: kb/imports
 skills:
   registry_path: skills/registry.yaml

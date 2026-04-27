@@ -9,7 +9,8 @@ from typing import Any
 import yaml
 
 
-LOW_RISK_PREFIXES = ("kb/candidates/", "kb/imports/", "skills/candidates/")
+LOW_RISK_PREFIXES = ("kb/imports/", "kb/main/", "skills/candidates/")
+LOW_RISK_EXACT_PATHS = {"maintenance/cleanup_audit.jsonl"}
 SKILL_REVIEW_STATES = {"candidate", "approved", "rejected"}
 SECRET_PATTERNS = (
     re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
@@ -70,9 +71,12 @@ def check_manifest(root: Path) -> list[str]:
         errors.append("schema_version must be 1")
     if not str(manifest.get("organization_id") or "").strip():
         errors.append("organization_id is required")
-    for relative in ("kb/trusted", "kb/candidates", "kb/imports", "skills/candidates"):
+    for relative in ("kb/main", "kb/imports", "skills/candidates"):
         if not (root / relative).exists():
             errors.append(f"required path does not exist: {relative}")
+    for relative in ("kb/trusted", "kb/candidates"):
+        if (root / relative).exists():
+            errors.append(f"legacy path should be removed after main/imports migration: {relative}")
     if not (root / "skills" / "registry.yaml").exists():
         errors.append("skills registry does not exist: skills/registry.yaml")
     return errors
@@ -81,7 +85,11 @@ def check_manifest(root: Path) -> list[str]:
 def check_paths(changed_files: list[str], enforce_low_risk: bool) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     blockers: list[str] = []
-    outside = [path for path in changed_files if not path.startswith(LOW_RISK_PREFIXES)]
+    outside = [
+        path
+        for path in changed_files
+        if not path.startswith(LOW_RISK_PREFIXES) and path not in LOW_RISK_EXACT_PATHS
+    ]
     if outside:
         blockers.append("changed files are not all low-risk paths")
         if enforce_low_risk:
