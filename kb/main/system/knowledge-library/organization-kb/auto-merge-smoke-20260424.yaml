@@ -2,29 +2,38 @@ id: auto-merge-smoke-20260424
 title: Organization auto-merge smoke test candidate
 type: model
 scope: public
-status: candidate
-confidence: 0.55
+status: rejected
+confidence: 0.25
 domain_path:
-  - system
-  - knowledge-library
-  - organization-kb
+- system
+- knowledge-library
+- organization-kb
 tags:
-  - organization-kb
-  - auto-merge
-  - smoke-test
+- organization-kb
+- auto-merge
+- smoke-test
 trigger_keywords:
-  - organization auto merge
-  - GitHub Actions check
+- organization auto merge
+- GitHub Actions check
 if:
-  notes: An organization KB repository uses GitHub Actions to check low-risk candidate PRs.
+  notes: An organization KB repository uses GitHub Actions to check low-risk candidate
+    PRs.
 action:
   description: Submit a low-risk candidate-only PR with the org-kb:auto-merge label.
 predict:
-  expected_result: The organization KB check workflow passes and the cloud merge workflow can merge the PR.
+  expected_result: The organization KB check workflow passes and the cloud merge workflow
+    can merge the PR.
 use:
-  guidance: Use this candidate only as a sandbox smoke test for the organization KB automation path.
+  guidance: Use this candidate only as a sandbox smoke test for the organization KB
+    automation path.
 organization_proposal:
   organization_id: sandbox
   source_path: smoke-test
-  created_at: 2026-04-24T16:30:00Z
+  created_at: 2026-04-24 16:30:00+00:00
   proposal_kind: smoke-test
+organization_cleanup:
+  last_action_id: status-adjust-5eabdee9c72a
+  last_action_type: status-adjust
+  last_reason: Candidate appears to be a smoke/demo/test fixture artifact rather than
+    reusable organization knowledge.
+  updated_at: '2026-04-28T13:35:30+00:00'
