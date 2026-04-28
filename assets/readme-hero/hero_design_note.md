@@ -22,15 +22,15 @@ A private organization sandbox for testing shareable Khaos Brain knowledge witho
 
 ## Visual concept
 
-A secure collaborative clean room with incoming proposal lanes, privacy review, sanitized shared knowledge surfaces, skill registry shelves, and visible boundary glass.
+A bright governance-flow diagram where proposals enter an imports lane, pass sanitization and policy review, become shared organization knowledge and skills, then feed read-only local consumers.
 
 ## Image keywords
 
-organization sandbox, proposal import lane, privacy review, shared knowledge surface, skill registry
+bright conceptual schematic, imports lane, privacy sanitization, policy review, organization knowledge, skill registry, read-only consumers
 
 ## Generation method
 
-Direct project-specific text-to-image generation. This hero is not a reused SVG, HTML, Canvas, Pillow, or card-grid template.
+Direct project-specific text-to-image generation using a bright conceptual schematic direction. This hero is not a reused SVG, HTML, Canvas, Pillow, robot-screen scene, or dark dashboard template.
 
 ## File paths
 
