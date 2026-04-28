@@ -22,20 +22,22 @@ A private organization sandbox for testing shareable Khaos Brain knowledge witho
 
 ## Visual concept
 
-An import lane, review gate, shared organization KB, and local agent consumers are separated by privacy and policy boundaries.
+A secure collaborative clean room with incoming proposal lanes, privacy review, sanitized shared knowledge surfaces, skill registry shelves, and visible boundary glass.
 
 ## Image keywords
 
-Imports, Review, Shared KB
+organization sandbox, proposal import lane, privacy review, shared knowledge surface, skill registry
+
+## Generation method
+
+Direct project-specific text-to-image generation. This hero is not a reused SVG, HTML, Canvas, Pillow, or card-grid template.
 
 ## File paths
 
 - `assets/readme-hero/hero.png`
-- `assets/readme-hero/hero.svg`
-- `assets/readme-hero/hero-background.png`
 - `assets/readme-hero/hero_prompt.md`
 - `assets/readme-hero/hero_design_note.md`
 
 ## README insertion position
 
-Updated the existing README HERO block.
+Updated the existing README HERO block after the first H1 heading.
