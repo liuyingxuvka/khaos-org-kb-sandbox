@@ -1,0 +1,56 @@
+id: cand-2026-04-27-skill-prompt-changes-nee
+title: Repository-managed skill changes need installer refresh plus repo prompt checks
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- installation
+cross_index: []
+tags:
+- install
+- skills
+- local-sync
+- validation
+trigger_keywords:
+- skill prompt change local software sync install check repository prompt
+if:
+  notes: When repository-managed KB skill prompts or automation-facing skill files
+    are changed and the user asks whether the local software is synced or ready.
+action:
+  description: Run the repository installer, then run the installer health check,
+    after normal tests; also verify whether the changed prompt is an installed outer
+    skill file or an internal repo-read prompt.
+predict:
+  expected_result: Installed outer skills and automations are refreshed, internal
+    repo-read prompts are verified in the repository, and the machine reports a healthy
+    installed state.
+  alternatives: []
+use:
+  guidance: 'Do not treat a repository diff alone as applied local behavior. For this
+    KB project,
+
+    outer maintenance skills and automations are installed under the Codex home, while
+
+    internal prompts such as local-kb-retrieve are read from the repository by those
+
+    skills. Report local synchronization only after checking both surfaces: install/check
+
+    for outer skills and direct repository verification for internal prompts.'
+confidence: 0.86
+source:
+- origin: Current review of GitHub-added CI/license files and Architect prompt action
+  date: '2026-04-27'
+status: candidate
+updated_at: '2026-04-27'
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-27-skill-prompt-changes-nee.yaml
+  created_at: '2026-04-28T11:14:22Z'
+  content_hash: b5c13745e6881d577d72b9fd23a8ae37205bc9828b72bd99ca45f7bcab4e069e
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-27-skill-prompt-changes-nee
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
