@@ -78,3 +78,11 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: accept-import-e9a3d9638094
+  last_action_type: accept-import
+  last_reason: Imported candidate is usable organization exchange material and should
+    enter main for future maintenance.
+  promoted_from: kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml
+  moved_to_main_from: kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml
+  updated_at: '2026-04-28T13:35:30+00:00'

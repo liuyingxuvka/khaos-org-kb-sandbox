@@ -37,11 +37,11 @@ use:
     skills. Report local synchronization only after checking both surfaces: install/check
 
     for outer skills and direct repository verification for internal prompts.'
-confidence: 0.86
+confidence: 0.89
 source:
 - origin: Current review of GitHub-added CI/license files and Architect prompt action
   date: '2026-04-27'
-status: candidate
+status: trusted
 updated_at: '2026-04-27'
 organization_proposal:
   organization_id: sandbox
@@ -54,3 +54,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-2da9b173d3fc
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
+  updated_at: '2026-04-28T13:35:30+00:00'
