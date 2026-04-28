@@ -1,5 +1,15 @@
 # Khaos Brain Organization KB Sandbox
 
+<!-- README HERO START -->
+<p align="center">
+  <img src="./assets/readme-hero/hero.png" alt="Khaos Brain Organization KB Sandbox concept hero image" width="100%" />
+</p>
+
+<p align="center">
+  <strong>A private organization sandbox for testing shareable Khaos Brain knowledge without private history leaks.</strong>
+</p>
+<!-- README HERO END -->
+
 This private repository is a sandbox for testing Khaos Brain organization mode.
 
 It intentionally contains only organization-shareable knowledge:
