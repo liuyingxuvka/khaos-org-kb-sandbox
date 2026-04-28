@@ -22,15 +22,19 @@ A private organization sandbox for testing shareable Khaos Brain knowledge witho
 
 ## Visual concept
 
-A bright governance-flow diagram where proposals enter an imports lane, pass sanitization and policy review, become shared organization knowledge and skills, then feed read-only local consumers.
+A bright governance clean-room where proposal packets pass through redaction, policy review, organization exchange, skill registry, read-only consumers, and an audit trail.
+
+## Material language
+
+White ceramic clean-room gates, teal polymer knowledge capsules, violet magnetic review rings, amber audit beads on a brass rail, and sparing translucent privacy membranes.
 
 ## Image keywords
 
-bright conceptual schematic, imports lane, privacy sanitization, policy review, organization knowledge, skill registry, read-only consumers
+premium workflow visual, privacy redaction, policy review, organization exchange, skill registry, read-only consumers, audit trail
 
 ## Generation method
 
-Direct project-specific text-to-image generation using a bright conceptual schematic direction. This hero is not a reused SVG, HTML, Canvas, Pillow, robot-screen scene, or dark dashboard template.
+Direct project-specific text-to-image generation using a premium art-directed product-object workflow direction. The prompt used clean-room, ceramic, polymer, magnetic, brass, and privacy-membrane materials to convey governed knowledge exchange without leaking private history.
 
 ## File paths
 
@@ -40,4 +44,4 @@ Direct project-specific text-to-image generation using a bright conceptual schem
 
 ## README insertion position
 
-Updated the existing README HERO block after the first H1 heading.
+Existing README HERO block after the first H1 heading; image file replaced without rewriting the README body.
