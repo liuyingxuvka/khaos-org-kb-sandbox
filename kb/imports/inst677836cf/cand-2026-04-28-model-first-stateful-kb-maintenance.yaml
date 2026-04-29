@@ -1,0 +1,84 @@
+id: cand-2026-04-28-model-first-stateful-kb-maintenance
+title: Stateful KB maintenance changes benefit from model-first flow checks
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- maintenance
+cross_index:
+- codex/workflow/skills
+- engineering/architecture/state-machines
+- engineering/testing/idempotency
+related_cards:
+- cand-2026-04-26-software-update-coordina
+- cand-2026-04-26-recovery-update-skill-mu
+tags:
+- model-first
+- flowguard
+- state-machine
+- maintenance-locks
+- idempotency
+trigger_keywords:
+- model-first-function-flow
+- maintenance lock
+- software update state
+- failed update retry
+- organization exchange hash
+- repeated scheduled workflow
+if:
+  notes: When changing Khaos Brain workflows that keep state across scheduled runs,
+    such as Sleep, Dream, Architect, organization contribution, organization maintenance,
+    exchange-hash dedupe, or software update coordination.
+action:
+  description: Build or update a small executable function-flow model before changing
+    production code. Explore repeated inputs and failure paths, then replay representative
+    model expectations against production functions after implementation.
+predict:
+  expected_result: State-machine defects such as failed-update retry loops, stale
+    lock recovery dependence, duplicate exchange side effects, or imports/main boundary
+    mistakes are more likely to surface before they become daily automation behavior.
+  alternatives:
+  - when: Only ordinary unit tests are used for a stateful scheduled workflow.
+    result: Happy-path behavior may pass while retry, failed-state, duplicate-input,
+      or lock-release paths remain untested.
+use:
+  guidance: Treat model-first checks as part of the design review for stateful KB
+    mechanism changes. If the formal flowguard package is unavailable, use a clearly
+    documented local executable fallback and record the skipped formal step as a limitation,
+    not as a pass.
+confidence: 0.72
+source:
+- origin: 'task: model-first-function-flow review and fix of failed update retry plus
+    maintenance lock release'
+  date: '2026-04-28'
+  evidence:
+  - .flowguard/khaos_brain_function_flow.py
+  - .flowguard/run_khaos_brain_conformance.py
+status: candidate
+updated_at: '2026-04-29'
+i18n:
+  zh-CN:
+    title: 有状态 KB 维护变更适合先做模型优先流程检查
+    if:
+      notes: 当修改会跨计划任务保留状态的 Khaos Brain 工作流时适用，例如 Sleep、Dream、Architect、组织贡献、组织维护、交换哈希去重或软件更新协调。
+    action:
+      description: 在修改生产代码前，先构建或更新一个小型可执行函数流模型。探索重复输入和失败路径，并在实现后用代表性模型预期回放生产函数。
+    predict:
+      expected_result: 失败更新重试循环、陈旧锁恢复依赖、重复交换副作用、导入与 main 边界错误等状态机缺陷，更可能在成为每日自动化行为前暴露出来。
+      alternatives:
+      - when: 只用普通单元测试覆盖有状态计划工作流。
+        result: 快乐路径可能通过，但重试、失败状态、重复输入或锁释放路径仍未被测试。
+    use:
+      guidance: 把模型优先检查作为有状态 KB 机制变更的设计审查部分。如果正式 flowguard 包不可用，可以使用清楚记录的本地可执行替代方案，并把跳过正式步骤记为限制，而不是通过。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
+  created_at: '2026-04-29T11:13:16Z'
+  content_hash: c38df55c8fc978345db5d09ae4c272a45f9aa17e8c2e62f38b32e0e6f96ead9e
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-28-model-first-stateful-kb-maintenance
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
