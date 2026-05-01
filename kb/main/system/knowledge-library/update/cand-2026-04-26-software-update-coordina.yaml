@@ -34,11 +34,11 @@ use:
   guidance: Do not let the UI perform the update directly. Do not let Architect upgrade
     while a desktop UI process is running. While status is upgrading, launchers should
     refuse to open the UI and show a short updating message.
-confidence: 0.86
+confidence: 0.89
 source:
 - origin: 'postflight: implemented Khaos Brain UI/Architect update gate'
   date: '2026-04-26'
-status: candidate
+status: trusted
 updated_at: '2026-05-01'
 related_cards:
 - cand-2026-04-26-recovery-update-skill-mu
@@ -67,3 +67,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-09ad023c8ad2
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml
+  updated_at: '2026-05-01T13:35:01+00:00'
