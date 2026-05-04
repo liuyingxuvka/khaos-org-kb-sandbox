@@ -20,7 +20,7 @@ if:
   notes: When auditing whether local FlowPilot repo changes are committed and installed
     for immediate use.
 action:
-  description: Check Git status and also compare repository skill files against C:\\Users\\liu_y\\.codex\\skills\\flowpilot;
+  description: Check Git status and also compare repository skill files against $CODEX_HOME\\skills\\flowpilot;
     search for newly added markers and compare hashes. Treat scripts/install_flowpilot.py
     --check as dependency presence only unless it verifies exact content.
 predict:
@@ -44,7 +44,7 @@ i18n:
     if:
       notes: 审计本地 FlowPilot 仓库变更是否已提交并安装、可立即使用时适用。
     action:
-      description: 检查 Git 状态，并比较仓库 Skill 文件与 C:\Users\liu_y\.codex\skills\flowpilot；搜索新标记并比较哈希。除非安装检查验证精确内容，否则只把它当作依赖存在检查。
+      description: 检查 Git 状态，并比较仓库 Skill 文件与 $CODEX_HOME\\skills\\flowpilot；搜索新标记并比较哈希。除非安装检查验证精确内容，否则只把它当作依赖存在检查。
     predict:
       expected_result: 避免把仅存在但陈旧的 Codex Skill 误报为已经安装最新 FlowPilot 变化。
     use:

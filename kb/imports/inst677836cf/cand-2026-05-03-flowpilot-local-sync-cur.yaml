@@ -18,7 +18,7 @@ tags:
 trigger_keywords:
 - FlowPilot install existing skill force sync already installed latest changes
 if:
-  notes: When local repository FlowPilot skill files have changed and C:\\Users\\<user>\\.codex\\skills\\flowpilot
+  notes: When local repository FlowPilot skill files have changed and $CODEX_HOME\\skills\\flowpilot
     already exists.
 action:
   description: Do not rely on scripts/install_flowpilot.py --check, and do not assume
