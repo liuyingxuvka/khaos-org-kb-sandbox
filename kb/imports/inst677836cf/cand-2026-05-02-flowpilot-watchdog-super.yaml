@@ -1,0 +1,60 @@
+id: cand-2026-05-02-flowpilot-watchdog-super
+title: FlowPilot watchdog supervisor runbook
+type: heuristic
+scope: public
+domain_path: []
+cross_index: []
+tags:
+- flowpilot
+- watchdog
+- supervisor
+trigger_keywords:
+- global watchdog supervisor
+- heartbeat stale
+- automation reset
+if:
+  notes: Need to revalidate FlowPilot heartbeat staleness from local .flowpilot state
+    without mutating routes.
+action:
+  description: 'Run: python scripts/flowpilot_global_supervisor.py --write-healthy-event
+    --json'
+predict:
+  expected_result: Emits per-project decision reset_required/no_reset_required and
+    writes supervisor evidence under .flowpilot/watchdog and CODEX_HOME/flowpilot/watchdog.
+  alternatives: []
+use:
+  guidance: 'Prefer the script over hand-editing watchdog JSON. If reset_required=true,
+    use the Codex app automation UI to PAUSE then ACTIVATE the route heartbeat automation;
+    a reset is not recovery proof until a newer heartbeat file appears. Note: this
+    harness may not expose an automation_update tool (tool_search(''automation_update'')
+    can return none).'
+confidence: 0.62
+source:
+- origin: FlowGuardProjectAutopilot_20260430 supervisor run 2026-05-02
+  date: '2026-05-02'
+status: candidate
+updated_at: '2026-05-03'
+i18n:
+  zh-CN:
+    title: FlowPilot 看护主管运行手册
+    if:
+      notes: 需要从本地 .flowpilot 状态重新验证 FlowPilot 心跳陈旧度且不改动路线时适用。
+    action:
+      description: 运行 python scripts/flowpilot_global_supervisor.py --write-healthy-event
+        --json。
+    predict:
+      expected_result: 输出每个项目的 reset_required 或 no_reset_required 决策，并在 .flowpilot/watchdog
+        与 CODEX_HOME/flowpilot/watchdog 下写入主管证据。
+    use:
+      guidance: 优先使用脚本而不是手工编辑看护 JSON。若 reset_required 为 true，用 Codex 应用自动化 UI 暂停再激活心跳自动化；只有出现更新的心跳文件，才算恢复已证明。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-02-flowpilot-watchdog-super.yaml
+  created_at: '2026-05-04T11:14:04Z'
+  content_hash: 7ceedd774c463a84ad7df68a21929b729ed164767ea042c5dd2cd38697474ae3
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-02-flowpilot-watchdog-super
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

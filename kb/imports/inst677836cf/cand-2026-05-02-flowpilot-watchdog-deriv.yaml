@@ -1,0 +1,60 @@
+id: cand-2026-05-02-flowpilot-watchdog-deriv
+title: 'FlowPilot watchdog: derive heartbeat automation id from state when null'
+type: heuristic
+scope: public
+domain_path:
+- flowpilot
+- watchdog
+cross_index: []
+tags:
+- flowpilot
+- watchdog
+- automation_update
+- heartbeat
+trigger_keywords:
+- heartbeat_automation_id null
+- reset_required_revalidated
+if:
+  notes: When FlowPilot watchdog/global supervisor evidence requires a Codex automation_update
+    reset but heartbeat_automation_id/route.heartbeat_automation_id is null.
+action:
+  description: Derive the heartbeat automation id from .flowpilot/state.json (heartbeat_launcher.automation_id)
+    or .flowpilot/execution_frontier.json (heartbeat_launcher.automation_id) and include
+    it in supervisor evidence + user instructions.
+predict:
+  expected_result: Reset action includes a concrete automation id to toggle (PAUSED
+    then ACTIVE).
+  alternatives: []
+use:
+  guidance: This prevents stalled recovery when watchdog output has null automation
+    id; avoids editing automation.toml directly.
+confidence: 0.72
+source:
+- origin: FlowGuardProjectAutopilot_20260430 watchdog run at 2026-05-02T10:01Z
+  date: '2026-05-02'
+status: candidate
+updated_at: '2026-05-03'
+i18n:
+  zh-CN:
+    title: FlowPilot 看护应在 automation_id 为空时从状态派生
+    if:
+      notes: 当看护或全局主管证据需要 Codex 自动化重置，但 heartbeat_automation_id 或 route.heartbeat_automation_id
+        为空时适用。
+    action:
+      description: 从 .flowpilot/state.json 或 .flowpilot/execution_frontier.json 的
+        heartbeat_launcher.automation_id 派生心跳自动化 ID，并写入主管证据与用户指令。
+    predict:
+      expected_result: 重置动作包含可切换的具体自动化 ID。
+    use:
+      guidance: 这样可避免看护输出自动化 ID 为空导致恢复停滞，也避免直接编辑 automation.toml。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-02-flowpilot-watchdog-deriv.yaml
+  created_at: '2026-05-04T11:14:04Z'
+  content_hash: eb6a828453cabf83ee34c8488eb416339b4bda5d5044e36c7be85a02040c8095
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-02-flowpilot-watchdog-deriv
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

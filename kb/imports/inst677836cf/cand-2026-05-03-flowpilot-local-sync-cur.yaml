@@ -1,0 +1,66 @@
+id: cand-2026-05-03-flowpilot-local-sync-cur
+title: FlowPilot local sync currently requires explicit reinstall when installed skill
+  already exists
+type: heuristic
+scope: public
+domain_path:
+- codex
+- skills
+- flowpilot
+- install-sync
+cross_index: []
+tags:
+- flowpilot
+- install
+- sync
+- force
+- codex-skill
+trigger_keywords:
+- FlowPilot install existing skill force sync already installed latest changes
+if:
+  notes: When local repository FlowPilot skill files have changed and C:\\Users\\<user>\\.codex\\skills\\flowpilot
+    already exists.
+action:
+  description: Do not rely on scripts/install_flowpilot.py --check, and do not assume
+    --install-missing will refresh an already-ok skill. For a local sync, safely replace
+    the installed flowpilot skill directory under the Codex skills root, run scripts/install_flowpilot.py
+    --install-missing --json, then recursively compare file hashes between skills/flowpilot
+    and the installed directory.
+predict:
+  expected_result: The installed FlowPilot skill matches the committed repository
+    source before the user invokes it.
+  alternatives: []
+use:
+  guidance: 'Observed on 2026-05-03: the installer only installs dependencies that
+    are missing or not ok. An already-present flowpilot skill with the coarse ''name:
+    flowpilot'' marker remains untouched, so content-hash comparison is needed for
+    readiness. A future installer improvement could add an explicit refresh/sync mode.'
+confidence: 0.9
+source:
+- origin: FlowPilot commit and install task 2026-05-03
+  date: '2026-05-03'
+status: candidate
+updated_at: '2026-05-03'
+i18n:
+  zh-CN:
+    title: 已安装 FlowPilot Skill 存在时，本地同步仍需显式刷新
+    if:
+      notes: 本地仓库中的 FlowPilot Skill 文件已变更，而 Codex skills 根目录下已经存在 flowpilot 时适用。
+    action:
+      description: 不要只依赖 scripts/install_flowpilot.py --check，也不要假设 --install-missing
+        会刷新已有 Skill；应安全替换已安装目录、运行安装脚本，再比较文件哈希。
+    predict:
+      expected_result: 用户调用前，已安装 FlowPilot Skill 与提交的仓库源文件一致。
+    use:
+      guidance: 当前安装器只安装缺失或不正常的依赖；已经存在且有粗略 name=flowpilot 标记的目录不会更新，因此就绪判断需要内容哈希比较。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-03-flowpilot-local-sync-cur.yaml
+  created_at: '2026-05-04T11:14:04Z'
+  content_hash: c98fd975bd77da6ca318b4188aa09d2041845eca3d3df4705ed86de325e12635
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-03-flowpilot-local-sync-cur
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
