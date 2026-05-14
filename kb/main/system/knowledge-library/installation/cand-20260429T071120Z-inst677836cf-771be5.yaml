@@ -38,11 +38,11 @@ use:
     skills. Report local synchronization only after checking both surfaces: install/check
 
     for outer skills and direct repository verification for internal prompts.'
-confidence: 0.89
+confidence: 0.92
 source:
 - origin: Current review of GitHub-added CI/license files and Architect prompt action
   date: '2026-04-27'
-status: candidate
+status: trusted
 updated_at: '2026-05-12'
 organization_proposal:
   organization_id: sandbox
@@ -56,12 +56,12 @@ organization_proposal:
   source_repo: https://github.com/liuyingxuvka/khaos-org-kb-sandbox
   original_status: trusted
 organization_cleanup:
-  last_action_id: promote-card-2da9b173d3fc
+  last_action_id: promote-card-7d772dedfdbb
   last_action_type: promote-card
   last_reason: High-confidence candidate is eligible for reviewed organization promotion.
-  promoted_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
-  moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
-  updated_at: '2026-04-28T13:35:30+00:00'
+  promoted_from: kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml
+  updated_at: '2026-05-14T13:35:36+00:00'
 i18n:
   zh-CN:
     title: 仓库管理的 Skill 变更需要刷新安装器并检查仓库提示词
