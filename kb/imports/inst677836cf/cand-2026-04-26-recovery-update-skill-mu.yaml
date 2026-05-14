@@ -1,0 +1,67 @@
+id: cand-2026-04-26-recovery-update-skill-mu
+title: Recovery update Skill must stay independent from KB and UI
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- update
+cross_index:
+- system/knowledge-library/organization
+- system/knowledge-library/maintenance
+tags:
+- update-skill
+- recovery
+- architect
+trigger_keywords:
+- software update skill; recovery update; auto update
+if:
+  notes: When defining or invoking the Khaos Brain software update Skill itself, especially
+    for recovery paths where local KB, UI, settings, or organization cache may be
+    broken.
+action:
+  description: Keep the update Skill limited to force-closing the Khaos Brain UI,
+    preserving local state, fast-forwarding source code, and rerunning installer/check.
+    Put version discovery, user intent checks, KB preflight, and scheduling in Architect
+    or UI before invoking the Skill.
+predict:
+  expected_result: The update path remains usable as a clean recovery channel and
+    does not fail just because KB/UI/settings are unavailable.
+  alternatives: []
+use:
+  guidance: Do not make the update Skill depend on predictive KB reads, desktop settings
+    reads, organization repository reads, or card retrieval. Architect may do those
+    healthy-path checks before it explicitly calls the update Skill.
+confidence: 0.82
+source:
+- origin: 'postflight: created khaos-brain-update repo-managed Skill'
+  date: '2026-04-26'
+status: candidate
+updated_at: '2026-05-05'
+related_cards:
+- cand-2026-04-26-software-update-coordina
+- cand-2026-04-28-model-first-stateful-kb-maintenance
+- cand-20260426T103923Z-inst677836cf-055bec
+i18n:
+  zh-CN:
+    title: 系统 / 知识库 / 更新 的候选经验
+    if:
+      notes: 当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。
+    action:
+      description: 处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。
+    predict:
+      expected_result: 后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。
+    use:
+      guidance: 把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文
+        canonical 字段和来源事件复核。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-26-recovery-update-skill-mu.yaml
+  created_at: '2026-05-14T11:12:39Z'
+  content_hash: eb89907fb210e52ec2530eef9ec6dd0ebbe2901fd1d7ab9876d3155a7d2a8dce
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-26-recovery-update-skill-mu
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

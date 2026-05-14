@@ -1,0 +1,72 @@
+id: cand-2026-05-11-flowpilot-child-skill-st
+title: FlowPilot child-skill standards need execution-time bindings
+type: heuristic
+scope: public
+domain_path:
+- coding
+- flowpilot
+- protocol
+cross_index: []
+tags:
+- flowpilot
+- child-skill
+- packet-runtime
+- flowguard
+trigger_keywords:
+- child skill
+- 子技能
+- FlowPilot
+- worker
+- use skill
+- Skill Standard Result Matrix
+if:
+  notes: When FlowPilot extracts child-skill standards into node plans or worker packets
+    and the user expects workers/reviewers to actually use the child skill.
+action:
+  description: Model the risk first, then add active_child_skill_bindings to node
+    acceptance, project those bindings into worker packet metadata with direct-use
+    instructions and source paths, and require Child Skill Use Evidence in worker
+    results plus reviewer checks.
+predict:
+  expected_result: Workers are instructed to open/use the relevant child skill slice,
+    stricter child-skill standards override the PM floor unless explicitly waived,
+    and router/tests catch missing packet projection.
+  alternatives: []
+use:
+  guidance: 'Do not treat inherited skill standards as sufficient execution evidence.
+    Keep the fix minimal: plan field, packet/result template sections, role/reviewer
+    card wording, router metadata checks, output-contract conditional section, and
+    focused tests.'
+confidence: 0.86
+source:
+- origin: FlowGuardProjectAutopilot_20260430 child-skill execution binding implementation
+    2026-05-11
+  date: '2026-05-11'
+status: candidate
+updated_at: '2026-05-11'
+i18n:
+  zh-CN:
+    title: FlowPilot 子技能标准需要执行期绑定
+    if:
+      notes: 当 FlowPilot 把子技能标准抽取到节点计划或 worker packet 中，并且用户期望 worker/reviewer 实际使用该子技能时适用。
+    action:
+      description: 先建模风险，然后把 active_child_skill_bindings 加入节点验收，将这些绑定投射到 worker packet
+        元数据中，附带直接使用说明和来源路径，并要求 worker 结果包含 Child Skill Use Evidence，同时由 reviewer 检查。
+    predict:
+      expected_result: Worker 会被明确要求打开并使用相关子技能切片；更严格的子技能标准会覆盖 PM 底线，除非被明确豁免；router
+        和测试能够捕捉 packet 投射缺失。
+      alternatives: []
+    use:
+      guidance: 不要把继承到的技能标准当作充分的执行证据。保持修复最小化：计划字段、packet/result 模板段落、角色/reviewer 卡片措辞、router
+        元数据检查、输出契约的条件段落，以及聚焦测试。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-11-flowpilot-child-skill-st.yaml
+  created_at: '2026-05-14T11:12:39Z'
+  content_hash: 83554113284a90be0f2d602a216143063ec35b159c99e638d6c4cc7076622ab0
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-11-flowpilot-child-skill-st
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
