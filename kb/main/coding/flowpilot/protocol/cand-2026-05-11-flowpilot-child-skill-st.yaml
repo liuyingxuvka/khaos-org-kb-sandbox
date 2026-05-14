@@ -37,12 +37,12 @@ use:
     Keep the fix minimal: plan field, packet/result template sections, role/reviewer
     card wording, router metadata checks, output-contract conditional section, and
     focused tests.'
-confidence: 0.86
+confidence: 0.89
 source:
 - origin: FlowGuardProjectAutopilot_20260430 child-skill execution binding implementation
     2026-05-11
   date: '2026-05-11'
-status: candidate
+status: trusted
 updated_at: '2026-05-11'
 i18n:
   zh-CN:
@@ -70,3 +70,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-a4004c288ee7
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml
+  updated_at: '2026-05-14T13:35:36+00:00'

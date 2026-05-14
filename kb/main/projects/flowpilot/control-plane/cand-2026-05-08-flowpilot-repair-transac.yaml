@@ -37,11 +37,11 @@ use:
     blocker, event_replay success resume, packet_reissue result_body_path/write target,
     reviewer blocker/protocol blocker exits, and stale repair lane cleanup before
     committing.
-confidence: 0.92
+confidence: 0.95
 source:
 - origin: FlowPilot repair transaction recovery fix, commit 6e99104
   date: '2026-05-08'
-status: candidate
+status: trusted
 updated_at: '2026-05-10'
 i18n:
   zh-CN:
@@ -68,3 +68,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-d98b6d0cf62a
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml
+  updated_at: '2026-05-14T13:35:36+00:00'
