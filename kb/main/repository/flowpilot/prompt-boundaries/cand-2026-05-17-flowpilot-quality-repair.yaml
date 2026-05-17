@@ -41,12 +41,12 @@ use:
   guidance: Avoid blanket 'all packages fix bugs directly' wording. Model role authority
     with FlowGuard/OpenSpec before broad prompt changes and add negative tests for
     reviewer/officer direct-repair leakage.
-confidence: 0.86
+confidence: 0.89
 source:
 - origin: FlowGuardProjectAutopilot_20260430 role-scoped-quality-repair-prompts implementation
     on 2026-05-17
   date: '2026-05-17'
-status: candidate
+status: trusted
 updated_at: '2026-05-17'
 organization_proposal:
   organization_id: sandbox
@@ -59,3 +59,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-1f7735b4a1b8
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml
+  updated_at: '2026-05-17T13:36:39+00:00'

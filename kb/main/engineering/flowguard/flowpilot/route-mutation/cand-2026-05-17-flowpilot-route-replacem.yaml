@@ -35,11 +35,11 @@ use:
     node added to the graph is insufficient if the active packet ledger still treats
     the old node as current. Include maintenance logs in privacy scans because they
     can carry local paths.
-confidence: 0.86
+confidence: 0.89
 source:
 - origin: FlowPilot 2026-05-16 pre-release repair/privacy maintenance
   date: '2026-05-17'
-status: candidate
+status: trusted
 updated_at: '2026-05-17'
 organization_proposal:
   organization_id: sandbox
@@ -52,3 +52,10 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: promote-card-5f5214ba529d
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  promoted_from: kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml
+  updated_at: '2026-05-17T13:36:39+00:00'
