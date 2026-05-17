@@ -83,3 +83,11 @@ organization_proposal:
   source_commit: ''
   source_repo: ''
   original_status: candidate
+organization_cleanup:
+  last_action_id: accept-import-e67cb4294b0c
+  last_action_type: accept-import
+  last_reason: Imported candidate is usable organization exchange material and should
+    enter main for future maintenance.
+  promoted_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
+  updated_at: '2026-05-17T13:36:39+00:00'
