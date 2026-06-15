@@ -1,0 +1,66 @@
+id: cand-2026-06-14-separate-canonical-machi
+title: Separate canonical machine interfaces from localized UI display
+type: heuristic
+scope: public
+domain_path:
+- engineering
+- kb
+- canonical-interface
+cross_index:
+- engineering/windows-console
+- codex/workflow/prompts
+- product/i18n
+tags:
+- canonical-interface
+- windows-console
+- i18n
+- cli-json
+trigger_keywords:
+- windows console chinese kb cli json encoding i18n canonical interface
+if:
+  notes: When a KB or agent workflow needs Chinese UI text but also has CLI tools,
+    installers, launchers, or automation payloads that may run under Windows console
+    encodings.
+action:
+  description: Define one canonical machine/core contract first, emit machine JSON
+    through shared encoding-stable helpers, and keep Chinese only in explicit UI display
+    projection fields and i18n resources.
+predict:
+  expected_result: Future changes avoid scattered encoding fallbacks, preserve Chinese
+    UI, and keep console/automation paths deterministic and easier to test.
+  alternatives: []
+use:
+  guidance: For this repository, treat CLI/installer/automation output as canonical
+    machine output and UI zh-CN as a projection layer. If the issue looks like a console
+    encoding bug, first audit interface ownership and installer/template propagation
+    before adding local conversion patches.
+confidence: 0.8
+source:
+- origin: enforce-canonical-kb-interfaces implementation postflight
+  date: '2026-06-14'
+status: candidate
+updated_at: '2026-06-15'
+i18n:
+  zh-CN:
+    title: 区分规范机器接口和本地化 UI 显示
+    if:
+      notes: 当 KB 或代理工作流需要中文 UI 文本，同时又有可能在 Windows 控制台编码下运行的 CLI 工具、安装器、启动器或自动化载荷时适用。
+    action:
+      description: 先定义一个规范的机器或核心契约，通过共享的编码稳定 helper 输出机器 JSON，并只把中文放在明确的 UI 显示投射字段和
+        i18n 资源中。
+    predict:
+      expected_result: 后续变更能避免分散的编码补丁，保留中文 UI，同时让控制台和自动化路径保持确定且更容易测试。
+      alternatives: []
+    use:
+      guidance: 对此仓库，把 CLI、安装器和自动化输出视为规范机器输出，把 UI zh-CN 视为投射层。如果问题看起来像控制台编码错误，先审计接口所有权和安装器/模板传播，再添加局部转换补丁。
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-06-14-separate-canonical-machi.yaml
+  created_at: '2026-06-15T11:14:02Z'
+  content_hash: 567a17b23ecd688643fb4be4de38d2c66debdbf9348260d8dd140646dfe4f2bf
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-06-14-separate-canonical-machi
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
