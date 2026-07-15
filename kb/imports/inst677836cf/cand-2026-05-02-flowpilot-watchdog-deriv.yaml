@@ -1,0 +1,77 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-05-02-flowpilot-watchdog-deriv-ab22bd9feeb7
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-f759bfb544f6a7db0fc223d39c7e2c8a546f09419555588fdcfdb2232a9db90a
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-05-02-flowpilot-watchdog-deriv
+title: 'FlowPilot watchdog: derive heartbeat automation id from state when null'
+type: heuristic
+scope: public
+domain_path:
+- flowpilot
+- watchdog
+cross_index: []
+related_cards: []
+tags:
+- flowpilot
+- watchdog
+- automation_update
+- heartbeat
+trigger_keywords:
+- heartbeat_automation_id null
+- reset_required_revalidated
+if:
+  notes: When FlowPilot watchdog/global supervisor evidence requires a Codex automation_update
+    reset but heartbeat_automation_id/route.heartbeat_automation_id is null.
+action:
+  description: Derive the heartbeat automation id from .flowpilot/state.json (heartbeat_launcher.automation_id)
+    or .flowpilot/execution_frontier.json (heartbeat_launcher.automation_id) and include
+    it in supervisor evidence + user instructions.
+predict:
+  expected_result: Reset action includes a concrete automation id to toggle (PAUSED
+    then ACTIVE).
+  alternatives: []
+use:
+  guidance: This prevents stalled recovery when watchdog output has null automation
+    id; avoids editing automation.toml directly.
+confidence: 0.72
+source:
+- date: '2026-05-02'
+  origin: FlowGuardProjectAutopilot_20260430 watchdog run at 2026-05-02T10:01Z
+status: candidate
+updated_at: '2026-05-03'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 从 .flowpilot/state.json 或 .flowpilot/execution_frontier.json 的
+        heartbeat_launcher.automation_id 派生心跳自动化 ID，并写入主管证据与用户指令。
+    if:
+      notes: 当看护或全局主管证据需要 Codex 自动化重置，但 heartbeat_automation_id 或 route.heartbeat_automation_id
+        为空时适用。
+    predict:
+      expected_result: 重置动作包含可切换的具体自动化 ID。
+    title: FlowPilot 看护应在 automation_id 为空时从状态派生
+    use:
+      guidance: 这样可避免看护输出自动化 ID 为空导致恢复停滞，也避免直接编辑 automation.toml。
+projection_digest: sha256:ad4bc938b50ac72164250d3267fe24c299d8f051dcb318568047cf379fd5d31b
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-02-flowpilot-watchdog-deriv.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: 7fbb3b0290052c4586a63ab8910fddb0e8e83e74d2bb656b28b3e4685805169a
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-02-flowpilot-watchdog-deriv
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

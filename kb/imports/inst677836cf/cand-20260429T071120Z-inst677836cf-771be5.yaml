@@ -1,0 +1,93 @@
+organization_cleanup:
+  last_action_id: promote-card-2da9b173d3fc
+  last_action_type: promote-card
+  last_reason: High-confidence candidate is eligible for reviewed organization promotion.
+  moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
+  promoted_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
+  updated_at: '2026-04-28T13:35:30+00:00'
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\adopted\sandbox\cand-20260429T071120Z-inst677836cf-771be5.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: 4ed7da7a7dfb2d6a0b3c386e2903d17158d0d484963fffcb92e963e2370ca2bb
+  proposal_kind: adopted-feedback
+  adoption_state: diverged
+  source_entry_id: cand-2026-04-27-skill-prompt-changes-nee
+  source_commit: ffc87f84c59d8be8a7e1e6178062bec7a86bccaa
+  source_repo: https://github.com/liuyingxuvka/khaos-org-kb-sandbox
+  original_status: trusted
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-20260429t071120z-inst677836cf-771be5-e8740bb43979
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-45a6ba911ac5313705333153826c81521c3f89746bc8b8f31eb173cc90a1726b
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-20260429T071120Z-inst677836cf-771be5
+title: Repository-managed skill changes need installer refresh plus repo prompt checks
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- installation
+cross_index:
+- system/knowledge-library/maintenance
+related_cards: []
+tags:
+- install
+- skills
+- local-sync
+- validation
+trigger_keywords:
+- skill prompt change local software sync install check repository prompt
+if:
+  notes: When repository-managed KB skill prompts or automation-facing skill files
+    are changed and the user asks whether the local software is synced or ready.
+action:
+  description: Run the repository installer, then run the installer health check,
+    after normal tests; also verify whether the changed prompt is an installed outer
+    skill file or an internal repo-read prompt.
+predict:
+  expected_result: Installed outer skills and automations are refreshed, internal
+    repo-read prompts are verified in the repository, and the machine reports a healthy
+    installed state.
+  alternatives: []
+use:
+  guidance: 'Do not treat a repository diff alone as applied local behavior. For this
+    KB project,
+
+    outer maintenance skills and automations are installed under the Codex home, while
+
+    internal prompts such as local-kb-retrieve are read from the repository by those
+
+    skills. Report local synchronization only after checking both surfaces: install/check
+
+    for outer skills and direct repository verification for internal prompts.'
+confidence: 0.89
+source:
+- date: '2026-04-27'
+  origin: Current review of GitHub-added CI/license files and Architect prompt action
+status: candidate
+updated_at: '2026-05-12'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 在普通测试之后运行仓库安装器，再运行安装器健康检查；同时确认变更的提示词是已安装的外层 Skill 文件，还是仓库内部读取的提示词。
+    if:
+      notes: 当仓库管理的 KB Skill 提示词或面向自动化的 Skill 文件发生变化，且用户询问本地软件是否已同步或就绪时适用。
+    predict:
+      expected_result: 已安装的外层 Skills 和自动化会被刷新，内部仓库读取的提示词会在仓库中被验证，机器报告健康安装状态。
+    title: 仓库管理的 Skill 变更需要刷新安装器并检查仓库提示词
+    use:
+      guidance: 不要把仓库 diff 本身当成已经生效的本地行为。此 KB 项目中，外层维护 Skills 和自动化安装在 Codex home 下，而
+        local-kb-retrieve 等内部提示词由这些 Skills 从仓库读取；只有两侧都检查后才报告本地同步完成。
+projection_digest: sha256:eb3da0633ef03705fdf5a478a4eebcabb1500f28f54b1cca1a813f75b1d7f4b2

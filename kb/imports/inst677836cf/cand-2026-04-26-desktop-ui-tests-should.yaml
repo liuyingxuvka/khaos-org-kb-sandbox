@@ -1,0 +1,76 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-04-26-desktop-ui-tests-should-6fc2c1cbfe9e
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-2bdbb64a89f28d0692ca8f7b52e5935a9b04a1ea185b88ad3bf0dc39d33a81b6
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-04-26-desktop-ui-tests-should-
+title: Desktop UI tests should avoid live KB exact-count assumptions
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- human-ui
+cross_index: []
+related_cards: []
+tags:
+- desktop-ui
+- tests
+- live-kb
+trigger_keywords:
+- desktop UI test; navigation count; live KB candidate; exact count
+if:
+  notes: When testing Khaos Brain desktop UI navigation or card counts against the
+    repository's live KB rather than a temporary fixture.
+action:
+  description: Assert relationships such as navigation count equals the rendered deck
+    size instead of hard-coding an exact card count, because ignored local candidates
+    and maintenance-created cards can legitimately change live KB totals.
+predict:
+  expected_result: UI tests keep catching double-counting regressions without failing
+    just because the local KB gained new cards.
+  alternatives: []
+use:
+  guidance: Prefer temp fixture repos for exact counts. If a test intentionally uses
+    the live repo, check invariants and lower bounds rather than one fixed count.
+confidence: 0.78
+source:
+- date: '2026-04-26'
+  origin: 'postflight: resized header capsules and fixed brittle desktop UI count
+    test'
+status: candidate
+updated_at: '2026-04-29'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 断言“导航数量等于渲染卡组大小”等关系，而不是硬编码精确卡片数，因为被忽略的本地候选和维护生成的卡片都可能合理改变实时 KB
+        总量。
+    if:
+      notes: 当用仓库的实时 KB 测试 Khaos Brain 桌面 UI 导航或卡片数量，而不是使用临时 fixture 时适用。
+    predict:
+      expected_result: UI 测试仍能捕获重复计数回归，但不会仅因为本地 KB 新增卡片而失败。
+    title: 桌面 UI 测试应避免假设实时 KB 的精确卡片数量
+    use:
+      guidance: 精确数量优先使用临时 fixture 仓库。如果测试有意使用实时仓库，应检查不变量和下限，而不是一个固定数量。
+projection_digest: sha256:b4f8e8af4447955335f2e402d975732f302350cd3cad0cc0486dc0810c86a136
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-26-desktop-ui-tests-should-.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: 2af522a17b176f3fabbfbd21bb4fc7da5bd186ce996ec151701e8b42fe171f92
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-26-desktop-ui-tests-should-
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
