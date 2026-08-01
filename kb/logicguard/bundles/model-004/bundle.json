@@ -1,0 +1,601 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-98b4535f73f381446651ea2c5cabd9d29e9036d66f48a02364f3dd31d5340e7e",
+    "logicguard_model_id": "khaos-card-model-004-9cc02e5d21bc",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-52badf506d9d68d97e51d63fadc07f95bc77e19445f344cf84c312af879687d5"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:2f2c98cda25daf5c3009846d018e21313b6664f3cfbaf3adfe63a7132b5020fe",
+  "entry_id": "model-004",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:3dddd0bf0d6debd49a1b7cd34dd171c8e17ecce807388611f712524dd7c217d5",
+    "created_at": "2026-08-01T09:03:09.194297Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:42b9744c3dd43789705b3186a520cd1708da616059f2598d253caffb4b4f9dcf",
+        "independence_group": "ind-e012cd1ba22365eb4ecf90ea9f12acfbdb93aaaba56f39c7035982e35891f789",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:479c4d591478c4c41c12bfb51c8101b960f1ca3f4659815c6381f5831a02657d",
+        "model_ref": {
+          "model_id": "khaos-card-model-004-9cc02e5d21bc",
+          "revision": "rev-52badf506d9d68d97e51d63fadc07f95bc77e19445f344cf84c312af879687d5"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:2a624be0371d095368cfec99e61013a7662fd38f09b499054f6b91ae88467bd2",
+    "revision": "mesh-rev-98b4535f73f381446651ea2c5cabd9d29e9036d66f48a02364f3dd31d5340e7e",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:3342c85dabb2c7e96b9b2ff5a67d0e7e3ccb6642abf4c2b37b1a00e9b3041fd9",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:9e29774f30dfc610eee42a75578fbbeea364687d34a75594ae99bf73e667bf22",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:941aff5b501f1ab49746c24276ae5e6f6b48bbd5364052603cbc3bc93f86650c",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:d293f4abb12b36c2aff96629b58805fa725117fe47f10fa1da29ba9ae6dae7bd",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:8ba190a494f6ad67a53112294fdeabdf079d3730abe41e1a7777446ad576fcd2",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:556f75ca2fd49fe0a7c5eb10e8484ac737d6fbb54976943f88220a2e6c62a57b",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:b490ccbd5e1f9cd12b7b759035d6eca971cda977582fefeb888493052e7e9f9d",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 747,
+            "digest": "sha256:7d5fe0cc2611a4f1be28890603c9baee4312d73e72c032b1fd09ccdf69e0f83f",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:3dddd0bf0d6debd49a1b7cd34dd171c8e17ecce807388611f712524dd7c217d5",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "model-004",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "internal_nodes": [
+          "alternative-claim-1",
+          "alternative-context-1",
+          "alternative-claim-2",
+          "alternative-context-2"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action",
+          "alternative-claim-1",
+          "alternative-context-1",
+          "alternative-claim-2",
+          "alternative-context-2"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Repository tasks surface more prior models when the local KB is scanned first"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative condition bounds the alternative result.",
+        "id": "edge-003-alternative-context-contextualizes-alternative-claim-1",
+        "source": "alternative-context-1",
+        "target": "alternative-claim-1",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative branch qualifies the main prediction.",
+        "id": "edge-004-alternative-claim-1-qualifies-claim-root",
+        "source": "alternative-claim-1",
+        "target": "claim-root",
+        "type": "qualifies",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative condition bounds the alternative result.",
+        "id": "edge-005-alternative-context-contextualizes-alternative-claim-2",
+        "source": "alternative-context-2",
+        "target": "alternative-claim-2",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative branch qualifies the main prediction.",
+        "id": "edge-006-alternative-claim-2-qualifies-claim-root",
+        "source": "alternative-claim-2",
+        "target": "claim-root",
+        "type": "qualifies",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [
+        {
+          "result": "Relevant prior models are more likely to stay unseen until later, which usually increases correction and coordination cost.",
+          "when": "Work begins without even a quick KB scan"
+        },
+        {
+          "result": "The scan still provides a useful signal that the task can proceed without known stored constraints from the library.",
+          "when": "The quick scan returns no relevant entries"
+        }
+      ],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "model-004",
+      "card_type": "model",
+      "confidence": 0.96,
+      "cross_index": [
+        "codex/workflow/context-reuse",
+        "repository/usage/local-kb-retrieve",
+        "planning/prefetch/prior-lessons"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-19",
+          "origin": "repository design brief"
+        }
+      ],
+      "domain_path": [
+        "system",
+        "knowledge-library",
+        "retrieval"
+      ],
+      "i18n": {},
+      "id": "khaos-card-model-004-9cc02e5d21bc",
+      "legacy_content_digest": "eb5af032327254c35116157d68bfea8897e69eee81d5cb38813ea4a478ad2925",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition"
+      ],
+      "operational_guidance": "Start repository work with a lightweight `local-kb-retrieve` scan and treat \"no relevant entry\" as useful information rather than a reason to skip retrieval in advance. Release and publish tasks do not override this default.",
+      "projection_extensions": {},
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "knowledge-base",
+        "retrieval",
+        "workflow",
+        "preferences",
+        "lessons"
+      ],
+      "title": "Repository tasks surface more prior models when the local KB is scanned first",
+      "trigger_keywords": [
+        "kb",
+        "retrieve",
+        "retrieval",
+        "preference",
+        "workflow",
+        "lesson"
+      ],
+      "updated_at": "2026-04-24"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Do a quick route-first scan of the local KB before substantive work, using the best available route hint for the task direction.",
+        "type": "Method"
+      },
+      "alternative-claim-1": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "alternative-claim-1",
+        "importance": 0.6,
+        "projection_role": "alternative_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "alternative_result",
+        "scope": "public",
+        "text": "Relevant prior models are more likely to stay unseen until later, which usually increases correction and coordination cost.",
+        "type": "Claim"
+      },
+      "alternative-claim-2": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "alternative-claim-2",
+        "importance": 0.6,
+        "projection_role": "alternative_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "alternative_result",
+        "scope": "public",
+        "text": "The scan still provides a useful signal that the task can proceed without known stored constraints from the library.",
+        "type": "Claim"
+      },
+      "alternative-context-1": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "alternative-context-1",
+        "importance": 0.6,
+        "projection_role": "alternative_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "alternative_context",
+        "scope": "public",
+        "text": "Work begins without even a quick KB scan",
+        "type": "Context"
+      },
+      "alternative-context-2": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "alternative-context-2",
+        "importance": 0.6,
+        "projection_role": "alternative_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "alternative_context",
+        "scope": "public",
+        "text": "The quick scan returns no relevant entries",
+        "type": "Context"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Stored models, constraints, and prior lessons are more likely to surface before work begins, which usually reduces re-derivation, missed expectations, and avoidable rework.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "model-004",
+        "confidence": 0.96,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:e356fc1176f2d03d7eaaa1c9ba4cd3207d7c733327b1eb54ac33d85aedbab72f",
+            "independence_group": "ind-1fa1ff67b7a99290498cf5b8ec21feae66125d84a0d8bd79e1f798421b17d9e0",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-004:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "Applies as the default starting point for repository tasks, including GitHub publish work, release audits, README presentation passes, public template cleanup, and repo-boundary/privacy review. The scan is intentionally lightweight, so even when no prior model applies it quickly confirms that no stored local context currently constrains the work.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:479c4d591478c4c41c12bfb51c8101b960f1ca3f4659815c6381f5831a02657d",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Do a quick route-first scan of the local KB before substantive work, using the best available route hint for the task direction."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.96,
+    "cross_index": [
+      "codex/workflow/context-reuse",
+      "repository/usage/local-kb-retrieve",
+      "planning/prefetch/prior-lessons"
+    ],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "retrieval"
+    ],
+    "id": "model-004",
+    "if": {
+      "notes": "Applies as the default starting point for repository tasks, including GitHub publish work, release audits, README presentation passes, public template cleanup, and repo-boundary/privacy review. The scan is intentionally lightweight, so even when no prior model applies it quickly confirms that no stored local context currently constrains the work."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-98b4535f73f381446651ea2c5cabd9d29e9036d66f48a02364f3dd31d5340e7e",
+    "logicguard_model_id": "khaos-card-model-004-9cc02e5d21bc",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition"
+    ],
+    "logicguard_revision_id": "rev-52badf506d9d68d97e51d63fadc07f95bc77e19445f344cf84c312af879687d5",
+    "predict": {
+      "alternatives": [
+        {
+          "result": "Relevant prior models are more likely to stay unseen until later, which usually increases correction and coordination cost.",
+          "when": "Work begins without even a quick KB scan"
+        },
+        {
+          "result": "The scan still provides a useful signal that the task can proceed without known stored constraints from the library.",
+          "when": "The quick scan returns no relevant entries"
+        }
+      ],
+      "expected_result": "Stored models, constraints, and prior lessons are more likely to surface before work begins, which usually reduces re-derivation, missed expectations, and avoidable rework."
+    },
+    "projection_digest": "sha256:b93a65527ea5a626afd5edc66d3fd0cb2c9c28cd6d5d61fb450bde3cd34b49a2",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-19",
+        "origin": "repository design brief"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "knowledge-base",
+      "retrieval",
+      "workflow",
+      "preferences",
+      "lessons"
+    ],
+    "title": "Repository tasks surface more prior models when the local KB is scanned first",
+    "trigger_keywords": [
+      "kb",
+      "retrieve",
+      "retrieval",
+      "preference",
+      "workflow",
+      "lesson"
+    ],
+    "type": "model",
+    "updated_at": "2026-04-24",
+    "use": {
+      "guidance": "Start repository work with a lightweight `local-kb-retrieve` scan and treat \"no relevant entry\" as useful information rather than a reason to skip retrieval in advance. Release and publish tasks do not override this default."
+    }
+  },
+  "projection_digest": "sha256:b93a65527ea5a626afd5edc66d3fd0cb2c9c28cd6d5d61fb450bde3cd34b49a2",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

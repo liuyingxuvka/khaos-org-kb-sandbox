@@ -29,7 +29,7 @@ use:
 organization_proposal:
   organization_id: sandbox
   source_path: smoke-test
-  created_at: 2026-04-24 16:30:00+00:00
+  created_at: '2026-04-24 16:30:00+00:00'
   proposal_kind: smoke-test
 organization_cleanup:
   last_action_id: status-adjust-5eabdee9c72a
@@ -37,3 +37,21 @@ organization_cleanup:
   last_reason: Candidate appears to be a smoke/demo/test fixture artifact rather than
     reusable organization knowledge.
   updated_at: '2026-04-28T13:35:30+00:00'
+cross_index: []
+related_cards: []
+authority_scope: public
+logicguard_model_id: khaos-card-auto-merge-smoke-20260424-bed8a5c6991f
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-cabc53121b7de85097e6ee538cc12572c084c67c393758d0f91f75b7e695e04d
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-d2a50370abacc651804be178cf92dd5fb039b56e8af943730e6b0c01d323bcb3
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e

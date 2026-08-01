@@ -61,3 +61,20 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml
   updated_at: '2026-04-28T13:35:30+00:00'
+related_cards: []
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f

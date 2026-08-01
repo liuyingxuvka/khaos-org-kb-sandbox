@@ -1,4 +1,4 @@
-id: cand-2026-04-28-model-first-stateful-kb-maintenance
+id: cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b
 title: Stateful KB maintenance changes benefit from model-first flow checks
 type: heuristic
 scope: public
@@ -92,3 +92,22 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
   updated_at: '2026-05-22T13:34:57+00:00'
+organization_migration_gaps:
+- kind: ambiguous-legacy-related-id
+  old_entry_id: cand-2026-04-28-model-first-stateful-kb-maintenance
+  resolution: unresolved
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-81bdba14a6c4
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-0f7d75b3e044c8cc1f6f3c6d38d527927afbe7f82958798fabb6f1f76cedcb1f
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-eb31b5470e982836ebbac069ea4d08ce9620ea2820db517c1d4feeb1ac0c5bb6
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+projection_digest: sha256:aa4819f4cb506f1a0ff17adb12727f698baeb0c55eb92218cb97a954b3fee29b

@@ -1,0 +1,75 @@
+{
+  "action": {
+    "description": "Start deep root-cause analysis immediately without checking dependency version or changelog."
+  },
+  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_scope": "public",
+  "confidence": 0.88,
+  "cross_index": [
+    "engineering/integration/breaking-change",
+    "troubleshooting/dependency/regression",
+    "repository/github-publishing/release-hygiene"
+  ],
+  "domain_path": [
+    "engineering",
+    "debugging",
+    "version-change"
+  ],
+  "id": "model-001",
+  "if": {
+    "notes": "Use this when behavior changed after an upgrade or when an integration suddenly fails after a version shift."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+  "logicguard_model_id": "khaos-card-model-001-4de46e7f0954",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition"
+  ],
+  "logicguard_revision_id": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7",
+  "predict": {
+    "alternatives": [
+      {
+        "result": "The root cause is often identified faster, especially for breaking changes and compatibility regressions.",
+        "when": "The changelog and release notes are checked first"
+      }
+    ],
+    "expected_result": "Investigation time will likely increase and obvious causes may be missed."
+  },
+  "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [
+    "model-004"
+  ],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-04-19",
+      "origin": "engineering practice"
+    }
+  ],
+  "status": "trusted",
+  "tags": [
+    "debugging",
+    "release-notes",
+    "dependency",
+    "version"
+  ],
+  "title": "Check release notes before deep debugging for version-change failures",
+  "trigger_keywords": [
+    "upgrade",
+    "version",
+    "regression",
+    "breaking",
+    "dependency"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-04-24",
+  "use": {
+    "guidance": "Check the dependency version, release notes, and changelog before doing deep debugging."
+  }
+}

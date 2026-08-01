@@ -74,3 +74,20 @@ i18n:
     use:
       guidance: 不要把仓库 diff 本身当成已经生效的本地行为。此 KB 项目中，外层维护 Skills 和自动化安装在 Codex home 下，而
         local-kb-retrieve 等内部提示词由这些 Skills 从仓库读取；只有两侧都检查后才报告本地同步完成。
+related_cards: []
+authority_scope: public
+logicguard_model_id: khaos-card-cand-20260429t071120z-inst677836cf-771be5-e8740bb43979
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-70a256aed50a0d43f550afc0798b0220ff701f7f88b3503382c3d0ef29355ace
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-e50e8762797f760ec2762b753b9b2387baf825322e49feb159b9b3ec9fb97d82
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:4a2482b88f0ecc562b7060e0b0223b4dc05d83ea35051e31b977934cbfa1de97

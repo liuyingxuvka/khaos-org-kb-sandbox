@@ -1,0 +1,482 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-2a1bcd0d174e99a27585fd00eaf018124385bee5409938c4ec9ad6426abcbdb8",
+    "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-c4277f4869b426f985888cff789d34c5e55c1d16d0ae1da0218b99538f970178"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:d11c4c0e49f393d47ad949f868291105376956e444f691cbd199e5183cc3053f",
+  "entry_id": "cand-2026-05-17-flowpilot-route-replacem",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:ab8d80f702413d3e2d296a3cc827310aa27ad212d58253d6db775f3e2d81a54c",
+    "created_at": "2026-08-01T09:03:07.165947Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:24de38e1164c7c597f31f84ca5ec19304d063de84839918af777b8087c5b1537",
+        "independence_group": "ind-ae47127a87cd9ddd1594030fa91b65727213bc44c68cf9b2ea705465588be23c",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:16098af445a2d88d7657084b2770dde9201a029209da6cedea1b23c6f3ef1614",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
+          "revision": "rev-c4277f4869b426f985888cff789d34c5e55c1d16d0ae1da0218b99538f970178"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:40f4abfc0f17c6c1fbaabc3481d37679eee720ea265dfc39cd2370f7ff634789",
+    "revision": "mesh-rev-2a1bcd0d174e99a27585fd00eaf018124385bee5409938c4ec9ad6426abcbdb8",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:b2817c8d8f00646c4071d3748e14fcf65d4dbefb43502d9d769355fc79fcaa2b",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:7040c5b092ddca1bef582721763d99d6cc92b6b630486507c0fcb4b3429afccb",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:64374968d90df0103465c98ee8d0e862aa8327482b95909e430bbb5fb971fe1b",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:3fbbeed5d700b773713f5ba3cb4ed3f832727b999dfac8509276fa7fa4edd4ce",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:34955bf182c5351aae48bcbf1f0c0d70ac012c3fa202479d12d64425cf9d2064",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:a2d6569bfbbb6c55837b001c4c33d6e4811c7746ec9dc970bb3e23adf676fa74",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:7e1a2cf5bd45a428d3d38f5b9337b514b91076745a720ebb6705b7f3c7553a1f",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:4160d3e1d512162e9b7c16bb3f2a2a4537abd166c6c629ab3e39adc79eccaaff",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:ab8d80f702413d3e2d296a3cc827310aa27ad212d58253d6db775f3e2d81a54c",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-05-17-flowpilot-route-replacem",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aefed2cbf6518d533dbac6312145bcb0e7a4799769a8018ed09a849a1c3a77e0",
+            "independence_group": "ind-5cbb469e57c4a4d05041e8777210ca2599a9d467d938c4aeff0692564fe63193",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-17",
+            "source_id": "card:cand-2026-05-17-flowpilot-route-replacem:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/flowguard/flowpilot/route-mutation/cand-2026-05-17-flowpilot-route-replacem.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "FlowPilot route replacement must dispose old active packets"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-05-17-flowpilot-route-replacem",
+      "card_type": "heuristic",
+      "confidence": 0.89,
+      "cross_index": [
+        "repo-maintenance/pre-release-flowpilot"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-05-17",
+          "origin": "FlowPilot 2026-05-16 pre-release repair/privacy maintenance"
+        }
+      ],
+      "domain_path": [
+        "engineering",
+        "flowguard",
+        "flowpilot",
+        "route-mutation"
+      ],
+      "i18n": {},
+      "id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
+      "legacy_content_digest": "bcff40ac0ba96469d35094f7f7df66743fd2d24be02f06b72a9eb9d1025ebf3c",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Model route mutation as topology plus obligation disposition. A repair node added to the graph is insufficient if the active packet ledger still treats the old node as current. Include maintenance logs in privacy scans because they can carry local paths.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "promote-card-5f5214ba529d",
+          "last_action_type": "promote-card",
+          "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+          "updated_at": "2026-05-17T13:36:39+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "6b4dc35507869fd3f409af48a9654b9c8fd77c588daa46ed4e286add0a82f18d",
+          "created_at": "2026-05-17T11:13:25Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-05-17-flowpilot-route-replacem",
+          "source_path": "kb\\candidates\\cand-2026-05-17-flowpilot-route-replacem.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "flowpilot",
+        "flowguard",
+        "route-mutation",
+        "packet-ledger",
+        "privacy-preflight"
+      ],
+      "title": "FlowPilot route replacement must dispose old active packets",
+      "trigger_keywords": [
+        "FlowPilot route replacement;sibling_branch_replacement;route mutation;pre-release maintenance;privacy scan"
+      ],
+      "updated_at": "2026-05-17"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-05-17-flowpilot-route-replacem",
+        "confidence": 0.89,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aefed2cbf6518d533dbac6312145bcb0e7a4799769a8018ed09a849a1c3a77e0",
+            "independence_group": "ind-5cbb469e57c4a4d05041e8777210ca2599a9d467d938c4aeff0692564fe63193",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-17",
+            "source_id": "card:cand-2026-05-17-flowpilot-route-replacem:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/flowguard/flowpilot/route-mutation/cand-2026-05-17-flowpilot-route-replacem.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-05-17-flowpilot-route-replacem",
+        "confidence": 0.89,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aefed2cbf6518d533dbac6312145bcb0e7a4799769a8018ed09a849a1c3a77e0",
+            "independence_group": "ind-5cbb469e57c4a4d05041e8777210ca2599a9d467d938c4aeff0692564fe63193",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-17",
+            "source_id": "card:cand-2026-05-17-flowpilot-route-replacem:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/flowguard/flowpilot/route-mutation/cand-2026-05-17-flowpilot-route-replacem.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-05-17-flowpilot-route-replacem",
+        "confidence": 0.89,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aefed2cbf6518d533dbac6312145bcb0e7a4799769a8018ed09a849a1c3a77e0",
+            "independence_group": "ind-5cbb469e57c4a4d05041e8777210ca2599a9d467d938c4aeff0692564fe63193",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-17",
+            "source_id": "card:cand-2026-05-17-flowpilot-route-replacem:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/flowguard/flowpilot/route-mutation/cand-2026-05-17-flowpilot-route-replacem.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When a FlowPilot route mutation supersedes or replaces a current node or sibling branch and packet-ledger obligations may still point at the old node.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:16098af445a2d88d7657084b2770dde9201a029209da6cedea1b23c6f3ef1614",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.89,
+    "cross_index": [
+      "repo-maintenance/pre-release-flowpilot"
+    ],
+    "domain_path": [
+      "engineering",
+      "flowguard",
+      "flowpilot",
+      "route-mutation"
+    ],
+    "id": "cand-2026-05-17-flowpilot-route-replacem",
+    "if": {
+      "notes": "When a FlowPilot route mutation supersedes or replaces a current node or sibling branch and packet-ledger obligations may still point at the old node."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-2a1bcd0d174e99a27585fd00eaf018124385bee5409938c4ec9ad6426abcbdb8",
+    "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-c4277f4869b426f985888cff789d34c5e55c1d16d0ae1da0218b99538f970178",
+    "organization_cleanup": {
+      "last_action_id": "promote-card-5f5214ba529d",
+      "last_action_type": "promote-card",
+      "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+      "updated_at": "2026-05-17T13:36:39+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "6b4dc35507869fd3f409af48a9654b9c8fd77c588daa46ed4e286add0a82f18d",
+      "created_at": "2026-05-17T11:13:25Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-05-17-flowpilot-route-replacem",
+      "source_path": "kb\\candidates\\cand-2026-05-17-flowpilot-route-replacem.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence."
+    },
+    "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-05-17",
+        "origin": "FlowPilot 2026-05-16 pre-release repair/privacy maintenance"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "flowpilot",
+      "flowguard",
+      "route-mutation",
+      "packet-ledger",
+      "privacy-preflight"
+    ],
+    "title": "FlowPilot route replacement must dispose old active packets",
+    "trigger_keywords": [
+      "FlowPilot route replacement;sibling_branch_replacement;route mutation;pre-release maintenance;privacy scan"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-17",
+    "use": {
+      "guidance": "Model route mutation as topology plus obligation disposition. A repair node added to the graph is insufficient if the active packet ledger still treats the old node as current. Include maintenance logs in privacy scans because they can carry local paths."
+    }
+  },
+  "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

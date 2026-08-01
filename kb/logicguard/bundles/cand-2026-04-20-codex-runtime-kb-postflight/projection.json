@@ -1,0 +1,122 @@
+{
+  "action": {
+    "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
+  },
+  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_scope": "public",
+  "confidence": 0.64,
+  "cross_index": [
+    "codex/workflow/postflight",
+    "prompting/done-condition",
+    "system/knowledge-library/retrieval"
+  ],
+  "domain_path": [
+    "codex",
+    "runtime-behavior",
+    "prompt-following"
+  ],
+  "i18n": {
+    "zh-CN": {
+      "action": {
+        "description": "不把 KB 事后记录要求明确写成完成条件，而是让它保持隐含。"
+      },
+      "if": {
+        "notes": "当当前 Codex 运行时处理一个非平凡仓库任务，并且任务同时包含主要交付物与 KB 记录工作，例如事后观察、记录器步骤或结构化写回时适用。"
+      },
+      "predict": {
+        "alternatives": [
+          {
+            "result": "KB 记录工作更可能在任务关闭前完成。",
+            "when": "KB 事后记录被写成明确的完成门槛"
+          }
+        ],
+        "expected_result": "主要任务结果仍然可能完成，但 KB 写回、观察记录或事后检查更容易被跳过或执行不足。"
+      },
+      "title": "当完成条件保持隐含时，此 Codex 运行时更容易跳过 KB 事后记录",
+      "use": {
+        "guidance": "当 KB 写回很重要时，把它明确写入完成条件，然后在最终结束前检查是否应该记录观察、遗漏、路线缺口或卡片弱点。"
+      }
+    }
+  },
+  "id": "cand-2026-04-20-codex-runtime-kb-postflight",
+  "if": {
+    "notes": "When the active Codex runtime is handling a non-trivial repository task that has both a main deliverable and KB bookkeeping work such as postflight observation, recorder steps, or structured write-back."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+  "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition"
+  ],
+  "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b",
+  "organization_cleanup": {
+    "last_action_id": "accept-import-e9a3d9638094",
+    "last_action_type": "accept-import",
+    "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+    "moved_to_main_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+    "promoted_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+    "updated_at": "2026-04-28T13:35:30+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "",
+    "content_hash": "5138cabed7a12212e076277e98aa98a65e87be2497215c9c04f4241402e23d62",
+    "created_at": "2026-04-25T08:20:23Z",
+    "organization_id": "sandbox",
+    "original_status": "candidate",
+    "proposal_kind": "new-card",
+    "source_commit": "",
+    "source_entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+    "source_path": "kb\\candidates\\cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+    "source_repo": ""
+  },
+  "predict": {
+    "alternatives": [
+      {
+        "result": "KB bookkeeping is more likely to be completed before the task is closed.",
+        "when": "KB postflight is written as an explicit done gate"
+      }
+    ],
+    "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
+  },
+  "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [
+    "model-004"
+  ],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-04-20",
+      "origin": "Repeated observations from Codex task threads in this repository while tightening KB preflight and postflight behavior."
+    }
+  ],
+  "status": "candidate",
+  "tags": [
+    "codex",
+    "runtime",
+    "prompt-following",
+    "kb",
+    "postflight",
+    "done-condition"
+  ],
+  "title": "KB postflight is more likely to be skipped when the done condition stays implicit in this Codex runtime",
+  "trigger_keywords": [
+    "codex",
+    "runtime",
+    "postflight",
+    "done",
+    "kb",
+    "observation",
+    "feedback"
+  ],
+  "type": "model",
+  "updated_at": "2026-04-24",
+  "use": {
+    "guidance": "When KB write-back matters, state it explicitly as part of done, then verify whether an observation, miss, route gap, or card weakness should be recorded before finalizing."
+  }
+}

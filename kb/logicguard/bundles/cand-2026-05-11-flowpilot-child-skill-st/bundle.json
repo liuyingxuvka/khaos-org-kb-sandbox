@@ -1,0 +1,519 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "logicguard_model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:2fe228f3a7f16fce15693c10da54b5d5d72e7c1d6d85cd3ef9d2f01038a14fdb",
+  "entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:b83d9a9153b679f98421c6dfd9a2b92e9493fc7bb1ef4cac35489f62a7f75092",
+    "created_at": "2026-08-01T09:03:05.869361Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:bdabed2b82176bf3fee837b705f8ade481f940e2cb4f7a40ca97e68b07df1d8b",
+        "independence_group": "ind-a7166f187f974636db1f9145ba8ecaea1e897e39d3ecfc2ccefc5097e313d813",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:17292bb29699420b9b2bf31f36c855b4dff0d0984d2b0e714ebc54137d0635af",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
+          "revision": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:a7930c5473ff1873294f52aee18dafe7880b0addeeda556714e3ee6a25f5329b",
+    "revision": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:3bf5bad0e3173d9e1b14cc9f7a7d9897e61dd879a167de31b27d9c07488931bd",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:dcfa0b637cc2c075faab2d9f29fd77209267ab904fdb7db67cb70a8b3e6d92ed",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:0ac69e410d73413158720ed1a49c233ee552f6b00dcbbe016835e6a2de3f2f69",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:b0559aa88511f6b0774ce24156aa5b74cc916eab9c3c85c22f92c7561068f69a",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:c81f3c3ea26543d7ac95b7a5deae8a975245f1f768972a42798f3edb8e17acc7",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:de2fcd7f98b63aa85bce321c8b83ce0216ac8195aab0bda0de2de0be2d9c39e9",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:9737f2f3cb49cbc61278707ab4adb1a3b4ce70a869dece3b215c3894f074b4aa",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:d1a65172296ddff9fc4683f659d7eb4b99c787dc96d1f3f85cf55dddecb3c403",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:b83d9a9153b679f98421c6dfd9a2b92e9493fc7bb1ef4cac35489f62a7f75092",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-05-11-flowpilot-child-skill-st",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aaac983c7552e519bd90881f4fb7a6f99f3a4392619e83e6f2077ec06224a7f0",
+            "independence_group": "ind-4a420e97d49c53bb0dad2c1bc0970f1ba52be89cf483ba72f935747c45dad648",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-11",
+            "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "FlowPilot child-skill standards need execution-time bindings"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-05-11-flowpilot-child-skill-st",
+      "card_type": "heuristic",
+      "confidence": 0.89,
+      "cross_index": [],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-05-11",
+          "origin": "FlowGuardProjectAutopilot_20260430 child-skill execution binding implementation 2026-05-11"
+        }
+      ],
+      "domain_path": [
+        "coding",
+        "flowpilot",
+        "protocol"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "先建模风险，然后把 active_child_skill_bindings 加入节点验收，将这些绑定投射到 worker packet 元数据中，附带直接使用说明和来源路径，并要求 worker 结果包含 Child Skill Use Evidence，同时由 reviewer 检查。"
+          },
+          "if": {
+            "notes": "当 FlowPilot 把子技能标准抽取到节点计划或 worker packet 中，并且用户期望 worker/reviewer 实际使用该子技能时适用。"
+          },
+          "predict": {
+            "alternatives": [],
+            "expected_result": "Worker 会被明确要求打开并使用相关子技能切片；更严格的子技能标准会覆盖 PM 底线，除非被明确豁免；router 和测试能够捕捉 packet 投射缺失。"
+          },
+          "title": "FlowPilot 子技能标准需要执行期绑定",
+          "use": {
+            "guidance": "不要把继承到的技能标准当作充分的执行证据。保持修复最小化：计划字段、packet/result 模板段落、角色/reviewer 卡片措辞、router 元数据检查、输出契约的条件段落，以及聚焦测试。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
+      "legacy_content_digest": "cbf8366c196d3b7bbf9ccb2938de1150300af27f471e92126691683ec5545c30",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Do not treat inherited skill standards as sufficient execution evidence. Keep the fix minimal: plan field, packet/result template sections, role/reviewer card wording, router metadata checks, output-contract conditional section, and focused tests.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "promote-card-a4004c288ee7",
+          "last_action_type": "promote-card",
+          "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+          "updated_at": "2026-05-14T13:35:36+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "83554113284a90be0f2d602a216143063ec35b159c99e638d6c4cc7076622ab0",
+          "created_at": "2026-05-14T11:12:39Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
+          "source_path": "kb\\candidates\\cand-2026-05-11-flowpilot-child-skill-st.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "flowpilot",
+        "child-skill",
+        "packet-runtime",
+        "flowguard"
+      ],
+      "title": "FlowPilot child-skill standards need execution-time bindings",
+      "trigger_keywords": [
+        "child skill",
+        "子技能",
+        "FlowPilot",
+        "worker",
+        "use skill",
+        "Skill Standard Result Matrix"
+      ],
+      "updated_at": "2026-05-11"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-05-11-flowpilot-child-skill-st",
+        "confidence": 0.89,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aaac983c7552e519bd90881f4fb7a6f99f3a4392619e83e6f2077ec06224a7f0",
+            "independence_group": "ind-4a420e97d49c53bb0dad2c1bc0970f1ba52be89cf483ba72f935747c45dad648",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-11",
+            "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-05-11-flowpilot-child-skill-st",
+        "confidence": 0.89,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aaac983c7552e519bd90881f4fb7a6f99f3a4392619e83e6f2077ec06224a7f0",
+            "independence_group": "ind-4a420e97d49c53bb0dad2c1bc0970f1ba52be89cf483ba72f935747c45dad648",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-11",
+            "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-05-11-flowpilot-child-skill-st",
+        "confidence": 0.89,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aaac983c7552e519bd90881f4fb7a6f99f3a4392619e83e6f2077ec06224a7f0",
+            "independence_group": "ind-4a420e97d49c53bb0dad2c1bc0970f1ba52be89cf483ba72f935747c45dad648",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-11",
+            "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When FlowPilot extracts child-skill standards into node plans or worker packets and the user expects workers/reviewers to actually use the child skill.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:17292bb29699420b9b2bf31f36c855b4dff0d0984d2b0e714ebc54137d0635af",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.89,
+    "cross_index": [],
+    "domain_path": [
+      "coding",
+      "flowpilot",
+      "protocol"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "先建模风险，然后把 active_child_skill_bindings 加入节点验收，将这些绑定投射到 worker packet 元数据中，附带直接使用说明和来源路径，并要求 worker 结果包含 Child Skill Use Evidence，同时由 reviewer 检查。"
+        },
+        "if": {
+          "notes": "当 FlowPilot 把子技能标准抽取到节点计划或 worker packet 中，并且用户期望 worker/reviewer 实际使用该子技能时适用。"
+        },
+        "predict": {
+          "alternatives": [],
+          "expected_result": "Worker 会被明确要求打开并使用相关子技能切片；更严格的子技能标准会覆盖 PM 底线，除非被明确豁免；router 和测试能够捕捉 packet 投射缺失。"
+        },
+        "title": "FlowPilot 子技能标准需要执行期绑定",
+        "use": {
+          "guidance": "不要把继承到的技能标准当作充分的执行证据。保持修复最小化：计划字段、packet/result 模板段落、角色/reviewer 卡片措辞、router 元数据检查、输出契约的条件段落，以及聚焦测试。"
+        }
+      }
+    },
+    "id": "cand-2026-05-11-flowpilot-child-skill-st",
+    "if": {
+      "notes": "When FlowPilot extracts child-skill standards into node plans or worker packets and the user expects workers/reviewers to actually use the child skill."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "logicguard_model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de",
+    "organization_cleanup": {
+      "last_action_id": "promote-card-a4004c288ee7",
+      "last_action_type": "promote-card",
+      "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+      "updated_at": "2026-05-14T13:35:36+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "83554113284a90be0f2d602a216143063ec35b159c99e638d6c4cc7076622ab0",
+      "created_at": "2026-05-14T11:12:39Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
+      "source_path": "kb\\candidates\\cand-2026-05-11-flowpilot-child-skill-st.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection."
+    },
+    "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-05-11",
+        "origin": "FlowGuardProjectAutopilot_20260430 child-skill execution binding implementation 2026-05-11"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "flowpilot",
+      "child-skill",
+      "packet-runtime",
+      "flowguard"
+    ],
+    "title": "FlowPilot child-skill standards need execution-time bindings",
+    "trigger_keywords": [
+      "child skill",
+      "子技能",
+      "FlowPilot",
+      "worker",
+      "use skill",
+      "Skill Standard Result Matrix"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-11",
+    "use": {
+      "guidance": "Do not treat inherited skill standards as sufficient execution evidence. Keep the fix minimal: plan field, packet/result template sections, role/reviewer card wording, router metadata checks, output-contract conditional section, and focused tests."
+    }
+  },
+  "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

@@ -1,0 +1,104 @@
+{
+  "action": {
+    "description": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks."
+  },
+  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_scope": "public",
+  "confidence": 0.89,
+  "cross_index": [],
+  "domain_path": [
+    "coding",
+    "flowpilot",
+    "protocol"
+  ],
+  "i18n": {
+    "zh-CN": {
+      "action": {
+        "description": "先建模风险，然后把 active_child_skill_bindings 加入节点验收，将这些绑定投射到 worker packet 元数据中，附带直接使用说明和来源路径，并要求 worker 结果包含 Child Skill Use Evidence，同时由 reviewer 检查。"
+      },
+      "if": {
+        "notes": "当 FlowPilot 把子技能标准抽取到节点计划或 worker packet 中，并且用户期望 worker/reviewer 实际使用该子技能时适用。"
+      },
+      "predict": {
+        "alternatives": [],
+        "expected_result": "Worker 会被明确要求打开并使用相关子技能切片；更严格的子技能标准会覆盖 PM 底线，除非被明确豁免；router 和测试能够捕捉 packet 投射缺失。"
+      },
+      "title": "FlowPilot 子技能标准需要执行期绑定",
+      "use": {
+        "guidance": "不要把继承到的技能标准当作充分的执行证据。保持修复最小化：计划字段、packet/result 模板段落、角色/reviewer 卡片措辞、router 元数据检查、输出契约的条件段落，以及聚焦测试。"
+      }
+    }
+  },
+  "id": "cand-2026-05-11-flowpilot-child-skill-st",
+  "if": {
+    "notes": "When FlowPilot extracts child-skill standards into node plans or worker packets and the user expects workers/reviewers to actually use the child skill."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+  "logicguard_model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition",
+    "boundary"
+  ],
+  "logicguard_revision_id": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de",
+  "organization_cleanup": {
+    "last_action_id": "promote-card-a4004c288ee7",
+    "last_action_type": "promote-card",
+    "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+    "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+    "promoted_from": "kb/imports/inst677836cf/cand-2026-05-11-flowpilot-child-skill-st.yaml",
+    "updated_at": "2026-05-14T13:35:36+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "",
+    "content_hash": "83554113284a90be0f2d602a216143063ec35b159c99e638d6c4cc7076622ab0",
+    "created_at": "2026-05-14T11:12:39Z",
+    "organization_id": "sandbox",
+    "original_status": "candidate",
+    "proposal_kind": "new-card",
+    "source_commit": "",
+    "source_entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
+    "source_path": "kb\\candidates\\cand-2026-05-11-flowpilot-child-skill-st.yaml",
+    "source_repo": ""
+  },
+  "predict": {
+    "alternatives": [],
+    "expected_result": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection."
+  },
+  "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-05-11",
+      "origin": "FlowGuardProjectAutopilot_20260430 child-skill execution binding implementation 2026-05-11"
+    }
+  ],
+  "status": "trusted",
+  "tags": [
+    "flowpilot",
+    "child-skill",
+    "packet-runtime",
+    "flowguard"
+  ],
+  "title": "FlowPilot child-skill standards need execution-time bindings",
+  "trigger_keywords": [
+    "child skill",
+    "子技能",
+    "FlowPilot",
+    "worker",
+    "use skill",
+    "Skill Standard Result Matrix"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-05-11",
+  "use": {
+    "guidance": "Do not treat inherited skill standards as sufficient execution evidence. Keep the fix minimal: plan field, packet/result template sections, role/reviewer card wording, router metadata checks, output-contract conditional section, and focused tests."
+  }
+}

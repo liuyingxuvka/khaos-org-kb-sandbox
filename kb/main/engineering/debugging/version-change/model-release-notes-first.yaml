@@ -3,40 +3,60 @@ title: Check release notes before deep debugging for version-change failures
 type: heuristic
 scope: public
 domain_path:
-  - engineering
-  - debugging
-  - version-change
+- engineering
+- debugging
+- version-change
 cross_index:
-  - engineering/integration/breaking-change
-  - troubleshooting/dependency/regression
-  - repository/github-publishing/release-hygiene
+- engineering/integration/breaking-change
+- troubleshooting/dependency/regression
+- repository/github-publishing/release-hygiene
 tags:
-  - debugging
-  - release-notes
-  - dependency
-  - version
+- debugging
+- release-notes
+- dependency
+- version
 trigger_keywords:
-  - upgrade
-  - version
-  - regression
-  - breaking
-  - dependency
+- upgrade
+- version
+- regression
+- breaking
+- dependency
 if:
-  notes: Use this when behavior changed after an upgrade or when an integration suddenly fails after a version shift.
+  notes: Use this when behavior changed after an upgrade or when an integration suddenly
+    fails after a version shift.
 action:
-  description: Start deep root-cause analysis immediately without checking dependency version or changelog.
+  description: Start deep root-cause analysis immediately without checking dependency
+    version or changelog.
 predict:
-  expected_result: Investigation time will likely increase and obvious causes may be missed.
+  expected_result: Investigation time will likely increase and obvious causes may
+    be missed.
   alternatives:
-    - when: The changelog and release notes are checked first
-      result: The root cause is often identified faster, especially for breaking changes and compatibility regressions.
+  - when: The changelog and release notes are checked first
+    result: The root cause is often identified faster, especially for breaking changes
+      and compatibility regressions.
 use:
-  guidance: Check the dependency version, release notes, and changelog before doing deep debugging.
+  guidance: Check the dependency version, release notes, and changelog before doing
+    deep debugging.
 confidence: 0.88
 source:
-  - origin: engineering practice
-    date: 2026-04-19
+- origin: engineering practice
+  date: '2026-04-19'
 status: trusted
-updated_at: 2026-04-24
+updated_at: '2026-04-24'
 related_cards:
-  - model-004
+- model-004
+authority_scope: public
+logicguard_model_id: khaos-card-model-001-4de46e7f0954
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+projection_digest: sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d

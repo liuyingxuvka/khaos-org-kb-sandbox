@@ -1,0 +1,102 @@
+{
+  "action": {
+    "description": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes."
+  },
+  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_scope": "public",
+  "confidence": 0.74,
+  "cross_index": [
+    "repository/github-publishing/release-hygiene"
+  ],
+  "domain_path": [
+    "repository",
+    "github",
+    "publishing",
+    "release-hygiene"
+  ],
+  "i18n": {
+    "zh-CN": {
+      "action": {
+        "description": "创建发布前审计公开下载契约；可行时构建承诺的资产，上传到 GitHub Release，并在发布说明中包含校验和或摘要信息。"
+      },
+      "if": {
+        "notes": "当为仓库发布 GitHub Release，且 README 或文档说明最新 Release 包含 Windows 可执行文件或其他二进制资产时适用。"
+      },
+      "predict": {
+        "expected_result": "发布的源码标签与面向用户的 GitHub Release 保持一致；按 README 下载说明操作的用户会得到当前二进制文件，而不是旧资产或缺失资产。"
+      },
+      "title": "发布审计必须兑现 README 中的二进制资产承诺",
+      "use": {
+        "guidance": "当公开文档承诺发布资产时，不要只提交、打标签并推送源码。把该承诺视为发布边界的一部分，检查上一个 Release 的资产状态，构建/校验二进制文件，上传并确认远端资产摘要。"
+      }
+    }
+  },
+  "id": "cand-2026-04-26-release-audit-must-honor",
+  "if": {
+    "notes": "When publishing a GitHub release for a repository whose README or docs say the latest Release includes a Windows executable or other binary asset."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+  "logicguard_model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition",
+    "boundary"
+  ],
+  "logicguard_revision_id": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46",
+  "organization_cleanup": {
+    "last_action_id": "accept-import-678aa2ab3c4e",
+    "last_action_type": "accept-import",
+    "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+    "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+    "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+    "updated_at": "2026-05-14T13:35:36+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "",
+    "content_hash": "e6fe82f4244462566a7a1512076603916e6603a7398e7c369c4fe5332e6e9323",
+    "created_at": "2026-05-14T11:12:39Z",
+    "organization_id": "sandbox",
+    "original_status": "candidate",
+    "proposal_kind": "new-card",
+    "source_commit": "",
+    "source_entry_id": "cand-2026-04-26-release-audit-must-honor",
+    "source_path": "kb\\candidates\\cand-2026-04-26-release-audit-must-honor.yaml",
+    "source_repo": ""
+  },
+  "predict": {
+    "alternatives": [],
+    "expected_result": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset."
+  },
+  "projection_digest": "sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-04-26",
+      "origin": "Khaos Brain v0.3.0 release audit on 2026-04-26"
+    }
+  ],
+  "status": "candidate",
+  "tags": [
+    "release",
+    "github",
+    "desktop-exe",
+    "readme",
+    "asset"
+  ],
+  "title": "Release audit must honor README binary asset promises",
+  "trigger_keywords": [
+    "GitHub release; publish; README; exe; asset; Windows"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-05-12",
+  "use": {
+    "guidance": "Do not stop at committing, tagging, and pushing source when public docs promise a release asset. Treat that promise as part of the release boundary, verify previous release asset state, build/check the binary, upload it, and confirm the remote asset digest."
+  }
+}

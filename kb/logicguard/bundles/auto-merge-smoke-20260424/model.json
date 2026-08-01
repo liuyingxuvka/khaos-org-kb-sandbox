@@ -1,0 +1,204 @@
+{
+  "acceptance": {
+    "claim-root": {
+      "no_undefeated_rebuttal": true,
+      "scope_match": true,
+      "warrant_required": true
+    }
+  },
+  "blocks": {
+    "card-argument": {
+      "acceptance_conditions": {
+        "root_claim": "claim-root"
+      },
+      "authority_scope": "public",
+      "card_id": "auto-merge-smoke-20260424",
+      "diagnostics": [
+        "missing_role:evidence",
+        "missing_role:warrant",
+        "missing_role:assumption",
+        "missing_role:opposition",
+        "missing_role:boundary"
+      ],
+      "id": "card-argument",
+      "input_nodes": [
+        "context",
+        "action"
+      ],
+      "level": "card",
+      "member_nodes": [
+        "claim-root",
+        "context",
+        "action"
+      ],
+      "model_card_role": "argument_card",
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "output_claims": [
+        "claim-root"
+      ],
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:d4d38c6f050c9c71927c8b84625eb9888ca5965b06b13910a8dfbe233f035f17",
+          "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
+          "origin_kind": "imported_record",
+          "source_id": "card:auto-merge-smoke-20260424:legacy-record",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+        }
+      ],
+      "root_claim": "claim-root",
+      "title": "Organization auto-merge smoke test candidate"
+    }
+  },
+  "edges": [
+    {
+      "explanation": "Applicability context bounds the prediction.",
+      "id": "edge-001-context-contextualizes-claim-root",
+      "source": "context",
+      "target": "claim-root",
+      "type": "contextualizes",
+      "weight": 1.0
+    },
+    {
+      "explanation": "The predicted result is conditional on this action or input.",
+      "id": "edge-002-action-derives-claim-root",
+      "source": "action",
+      "target": "claim-root",
+      "type": "derives",
+      "weight": 1.0
+    }
+  ],
+  "hierarchy": {},
+  "model": {
+    "alternatives": [],
+    "authority_schema": "khaos-brain.logicguard-authority.v1",
+    "authority_scope": "public",
+    "builder": "local_kb.logicguard_models:v1",
+    "card_id": "auto-merge-smoke-20260424",
+    "card_type": "model",
+    "confidence": 0.25,
+    "cross_index": [],
+    "declared_scope": "public",
+    "display_source": [],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "organization-kb"
+    ],
+    "i18n": {},
+    "id": "khaos-card-auto-merge-smoke-20260424-bed8a5c6991f",
+    "legacy_content_digest": "d4d38c6f050c9c71927c8b84625eb9888ca5965b06b13910a8dfbe233f035f17",
+    "legacy_related_card_candidates": [],
+    "open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "operational_guidance": "Use this candidate only as a sandbox smoke test for the organization KB automation path.",
+    "projection_extensions": {
+      "organization_cleanup": {
+        "last_action_id": "status-adjust-5eabdee9c72a",
+        "last_action_type": "status-adjust",
+        "last_reason": "Candidate appears to be a smoke/demo/test fixture artifact rather than reusable organization knowledge.",
+        "updated_at": "2026-04-28T13:35:30+00:00"
+      },
+      "organization_proposal": {
+        "created_at": "2026-04-24 16:30:00+00:00",
+        "organization_id": "sandbox",
+        "proposal_kind": "smoke-test",
+        "source_path": "smoke-test"
+      }
+    },
+    "root_claim": "claim-root",
+    "schema_version": "researchguard.logic.model-store.v1",
+    "status": "rejected",
+    "structured_extension_fields": {},
+    "tags": [
+      "organization-kb",
+      "auto-merge",
+      "smoke-test"
+    ],
+    "title": "Organization auto-merge smoke test candidate",
+    "trigger_keywords": [
+      "organization auto merge",
+      "GitHub Actions check"
+    ],
+    "updated_at": ""
+  },
+  "nodes": {
+    "action": {
+      "active": false,
+      "card_id": "auto-merge-smoke-20260424",
+      "confidence": 0.25,
+      "id": "action",
+      "importance": 0.6,
+      "projection_role": "action_under_consideration",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:d4d38c6f050c9c71927c8b84625eb9888ca5965b06b13910a8dfbe233f035f17",
+          "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
+          "origin_kind": "imported_record",
+          "source_id": "card:auto-merge-smoke-20260424:legacy-record",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+        }
+      ],
+      "role": "action_under_consideration",
+      "scope": "public",
+      "text": "Submit a low-risk candidate-only PR with the org-kb:auto-merge label.",
+      "type": "Method"
+    },
+    "claim-root": {
+      "active": false,
+      "card_id": "auto-merge-smoke-20260424",
+      "confidence": 0.25,
+      "id": "claim-root",
+      "importance": 0.9,
+      "projection_role": "predicted_result",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:d4d38c6f050c9c71927c8b84625eb9888ca5965b06b13910a8dfbe233f035f17",
+          "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
+          "origin_kind": "imported_record",
+          "source_id": "card:auto-merge-smoke-20260424:legacy-record",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+        }
+      ],
+      "role": "predicted_result",
+      "scope": "public",
+      "text": "The organization KB check workflow passes and the cloud merge workflow can merge the PR.",
+      "type": "Claim"
+    },
+    "context": {
+      "active": false,
+      "card_id": "auto-merge-smoke-20260424",
+      "confidence": 0.25,
+      "id": "context",
+      "importance": 0.6,
+      "projection_role": "applicability_context",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:d4d38c6f050c9c71927c8b84625eb9888ca5965b06b13910a8dfbe233f035f17",
+          "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
+          "origin_kind": "imported_record",
+          "source_id": "card:auto-merge-smoke-20260424:legacy-record",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+        }
+      ],
+      "role": "applicability_context",
+      "scope": "public",
+      "text": "An organization KB repository uses GitHub Actions to check low-risk candidate PRs.",
+      "type": "Context"
+    }
+  }
+}

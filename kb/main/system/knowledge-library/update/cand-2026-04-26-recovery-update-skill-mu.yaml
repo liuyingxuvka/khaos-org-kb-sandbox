@@ -73,3 +73,23 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml
   updated_at: '2026-05-01T13:35:01+00:00'
+organization_migration_gaps:
+- kind: ambiguous-legacy-related-id
+  old_entry_id: cand-2026-04-26-recovery-update-skill-mu
+  resolution: unresolved
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-e98a2041aa73a8a274261fac0a3ee09ca4f7497db36bd5c19b990427e7708f85
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-094679d781a4dd97129b04e74936aa5204e2a462efc60d58c5ff4af760317a0c
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:cb9da57bebdd7e78e1f62a3013c6e2cf323396817853ff3171570513df2d7069

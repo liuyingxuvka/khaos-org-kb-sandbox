@@ -1,4 +1,4 @@
-id: cand-2026-04-26-software-update-coordina
+id: cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b
 title: Software update coordination should be state-file mediated
 type: heuristic
 scope: public
@@ -74,3 +74,23 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml
   updated_at: '2026-05-14T13:35:36+00:00'
+organization_migration_gaps:
+- kind: ambiguous-legacy-related-id
+  old_entry_id: cand-2026-04-26-software-update-coordina
+  resolution: unresolved
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-26-software-update-coordina-dup-6ed-f3abbdebdd6b
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-c9c737584a45f6aa7dcac757b75d032b25358a182ffc117f2e9a19247afb366a
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-be8cbb66274da87344cc4e3da529c4f839f830fd0b1e9e4e9f8a8d273ed2bb7e
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:82a9c211dc771245e07e7302735c92869aa426ffc3e0ff048e4752aedcea1cc7

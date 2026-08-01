@@ -1,0 +1,527 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "logicguard_model_id": "khaos-card-model-001-4de46e7f0954",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:2d333af9bf69e8e725b16c1648ee68a4509490c0f22361807824c3e2f41f50b1",
+  "entry_id": "model-001",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:40778f9b60d37038b6c9a541b1bbbf32848be0c6e3c72277cfb5e53726867fd7",
+    "created_at": "2026-08-01T09:03:08.487840Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:7056670b0972dddaa22e29e7d4884890f495d55c421c87f5ba080911456fe856",
+        "independence_group": "ind-e2389712d7d402c5ac6d97b57efc825935dbc14987cf3f8cd766d4ea27d4d1c3",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:27069ffecb1bf832bbaf0112e7cb29177f09affea6f011286b1891057759fd61",
+        "model_ref": {
+          "model_id": "khaos-card-model-001-4de46e7f0954",
+          "revision": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:db15bf68f8e98d587bfe531469def3c9933ca594ccaaf5d4e2fab69164f3baf3",
+    "revision": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:3b7f703a9bc5385726a88a774e0b684ea1b19700c0affae60bc02a255f4d1bb1",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:6e463dacd5a7792bb456341df34bde34d90390271d59cbec3301793dfbeebb5e",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:3cd6c3dc601d7f11c1d826d671e429e0365822f9d2a10f2e5f20983b6998ec98",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:d29e725fd5d4a89f1ac698c2fca8847e160b4a6025df84c7b859dd8dfdd26b90",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:ebc0ef7920debd1cb290cfe8fea4b2804d11b4303233f06dc7e5ccd6a1f82e94",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:2ef99e8e7af9355852dd9797ba85584ef0a01cce5774a27422cb86396d348430",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:741ec75a4c3aac93877aaca24b24580bc79663cebeea83f49de86063e7c42056",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 747,
+            "digest": "sha256:f35a33c098f3b2d00b2ae84cbb9de1d418ac030f21219cacbf72ee87245eccb1",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:40778f9b60d37038b6c9a541b1bbbf32848be0c6e3c72277cfb5e53726867fd7",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "model-001",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "internal_nodes": [
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action",
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Check release notes before deep debugging for version-change failures"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative condition bounds the alternative result.",
+        "id": "edge-003-alternative-context-contextualizes-alternative-claim-1",
+        "source": "alternative-context-1",
+        "target": "alternative-claim-1",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative branch qualifies the main prediction.",
+        "id": "edge-004-alternative-claim-1-qualifies-claim-root",
+        "source": "alternative-claim-1",
+        "target": "claim-root",
+        "type": "qualifies",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [
+        {
+          "result": "The root cause is often identified faster, especially for breaking changes and compatibility regressions.",
+          "when": "The changelog and release notes are checked first"
+        }
+      ],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "model-001",
+      "card_type": "heuristic",
+      "confidence": 0.88,
+      "cross_index": [
+        "engineering/integration/breaking-change",
+        "troubleshooting/dependency/regression",
+        "repository/github-publishing/release-hygiene"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-19",
+          "origin": "engineering practice"
+        }
+      ],
+      "domain_path": [
+        "engineering",
+        "debugging",
+        "version-change"
+      ],
+      "i18n": {},
+      "id": "khaos-card-model-001-4de46e7f0954",
+      "legacy_content_digest": "652fda49a1e5acac341d31ce4d9246eedb84e2a7631e4299c46f8415035f988d",
+      "legacy_related_card_candidates": [
+        "model-004"
+      ],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition"
+      ],
+      "operational_guidance": "Check the dependency version, release notes, and changelog before doing deep debugging.",
+      "projection_extensions": {},
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "debugging",
+        "release-notes",
+        "dependency",
+        "version"
+      ],
+      "title": "Check release notes before deep debugging for version-change failures",
+      "trigger_keywords": [
+        "upgrade",
+        "version",
+        "regression",
+        "breaking",
+        "dependency"
+      ],
+      "updated_at": "2026-04-24"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "model-001",
+        "confidence": 0.88,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Start deep root-cause analysis immediately without checking dependency version or changelog.",
+        "type": "Method"
+      },
+      "alternative-claim-1": {
+        "active": false,
+        "card_id": "model-001",
+        "confidence": 0.88,
+        "id": "alternative-claim-1",
+        "importance": 0.6,
+        "projection_role": "alternative_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "role": "alternative_result",
+        "scope": "public",
+        "text": "The root cause is often identified faster, especially for breaking changes and compatibility regressions.",
+        "type": "Claim"
+      },
+      "alternative-context-1": {
+        "active": false,
+        "card_id": "model-001",
+        "confidence": 0.88,
+        "id": "alternative-context-1",
+        "importance": 0.6,
+        "projection_role": "alternative_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "role": "alternative_context",
+        "scope": "public",
+        "text": "The changelog and release notes are checked first",
+        "type": "Context"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "model-001",
+        "confidence": 0.88,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Investigation time will likely increase and obvious causes may be missed.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "model-001",
+        "confidence": 0.88,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:d6d2b11f45d6c9c448d95e8fc010e1622588c3288c58e3a16b0d1ba370edc578",
+            "independence_group": "ind-3b9fac9eb9f117a9bec6eb5bb7e5fbb521933f2d912038f65e48039af2cef729",
+            "origin_kind": "human_observation",
+            "source_date": "2026-04-19",
+            "source_id": "card:model-001:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "Use this when behavior changed after an upgrade or when an integration suddenly fails after a version shift.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:27069ffecb1bf832bbaf0112e7cb29177f09affea6f011286b1891057759fd61",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Start deep root-cause analysis immediately without checking dependency version or changelog."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.88,
+    "cross_index": [
+      "engineering/integration/breaking-change",
+      "troubleshooting/dependency/regression",
+      "repository/github-publishing/release-hygiene"
+    ],
+    "domain_path": [
+      "engineering",
+      "debugging",
+      "version-change"
+    ],
+    "id": "model-001",
+    "if": {
+      "notes": "Use this when behavior changed after an upgrade or when an integration suddenly fails after a version shift."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "logicguard_model_id": "khaos-card-model-001-4de46e7f0954",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition"
+    ],
+    "logicguard_revision_id": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7",
+    "predict": {
+      "alternatives": [
+        {
+          "result": "The root cause is often identified faster, especially for breaking changes and compatibility regressions.",
+          "when": "The changelog and release notes are checked first"
+        }
+      ],
+      "expected_result": "Investigation time will likely increase and obvious causes may be missed."
+    },
+    "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [
+      "model-004"
+    ],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-19",
+        "origin": "engineering practice"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "debugging",
+      "release-notes",
+      "dependency",
+      "version"
+    ],
+    "title": "Check release notes before deep debugging for version-change failures",
+    "trigger_keywords": [
+      "upgrade",
+      "version",
+      "regression",
+      "breaking",
+      "dependency"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-04-24",
+    "use": {
+      "guidance": "Check the dependency version, release notes, and changelog before doing deep debugging."
+    }
+  },
+  "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

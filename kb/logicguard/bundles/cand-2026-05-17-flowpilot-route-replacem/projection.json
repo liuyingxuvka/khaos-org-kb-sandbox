@@ -1,0 +1,85 @@
+{
+  "action": {
+    "description": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes."
+  },
+  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_scope": "public",
+  "confidence": 0.89,
+  "cross_index": [
+    "repo-maintenance/pre-release-flowpilot"
+  ],
+  "domain_path": [
+    "engineering",
+    "flowguard",
+    "flowpilot",
+    "route-mutation"
+  ],
+  "id": "cand-2026-05-17-flowpilot-route-replacem",
+  "if": {
+    "notes": "When a FlowPilot route mutation supersedes or replaces a current node or sibling branch and packet-ledger obligations may still point at the old node."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-2a1bcd0d174e99a27585fd00eaf018124385bee5409938c4ec9ad6426abcbdb8",
+  "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition",
+    "boundary"
+  ],
+  "logicguard_revision_id": "rev-c4277f4869b426f985888cff789d34c5e55c1d16d0ae1da0218b99538f970178",
+  "organization_cleanup": {
+    "last_action_id": "promote-card-5f5214ba529d",
+    "last_action_type": "promote-card",
+    "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+    "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+    "promoted_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-route-replacem.yaml",
+    "updated_at": "2026-05-17T13:36:39+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "",
+    "content_hash": "6b4dc35507869fd3f409af48a9654b9c8fd77c588daa46ed4e286add0a82f18d",
+    "created_at": "2026-05-17T11:13:25Z",
+    "organization_id": "sandbox",
+    "original_status": "candidate",
+    "proposal_kind": "new-card",
+    "source_commit": "",
+    "source_entry_id": "cand-2026-05-17-flowpilot-route-replacem",
+    "source_path": "kb\\candidates\\cand-2026-05-17-flowpilot-route-replacem.yaml",
+    "source_repo": ""
+  },
+  "predict": {
+    "alternatives": [],
+    "expected_result": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence."
+  },
+  "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-05-17",
+      "origin": "FlowPilot 2026-05-16 pre-release repair/privacy maintenance"
+    }
+  ],
+  "status": "trusted",
+  "tags": [
+    "flowpilot",
+    "flowguard",
+    "route-mutation",
+    "packet-ledger",
+    "privacy-preflight"
+  ],
+  "title": "FlowPilot route replacement must dispose old active packets",
+  "trigger_keywords": [
+    "FlowPilot route replacement;sibling_branch_replacement;route mutation;pre-release maintenance;privacy scan"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-05-17",
+  "use": {
+    "guidance": "Model route mutation as topology plus obligation disposition. A repair node added to the graph is insufficient if the active packet ledger still treats the old node as current. Include maintenance logs in privacy scans because they can carry local paths."
+  }
+}

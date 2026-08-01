@@ -1,0 +1,519 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-074cbe0babb94345d6fe76f2c5e95c34734f72a67494222ca9eaea4f33ef2926",
+    "logicguard_model_id": "khaos-card-sandbox-candidate-skill-use-observation-bd6f33db3974",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-e6fe40f28f967166aa4eda3c105116670e4d1d410db44c2f870b3d440adcd2a5"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:9bbc53cc5a91f01abb01100424fb476a279c48cc0ef2c8c3716975d0cb020d10",
+  "entry_id": "sandbox-candidate-skill-use-observation",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:da2f9ee1d856e931eef954fe8c03877f524bca1c28219b3e0ccb96a30b7f13c7",
+    "created_at": "2026-08-01T09:03:09.820320Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:f869a53b2aa57605cbb80aaa43701723c0813e1bd0cd888ffa95438b7eac3723",
+        "independence_group": "ind-1813182cb27a934d0535d8df11b1de422bd5be599f1f50b85b43c86ca2316122",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:aec8aedbde65dac6585cc91e4bc5ced24eaf1d5e11d8c4a76ffd1678234c1a3a",
+        "model_ref": {
+          "model_id": "khaos-card-sandbox-candidate-skill-use-observation-bd6f33db3974",
+          "revision": "rev-e6fe40f28f967166aa4eda3c105116670e4d1d410db44c2f870b3d440adcd2a5"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:8b4f87d875750b7e5236d213c88e6fc96dc8a24050622abac86e0e46710de58f",
+    "revision": "mesh-rev-074cbe0babb94345d6fe76f2c5e95c34734f72a67494222ca9eaea4f33ef2926",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:09d9ee83aac59f699c09b8db692576d4dbc238911524d0f6874264e153f57b51",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:ca43e8e2cbdaeacc14476ff8dcd4e41875268a2cde497771124c3db22f415cd2",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:69fcd3737a90544a1c639a3e20038741eeaa9b6dcece8b0fc1782f8bffca1f2b",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:9735f9d2096e3144f001727ed4847c6c83c2f1cbff867eed154dfc9272c24a31",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:329d19953e99c9eb5e288f0069016210e48690e94e31c1f20cc4ddcdc2d32b44",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:a1d90cc603568c481d8e1820cbe9c83c2f0b66fcc69728a06513a875a15e9277",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:451cb91398bb96b1f071713deb0af4d8a36b48dbab2eb79bdcc9598bcaa310a1",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 777,
+            "digest": "sha256:c9ab22fa451e90bce36d8da9b4670ceac7119693db0a4b836858da1d56c0e8a3",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:da2f9ee1d856e931eef954fe8c03877f524bca1c28219b3e0ccb96a30b7f13c7",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "internal_nodes": [
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action",
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Record meaningful Skill-use evidence before sharing a Skill"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative condition bounds the alternative result.",
+        "id": "edge-003-alternative-context-contextualizes-alternative-claim-1",
+        "source": "alternative-context-1",
+        "target": "alternative-claim-1",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative branch qualifies the main prediction.",
+        "id": "edge-004-alternative-claim-1-qualifies-claim-root",
+        "source": "alternative-claim-1",
+        "target": "claim-root",
+        "type": "qualifies",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [
+        {
+          "result": "The Skill candidate is easier to review and can be linked to practical organization experience.",
+          "when": "A Skill-use observation or card explains the scenario, action, observed result, and fallback first"
+        }
+      ],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "sandbox-candidate-skill-use-observation",
+      "card_type": "model",
+      "confidence": 0.5,
+      "cross_index": [
+        "codex/skill-use/organization-sharing",
+        "product/architecture/organization-kb"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-24",
+          "origin": "sanitized organization-mode planning discussion"
+        }
+      ],
+      "domain_path": [
+        "codex",
+        "workflow",
+        "skills"
+      ],
+      "i18n": {},
+      "id": "khaos-card-sandbox-candidate-skill-use-observation-bd6f33db3974",
+      "legacy_content_digest": "88de40af20f789e25a7b9e4752ecf019c09f07ae48c5d651e4fb22508716cea1",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition"
+      ],
+      "operational_guidance": "Treat meaningful Skill-use evidence as a prerequisite for normal organization Skill sharing.",
+      "projection_extensions": {},
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "candidate",
+      "structured_extension_fields": {},
+      "tags": [
+        "skills",
+        "organization-kb",
+        "evidence",
+        "sandbox"
+      ],
+      "title": "Record meaningful Skill-use evidence before sharing a Skill",
+      "trigger_keywords": [
+        "skill",
+        "registry",
+        "organization",
+        "evidence"
+      ],
+      "updated_at": "2026-04-24"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "confidence": 0.5,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Propose the Skill directly to the organization registry without first recording task-conditioned evidence.",
+        "type": "Method"
+      },
+      "alternative-claim-1": {
+        "active": false,
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "confidence": 0.5,
+        "id": "alternative-claim-1",
+        "importance": 0.6,
+        "projection_role": "alternative_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "role": "alternative_result",
+        "scope": "public",
+        "text": "The Skill candidate is easier to review and can be linked to practical organization experience.",
+        "type": "Claim"
+      },
+      "alternative-context-1": {
+        "active": false,
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "confidence": 0.5,
+        "id": "alternative-context-1",
+        "importance": 0.6,
+        "projection_role": "alternative_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "role": "alternative_context",
+        "scope": "public",
+        "text": "A Skill-use observation or card explains the scenario, action, observed result, and fallback first",
+        "type": "Context"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "confidence": 0.5,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "sandbox-candidate-skill-use-observation",
+        "confidence": 0.5,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:aad510e758f7bdf61355213443df126b3f8d990902e147b193382bd0950b532b",
+            "independence_group": "ind-67865ec42639e7ab17935ae0be7ad9b1f50d9b5672936344830f14da090c93cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-24",
+            "source_id": "card:sandbox-candidate-skill-use-observation:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "A local Skill appears useful enough to share with an organization, but there is no card or observation explaining when it helps.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:aec8aedbde65dac6585cc91e4bc5ced24eaf1d5e11d8c4a76ffd1678234c1a3a",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Propose the Skill directly to the organization registry without first recording task-conditioned evidence."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.5,
+    "cross_index": [
+      "codex/skill-use/organization-sharing",
+      "product/architecture/organization-kb"
+    ],
+    "domain_path": [
+      "codex",
+      "workflow",
+      "skills"
+    ],
+    "id": "sandbox-candidate-skill-use-observation",
+    "if": {
+      "notes": "A local Skill appears useful enough to share with an organization, but there is no card or observation explaining when it helps."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-074cbe0babb94345d6fe76f2c5e95c34734f72a67494222ca9eaea4f33ef2926",
+    "logicguard_model_id": "khaos-card-sandbox-candidate-skill-use-observation-bd6f33db3974",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition"
+    ],
+    "logicguard_revision_id": "rev-e6fe40f28f967166aa4eda3c105116670e4d1d410db44c2f870b3d440adcd2a5",
+    "predict": {
+      "alternatives": [
+        {
+          "result": "The Skill candidate is easier to review and can be linked to practical organization experience.",
+          "when": "A Skill-use observation or card explains the scenario, action, observed result, and fallback first"
+        }
+      ],
+      "expected_result": "Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card."
+    },
+    "projection_digest": "sha256:4df2b2d5fa48e4a51e01601a643537ce399fa74c749adf531668caf393cde284",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-24",
+        "origin": "sanitized organization-mode planning discussion"
+      }
+    ],
+    "status": "candidate",
+    "tags": [
+      "skills",
+      "organization-kb",
+      "evidence",
+      "sandbox"
+    ],
+    "title": "Record meaningful Skill-use evidence before sharing a Skill",
+    "trigger_keywords": [
+      "skill",
+      "registry",
+      "organization",
+      "evidence"
+    ],
+    "type": "model",
+    "updated_at": "2026-04-24",
+    "use": {
+      "guidance": "Treat meaningful Skill-use evidence as a prerequisite for normal organization Skill sharing."
+    }
+  },
+  "projection_digest": "sha256:4df2b2d5fa48e4a51e01601a643537ce399fa74c749adf531668caf393cde284",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

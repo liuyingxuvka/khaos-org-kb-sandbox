@@ -1,0 +1,621 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:e5486db336c31cfa0911f3a234d290c7d697f2a692c8a35e0346f626e4f4bd3e",
+  "entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:62cca9a285d482244027fad6c94105ab56a3fc50b47e99c79feb0ad631626f01",
+    "created_at": "2026-08-01T09:02:57.831938Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:770b2debf5e8eba3cb19d2873ab9241d766aef320dbf2c1725c7b0b8e0d5e363",
+        "independence_group": "ind-d02cd9f139e78ddf155b4e22100430691cc8da306133ee4b03e3187aa527b47e",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:acffabbc163b277a75d1b93554d4343a15a26371ff19df91e681e2335f5a3128",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
+          "revision": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:f486ab6e216890594b0c96ef236a6658a254ff1c986471383573a4b3b949722d",
+    "revision": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:69547e297f820819fd16485f42169a4109a5628b21b0b8453edddaf33561da8c",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:2a5d9fe602446609a89333dfd189078c1334ad99a1baf61a8e4536f77367689c",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:211823c6fc742531f6eb42b53c1a4f6404c4064453b7f08faa6feaee870d7e11",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:a272cd19d6f53092385132b38f25f4c9f1909090cccd377aa372be88a110f758",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:63ff8fb5b85274b0da585eab0e4ef0530cfe702ae5cdd07e31b9e7d129aa2310",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:4633e2d6c11e0d22de845aa28bac7ca0eec0ea3f30fa856b80650c01138e34b3",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:0d269ded3b170b17787a086136a996b6fd857278057f0e3f6d3811d7abeeb756",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 781,
+            "digest": "sha256:b3c9c4cf953ab4c94ad6d4449c09687aab801f9e2409028697f62855f9c542f0",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:62cca9a285d482244027fad6c94105ab56a3fc50b47e99c79feb0ad631626f01",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "internal_nodes": [
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action",
+          "alternative-claim-1",
+          "alternative-context-1"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "KB postflight is more likely to be skipped when the done condition stays implicit in this Codex runtime"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative condition bounds the alternative result.",
+        "id": "edge-003-alternative-context-contextualizes-alternative-claim-1",
+        "source": "alternative-context-1",
+        "target": "alternative-claim-1",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "Alternative branch qualifies the main prediction.",
+        "id": "edge-004-alternative-claim-1-qualifies-claim-root",
+        "source": "alternative-claim-1",
+        "target": "claim-root",
+        "type": "qualifies",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [
+        {
+          "result": "KB bookkeeping is more likely to be completed before the task is closed.",
+          "when": "KB postflight is written as an explicit done gate"
+        }
+      ],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+      "card_type": "model",
+      "confidence": 0.64,
+      "cross_index": [
+        "codex/workflow/postflight",
+        "prompting/done-condition",
+        "system/knowledge-library/retrieval"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-20",
+          "origin": "Repeated observations from Codex task threads in this repository while tightening KB preflight and postflight behavior."
+        }
+      ],
+      "domain_path": [
+        "codex",
+        "runtime-behavior",
+        "prompt-following"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "不把 KB 事后记录要求明确写成完成条件，而是让它保持隐含。"
+          },
+          "if": {
+            "notes": "当当前 Codex 运行时处理一个非平凡仓库任务，并且任务同时包含主要交付物与 KB 记录工作，例如事后观察、记录器步骤或结构化写回时适用。"
+          },
+          "predict": {
+            "alternatives": [
+              {
+                "result": "KB 记录工作更可能在任务关闭前完成。",
+                "when": "KB 事后记录被写成明确的完成门槛"
+              }
+            ],
+            "expected_result": "主要任务结果仍然可能完成，但 KB 写回、观察记录或事后检查更容易被跳过或执行不足。"
+          },
+          "title": "当完成条件保持隐含时，此 Codex 运行时更容易跳过 KB 事后记录",
+          "use": {
+            "guidance": "当 KB 写回很重要时，把它明确写入完成条件，然后在最终结束前检查是否应该记录观察、遗漏、路线缺口或卡片弱点。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
+      "legacy_content_digest": "c46ca3dae0a1c973d94c896389c7aa1420c01e89d22a4cf2e9d8028b733c45fc",
+      "legacy_related_card_candidates": [
+        "model-004"
+      ],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition"
+      ],
+      "operational_guidance": "When KB write-back matters, state it explicitly as part of done, then verify whether an observation, miss, route gap, or card weakness should be recorded before finalizing.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "accept-import-e9a3d9638094",
+          "last_action_type": "accept-import",
+          "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+          "moved_to_main_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+          "promoted_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+          "updated_at": "2026-04-28T13:35:30+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "5138cabed7a12212e076277e98aa98a65e87be2497215c9c04f4241402e23d62",
+          "created_at": "2026-04-25T08:20:23Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+          "source_path": "kb\\candidates\\cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "candidate",
+      "structured_extension_fields": {},
+      "tags": [
+        "codex",
+        "runtime",
+        "prompt-following",
+        "kb",
+        "postflight",
+        "done-condition"
+      ],
+      "title": "KB postflight is more likely to be skipped when the done condition stays implicit in this Codex runtime",
+      "trigger_keywords": [
+        "codex",
+        "runtime",
+        "postflight",
+        "done",
+        "kb",
+        "observation",
+        "feedback"
+      ],
+      "updated_at": "2026-04-24"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "confidence": 0.64,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition.",
+        "type": "Method"
+      },
+      "alternative-claim-1": {
+        "active": false,
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "confidence": 0.64,
+        "id": "alternative-claim-1",
+        "importance": 0.6,
+        "projection_role": "alternative_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "role": "alternative_result",
+        "scope": "public",
+        "text": "KB bookkeeping is more likely to be completed before the task is closed.",
+        "type": "Claim"
+      },
+      "alternative-context-1": {
+        "active": false,
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "confidence": 0.64,
+        "id": "alternative-context-1",
+        "importance": 0.6,
+        "projection_role": "alternative_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "role": "alternative_context",
+        "scope": "public",
+        "text": "KB postflight is written as an explicit done gate",
+        "type": "Context"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "confidence": 0.64,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+        "confidence": 0.64,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f5d44c5ebd4a84f122d609daae0c59c6d92952a4904591aee8d54a90fac34f7e",
+            "independence_group": "ind-d0925eea15f259a35d922af21783516bfde758cabf856377427f41f841c40caf",
+            "origin_kind": "observed_event",
+            "source_date": "2026-04-20",
+            "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When the active Codex runtime is handling a non-trivial repository task that has both a main deliverable and KB bookkeeping work such as postflight observation, recorder steps, or structured write-back.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:acffabbc163b277a75d1b93554d4343a15a26371ff19df91e681e2335f5a3128",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.64,
+    "cross_index": [
+      "codex/workflow/postflight",
+      "prompting/done-condition",
+      "system/knowledge-library/retrieval"
+    ],
+    "domain_path": [
+      "codex",
+      "runtime-behavior",
+      "prompt-following"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "不把 KB 事后记录要求明确写成完成条件，而是让它保持隐含。"
+        },
+        "if": {
+          "notes": "当当前 Codex 运行时处理一个非平凡仓库任务，并且任务同时包含主要交付物与 KB 记录工作，例如事后观察、记录器步骤或结构化写回时适用。"
+        },
+        "predict": {
+          "alternatives": [
+            {
+              "result": "KB 记录工作更可能在任务关闭前完成。",
+              "when": "KB 事后记录被写成明确的完成门槛"
+            }
+          ],
+          "expected_result": "主要任务结果仍然可能完成，但 KB 写回、观察记录或事后检查更容易被跳过或执行不足。"
+        },
+        "title": "当完成条件保持隐含时，此 Codex 运行时更容易跳过 KB 事后记录",
+        "use": {
+          "guidance": "当 KB 写回很重要时，把它明确写入完成条件，然后在最终结束前检查是否应该记录观察、遗漏、路线缺口或卡片弱点。"
+        }
+      }
+    },
+    "id": "cand-2026-04-20-codex-runtime-kb-postflight",
+    "if": {
+      "notes": "When the active Codex runtime is handling a non-trivial repository task that has both a main deliverable and KB bookkeeping work such as postflight observation, recorder steps, or structured write-back."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition"
+    ],
+    "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b",
+    "organization_cleanup": {
+      "last_action_id": "accept-import-e9a3d9638094",
+      "last_action_type": "accept-import",
+      "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+      "moved_to_main_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+      "promoted_from": "kb/imports/liuyingxuvka-main/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+      "updated_at": "2026-04-28T13:35:30+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "5138cabed7a12212e076277e98aa98a65e87be2497215c9c04f4241402e23d62",
+      "created_at": "2026-04-25T08:20:23Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
+      "source_path": "kb\\candidates\\cand-2026-04-20-codex-runtime-kb-postflight.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [
+        {
+          "result": "KB bookkeeping is more likely to be completed before the task is closed.",
+          "when": "KB postflight is written as an explicit done gate"
+        }
+      ],
+      "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
+    },
+    "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [
+      "model-004"
+    ],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-20",
+        "origin": "Repeated observations from Codex task threads in this repository while tightening KB preflight and postflight behavior."
+      }
+    ],
+    "status": "candidate",
+    "tags": [
+      "codex",
+      "runtime",
+      "prompt-following",
+      "kb",
+      "postflight",
+      "done-condition"
+    ],
+    "title": "KB postflight is more likely to be skipped when the done condition stays implicit in this Codex runtime",
+    "trigger_keywords": [
+      "codex",
+      "runtime",
+      "postflight",
+      "done",
+      "kb",
+      "observation",
+      "feedback"
+    ],
+    "type": "model",
+    "updated_at": "2026-04-24",
+    "use": {
+      "guidance": "When KB write-back matters, state it explicitly as part of done, then verify whether an observation, miss, route gap, or card weakness should be recorded before finalizing."
+    }
+  },
+  "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

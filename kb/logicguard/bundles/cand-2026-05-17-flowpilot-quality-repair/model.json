@@ -1,0 +1,233 @@
+{
+  "acceptance": {
+    "claim-root": {
+      "no_undefeated_rebuttal": true,
+      "scope_match": true,
+      "warrant_required": true
+    }
+  },
+  "blocks": {
+    "card-argument": {
+      "acceptance_conditions": {
+        "root_claim": "claim-root"
+      },
+      "authority_scope": "public",
+      "card_id": "cand-2026-05-17-flowpilot-quality-repair",
+      "diagnostics": [
+        "missing_role:evidence",
+        "missing_role:warrant",
+        "missing_role:assumption",
+        "missing_role:opposition",
+        "missing_role:boundary"
+      ],
+      "id": "card-argument",
+      "input_nodes": [
+        "context",
+        "action"
+      ],
+      "level": "card",
+      "member_nodes": [
+        "claim-root",
+        "context",
+        "action"
+      ],
+      "model_card_role": "argument_card",
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "output_claims": [
+        "claim-root"
+      ],
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:9993a38a83ac9cfab0c82c14429add8abdf3b00ef8697710ba3cc23ee61e1e82",
+          "independence_group": "ind-5fbf1debababad73c516a5f99e5cdc4ddbf3a71c209b65d4ff6ff42ab90789e7",
+          "origin_kind": "imported_record",
+          "source_date": "2026-05-17",
+          "source_id": "card:cand-2026-05-17-flowpilot-quality-repair:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/flowpilot/prompt-boundaries/cand-2026-05-17-flowpilot-quality-repair.yaml"
+        }
+      ],
+      "root_claim": "claim-root",
+      "title": "FlowPilot quality repair wording must be role-scoped"
+    }
+  },
+  "edges": [
+    {
+      "explanation": "Applicability context bounds the prediction.",
+      "id": "edge-001-context-contextualizes-claim-root",
+      "source": "context",
+      "target": "claim-root",
+      "type": "contextualizes",
+      "weight": 1.0
+    },
+    {
+      "explanation": "The predicted result is conditional on this action or input.",
+      "id": "edge-002-action-derives-claim-root",
+      "source": "action",
+      "target": "claim-root",
+      "type": "derives",
+      "weight": 1.0
+    }
+  ],
+  "hierarchy": {},
+  "model": {
+    "alternatives": [],
+    "authority_schema": "khaos-brain.logicguard-authority.v1",
+    "authority_scope": "public",
+    "builder": "local_kb.logicguard_models:v1",
+    "card_id": "cand-2026-05-17-flowpilot-quality-repair",
+    "card_type": "heuristic",
+    "confidence": 0.89,
+    "cross_index": [
+      "OpenSpec",
+      "FlowGuard",
+      "FlowPilot",
+      "work-packets",
+      "reviewer-boundary"
+    ],
+    "declared_scope": "public",
+    "display_source": [
+      {
+        "date": "2026-05-17",
+        "origin": "FlowGuardProjectAutopilot_20260430 role-scoped-quality-repair-prompts implementation on 2026-05-17"
+      }
+    ],
+    "domain_path": [
+      "repository",
+      "flowpilot",
+      "prompt-boundaries"
+    ],
+    "i18n": {},
+    "id": "khaos-card-cand-2026-05-17-flowpilot-quality-repair-f712c73f1cb7",
+    "legacy_content_digest": "61ecd686d2221712aa83401d542436647824b7c4e58d0874bde9ff1478084cac",
+    "legacy_related_card_candidates": [],
+    "open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "operational_guidance": "Avoid blanket 'all packages fix bugs directly' wording. Model role authority with FlowGuard/OpenSpec before broad prompt changes and add negative tests for reviewer/officer direct-repair leakage.",
+    "projection_extensions": {
+      "organization_cleanup": {
+        "last_action_id": "promote-card-1f7735b4a1b8",
+        "last_action_type": "promote-card",
+        "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+        "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml",
+        "promoted_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml",
+        "updated_at": "2026-05-17T13:36:39+00:00"
+      },
+      "organization_proposal": {
+        "adoption_state": "",
+        "content_hash": "d0c0dea77c8f198cda2047d26dcda2dcde705133aea7cf328c55e4a8bb43f2ba",
+        "created_at": "2026-05-17T11:13:25Z",
+        "organization_id": "sandbox",
+        "original_status": "candidate",
+        "proposal_kind": "new-card",
+        "source_commit": "",
+        "source_entry_id": "cand-2026-05-17-flowpilot-quality-repair",
+        "source_path": "kb\\candidates\\cand-2026-05-17-flowpilot-quality-repair.yaml",
+        "source_repo": ""
+      }
+    },
+    "root_claim": "claim-root",
+    "schema_version": "researchguard.logic.model-store.v1",
+    "status": "trusted",
+    "structured_extension_fields": {},
+    "tags": [
+      "flowpilot",
+      "prompt-boundary",
+      "quality-repair",
+      "reviewer",
+      "flowguard"
+    ],
+    "title": "FlowPilot quality repair wording must be role-scoped",
+    "trigger_keywords": [
+      "工作包",
+      "PM",
+      "发现bug直接修",
+      "reviewer",
+      "审查者",
+      "quality repair"
+    ],
+    "updated_at": "2026-05-17"
+  },
+  "nodes": {
+    "action": {
+      "active": false,
+      "card_id": "cand-2026-05-17-flowpilot-quality-repair",
+      "confidence": 0.89,
+      "id": "action",
+      "importance": 0.6,
+      "projection_role": "action_under_consideration",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:9993a38a83ac9cfab0c82c14429add8abdf3b00ef8697710ba3cc23ee61e1e82",
+          "independence_group": "ind-5fbf1debababad73c516a5f99e5cdc4ddbf3a71c209b65d4ff6ff42ab90789e7",
+          "origin_kind": "imported_record",
+          "source_date": "2026-05-17",
+          "source_id": "card:cand-2026-05-17-flowpilot-quality-repair:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/flowpilot/prompt-boundaries/cand-2026-05-17-flowpilot-quality-repair.yaml"
+        }
+      ],
+      "role": "action_under_consideration",
+      "scope": "public",
+      "text": "Add in-scope self-check/fix/recheck wording only to executable worker/current-node/repair packets; for research/material/officer prompts limit correction to the agent's own report/model/evidence; for reviewer prompts add anti-repair wording and route target defects back to PM or repair workers.",
+      "type": "Method"
+    },
+    "claim-root": {
+      "active": false,
+      "card_id": "cand-2026-05-17-flowpilot-quality-repair",
+      "confidence": 0.89,
+      "id": "claim-root",
+      "importance": 0.9,
+      "projection_role": "predicted_result",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:9993a38a83ac9cfab0c82c14429add8abdf3b00ef8697710ba3cc23ee61e1e82",
+          "independence_group": "ind-5fbf1debababad73c516a5f99e5cdc4ddbf3a71c209b65d4ff6ff42ab90789e7",
+          "origin_kind": "imported_record",
+          "source_date": "2026-05-17",
+          "source_id": "card:cand-2026-05-17-flowpilot-quality-repair:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/flowpilot/prompt-boundaries/cand-2026-05-17-flowpilot-quality-repair.yaml"
+        }
+      ],
+      "role": "predicted_result",
+      "scope": "public",
+      "text": "Workers improve completion quality without giving reviewers, officers, or evidence gatherers authority to directly modify artifacts outside their role.",
+      "type": "Claim"
+    },
+    "context": {
+      "active": false,
+      "card_id": "cand-2026-05-17-flowpilot-quality-repair",
+      "confidence": 0.89,
+      "id": "context",
+      "importance": 0.6,
+      "projection_role": "applicability_context",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:9993a38a83ac9cfab0c82c14429add8abdf3b00ef8697710ba3cc23ee61e1e82",
+          "independence_group": "ind-5fbf1debababad73c516a5f99e5cdc4ddbf3a71c209b65d4ff6ff42ab90789e7",
+          "origin_kind": "imported_record",
+          "source_date": "2026-05-17",
+          "source_id": "card:cand-2026-05-17-flowpilot-quality-repair:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/flowpilot/prompt-boundaries/cand-2026-05-17-flowpilot-quality-repair.yaml"
+        }
+      ],
+      "role": "applicability_context",
+      "scope": "public",
+      "text": "When changing FlowPilot PM work packets or role prompts to require quality self-checks after work completion.",
+      "type": "Context"
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "logicguard_model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:a969b68dc57c9b3e5eb824bb682c68809fd060e61fec61a19c4745bf30c24743",
+  "entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:2a634ef94ab2cbde6eb84e512cccf6be79f24248b6124f09f41313e10d7e9f90",
+    "created_at": "2026-08-01T09:03:02.209793Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:a2412b4fa7c28f8591cf702ca98277f8ec6230ca9ea02c74b7e8b5283dda2972",
+        "independence_group": "ind-78c864da0d1be13b71b9c1a748226b33180c3efa0283735578c921765ca92213",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:cc0db28765c103a0e3475cd1f9b36c694f6e58be70cb73f59a2d12df31856d28",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
+          "revision": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:5c7b63da5292fab890975eae87c523a1f4d7f9d0861c898434e6f6eaf071a748",
+    "revision": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:791b02b509b01a7629697eb8591336e5ba2e9e376e860c286d4d98c343b64bc6",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:d5063bdedd0adbfba284b4889f0a7d68497223a2cd78984934815df57ce98452",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:e53952217a8ec91f088e8e198114cba279fe432ea615a2b128f4ca28b7bbac39",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:5b47246e95e5775ec3e56e5658f27e2d87c254cdf08d070440a5e5ad30968511",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:03ccafeb3785554324a77502c4df14c644f2a5a3c81eb5297a57997aa474efa6",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:c3ad210e455903206dbc532a5a75d02f6f2c62c8b55434c6cca6f9f068a1abd2",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:50e9ee54c66fbee7f4d85b42dbdf75b52fcb6c2c680b15124eabda8718093e5c",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:17620995f9ad22f38ed7127b435c1a93aa91cbad2d17e82b3d37325bfba78e49",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:2a634ef94ab2cbde6eb84e512cccf6be79f24248b6124f09f41313e10d7e9f90",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-04-27-skill-prompt-changes-nee",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+            "independence_group": "ind-0313f3a280380c90043e6f5571b695766f0806df5b554e9162c0c11d37f281cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-27",
+            "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Repository-managed skill changes need installer refresh plus repo prompt checks"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-04-27-skill-prompt-changes-nee",
+      "card_type": "heuristic",
+      "confidence": 0.89,
+      "cross_index": [],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-27",
+          "origin": "Current review of GitHub-added CI/license files and Architect prompt action"
+        }
+      ],
+      "domain_path": [
+        "system",
+        "knowledge-library",
+        "installation"
+      ],
+      "i18n": {},
+      "id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
+      "legacy_content_digest": "cd47ba9f5c14f0819c4f06b2d38327609ca27071d48c728d1bce703692ac030d",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "promote-card-2da9b173d3fc",
+          "last_action_type": "promote-card",
+          "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml",
+          "updated_at": "2026-04-28T13:35:30+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "b5c13745e6881d577d72b9fd23a8ae37205bc9828b72bd99ca45f7bcab4e069e",
+          "created_at": "2026-04-28T11:14:22Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
+          "source_path": "kb\\candidates\\cand-2026-04-27-skill-prompt-changes-nee.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "install",
+        "skills",
+        "local-sync",
+        "validation"
+      ],
+      "title": "Repository-managed skill changes need installer refresh plus repo prompt checks",
+      "trigger_keywords": [
+        "skill prompt change local software sync install check repository prompt"
+      ],
+      "updated_at": "2026-04-27"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-04-27-skill-prompt-changes-nee",
+        "confidence": 0.89,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+            "independence_group": "ind-0313f3a280380c90043e6f5571b695766f0806df5b554e9162c0c11d37f281cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-27",
+            "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-04-27-skill-prompt-changes-nee",
+        "confidence": 0.89,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+            "independence_group": "ind-0313f3a280380c90043e6f5571b695766f0806df5b554e9162c0c11d37f281cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-27",
+            "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-04-27-skill-prompt-changes-nee",
+        "confidence": 0.89,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+            "independence_group": "ind-0313f3a280380c90043e6f5571b695766f0806df5b554e9162c0c11d37f281cc",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-27",
+            "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When repository-managed KB skill prompts or automation-facing skill files are changed and the user asks whether the local software is synced or ready.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:cc0db28765c103a0e3475cd1f9b36c694f6e58be70cb73f59a2d12df31856d28",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.89,
+    "cross_index": [],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "installation"
+    ],
+    "id": "cand-2026-04-27-skill-prompt-changes-nee",
+    "if": {
+      "notes": "When repository-managed KB skill prompts or automation-facing skill files are changed and the user asks whether the local software is synced or ready."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "logicguard_model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57",
+    "organization_cleanup": {
+      "last_action_id": "promote-card-2da9b173d3fc",
+      "last_action_type": "promote-card",
+      "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-04-27-skill-prompt-changes-nee.yaml",
+      "updated_at": "2026-04-28T13:35:30+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "b5c13745e6881d577d72b9fd23a8ae37205bc9828b72bd99ca45f7bcab4e069e",
+      "created_at": "2026-04-28T11:14:22Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
+      "source_path": "kb\\candidates\\cand-2026-04-27-skill-prompt-changes-nee.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
+    },
+    "projection_digest": "sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-27",
+        "origin": "Current review of GitHub-added CI/license files and Architect prompt action"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "install",
+      "skills",
+      "local-sync",
+      "validation"
+    ],
+    "title": "Repository-managed skill changes need installer refresh plus repo prompt checks",
+    "trigger_keywords": [
+      "skill prompt change local software sync install check repository prompt"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-04-27",
+    "use": {
+      "guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts."
+    }
+  },
+  "projection_digest": "sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}
