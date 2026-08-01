@@ -84,11 +84,11 @@ logicguard_revision_id: rev-af47969b76a831b3a98e2bcaa8b7807d532a2a78379c5f231dd3
 logicguard_mesh_id: khaos-brain-public
 logicguard_mesh_revision_id: mesh-rev-8cdea60321d6ab4f83c88767e0bd9390e8128b8c8e36f9fb1881fbfcdb45bfd7
 projection_schema_version: khaos-brain.card-projection.v1
-authority_generation_id: org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e
+authority_generation_id: org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1
 logicguard_open_role_gaps:
 - evidence
 - warrant
 - assumption
 - opposition
 - boundary
-projection_digest: sha256:98d4c77713f77ec200f0a50b0c6d883d9043b50d2cf7303c7f243fce66560ce3
+projection_digest: sha256:c2b7a7c818cd88b3e411fd767474369a914fa41710d59af54dfe8ed231532d60

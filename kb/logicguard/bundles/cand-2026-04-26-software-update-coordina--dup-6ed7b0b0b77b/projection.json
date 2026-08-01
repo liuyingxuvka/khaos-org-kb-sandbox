@@ -2,7 +2,7 @@
   "action": {
     "description": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -79,7 +79,7 @@
     "alternatives": [],
     "expected_result": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable."
   },
-  "projection_digest": "sha256:8949fd59e1ccd423297dd26fa8ab7eb054957e8001add1d157c0c8546381e2b1",
+  "projection_digest": "sha256:c183571942c01a80d138aff41334809846cddc84830ba87bb6fb3b135e9ae107",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-recovery-update-skill-mu",

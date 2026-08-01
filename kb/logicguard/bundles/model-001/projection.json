@@ -2,7 +2,7 @@
   "action": {
     "description": "Start deep root-cause analysis immediately without checking dependency version or changelog."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.88,
   "cross_index": [
@@ -40,7 +40,7 @@
     ],
     "expected_result": "Investigation time will likely increase and obvious causes may be missed."
   },
-  "projection_digest": "sha256:d13c52bcdc0228ee328b75f9d3024237210a854affbf40a93c0a6742698f8034",
+  "projection_digest": "sha256:89c0da30dc06ab5346f3545e09791361bf1e72d2d6a7b68b573b536311597ed9",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "model-004"
