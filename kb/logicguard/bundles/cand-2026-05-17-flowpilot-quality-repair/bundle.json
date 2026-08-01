@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:49b180b44abdfba6a18a6ca0dd226229077c83e643356006c9a54d0850005794",
+  "bundle_digest": "sha256:f5f0823d3412368e51f921522a6485fffe35d1db8268c1fa80bc0faff950f00f",
   "entry_id": "cand-2026-05-17-flowpilot-quality-repair",
-  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:36f5c443a0aa2fe3244af1b6ede7d78656273e9844fe908ba6073591d2572237",
-    "created_at": "2026-08-01T13:08:19.346815Z",
+    "created_at": "2026-08-01T13:12:58.490601Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -405,7 +405,7 @@
     "action": {
       "description": "Add in-scope self-check/fix/recheck wording only to executable worker/current-node/repair packets; for research/material/officer prompts limit correction to the agent's own report/model/evidence; for reviewer prompts add anti-repair wording and route target defects back to PM or repair workers."
     },
-    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+    "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [
@@ -461,7 +461,7 @@
       "alternatives": [],
       "expected_result": "Workers improve completion quality without giving reviewers, officers, or evidence gatherers authority to directly modify artifacts outside their role."
     },
-    "projection_digest": "sha256:947e20901177d7c806ef0ab6b6306dcef28d72e081511cabcd5973ac8d1cc09f",
+    "projection_digest": "sha256:f134cc570e4b92415b9206fac291b1b330c63e7de6d115b39173debd6b6b190f",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -494,6 +494,6 @@
       "guidance": "Avoid blanket 'all packages fix bugs directly' wording. Model role authority with FlowGuard/OpenSpec before broad prompt changes and add negative tests for reviewer/officer direct-repair leakage."
     }
   },
-  "projection_digest": "sha256:947e20901177d7c806ef0ab6b6306dcef28d72e081511cabcd5973ac8d1cc09f",
+  "projection_digest": "sha256:f134cc570e4b92415b9206fac291b1b330c63e7de6d115b39173debd6b6b190f",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

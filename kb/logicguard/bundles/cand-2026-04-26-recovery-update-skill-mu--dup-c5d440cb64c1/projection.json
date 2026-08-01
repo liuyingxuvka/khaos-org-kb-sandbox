@@ -2,7 +2,7 @@
   "action": {
     "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.82,
   "cross_index": [
@@ -79,7 +79,7 @@
     "alternatives": [],
     "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
   },
-  "projection_digest": "sha256:b8ddf94fc20ed5b59bf9864fec21e8162e590dec6caebdcdc80dba0d5e69030b",
+  "projection_digest": "sha256:ce2fcb18f804e687cc81e743be3930c009eb4f0a32668627d02700e15dc071ae",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-software-update-coordina",

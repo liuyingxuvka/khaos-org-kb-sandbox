@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:858af2ea129abb0927fad85e12d0491d4d0f7fe37d1973517c386b5eb6e55ac2",
+  "bundle_digest": "sha256:44e7c18a48dfb458201e9a30a3c404180b9b6eeea149dab5c269f3be8bf0b9da",
   "entry_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
-  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:185614dc1c1053f818f67cfc9373ffeba9b2f0f3a7cf87160d2bf1df2fff9c57",
-    "created_at": "2026-08-01T13:08:15.028187Z",
+    "created_at": "2026-08-01T13:12:56.178344Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -425,7 +425,7 @@
     "action": {
       "description": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed."
     },
-    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+    "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [
@@ -502,7 +502,7 @@
       "alternatives": [],
       "expected_result": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable."
     },
-    "projection_digest": "sha256:8949fd59e1ccd423297dd26fa8ab7eb054957e8001add1d157c0c8546381e2b1",
+    "projection_digest": "sha256:c183571942c01a80d138aff41334809846cddc84830ba87bb6fb3b135e9ae107",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "cand-2026-04-26-recovery-update-skill-mu",
@@ -535,6 +535,6 @@
       "guidance": "Do not let the UI perform the update directly. Do not let Architect upgrade while a desktop UI process is running. While status is upgrading, launchers should refuse to open the UI and show a short updating message."
     }
   },
-  "projection_digest": "sha256:8949fd59e1ccd423297dd26fa8ab7eb054957e8001add1d157c0c8546381e2b1",
+  "projection_digest": "sha256:c183571942c01a80d138aff41334809846cddc84830ba87bb6fb3b135e9ae107",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

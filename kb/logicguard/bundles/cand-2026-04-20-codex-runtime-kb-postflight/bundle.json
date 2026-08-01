@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:51635d39c15dedba1aa99ac203cb826c5a5bedfdaa4744b5cb21eee06bdedd6e",
+  "bundle_digest": "sha256:19e01f3fa3a380c39a859a4e1bec2307d620e43f3c15c7d722fc7c6d5b946933",
   "entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
-  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:a3f7954d5f3f0befd5ffb879d095ffc05832a20e4b6afa23fbd33f25e1923602",
-    "created_at": "2026-08-01T13:08:12.060921Z",
+    "created_at": "2026-08-01T13:12:54.348342Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -499,7 +499,7 @@
     "action": {
       "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
     },
-    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+    "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
     "authority_scope": "public",
     "confidence": 0.64,
     "cross_index": [
@@ -580,7 +580,7 @@
       ],
       "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
     },
-    "projection_digest": "sha256:db90a784c1e55b1810090b1da497f61c24ffa691d189ec517edb5acb33390df3",
+    "projection_digest": "sha256:0075e9dd83d58d24e49a1a8a3215574ccef56530f797b32736458652c3d97441",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "model-004"
@@ -617,6 +617,6 @@
       "guidance": "When KB write-back matters, state it explicitly as part of done, then verify whether an observation, miss, route gap, or card weakness should be recorded before finalizing."
     }
   },
-  "projection_digest": "sha256:db90a784c1e55b1810090b1da497f61c24ffa691d189ec517edb5acb33390df3",
+  "projection_digest": "sha256:0075e9dd83d58d24e49a1a8a3215574ccef56530f797b32736458652c3d97441",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

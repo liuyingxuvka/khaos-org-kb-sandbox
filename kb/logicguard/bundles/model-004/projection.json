@@ -2,7 +2,7 @@
   "action": {
     "description": "Do a quick route-first scan of the local KB before substantive work, using the best available route hint for the task direction."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.96,
   "cross_index": [
@@ -44,7 +44,7 @@
     ],
     "expected_result": "Stored models, constraints, and prior lessons are more likely to surface before work begins, which usually reduces re-derivation, missed expectations, and avoidable rework."
   },
-  "projection_digest": "sha256:77bfa725cc3d76ecaa2999a1cf66a490cf1ccd1b61453c4501b2a1ee3562a098",
+  "projection_digest": "sha256:c7b0a6786506f51df5c0fc42a0df4afdc208e04ea695bb90d5d863a190bcf47e",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

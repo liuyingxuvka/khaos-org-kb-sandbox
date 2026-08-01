@@ -2,7 +2,7 @@
   "action": {
     "description": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.74,
   "cross_index": [
@@ -72,7 +72,7 @@
     "alternatives": [],
     "expected_result": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset."
   },
-  "projection_digest": "sha256:6cb72a892ce42e397249dc898efd0ee93ee8b6b1cc76b88fd9a4542effa4ce11",
+  "projection_digest": "sha256:fef5cbb5a0f25cb22676ecd2322519a8f0f5acbae0275ad71dfdc6e21f6f4f13",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

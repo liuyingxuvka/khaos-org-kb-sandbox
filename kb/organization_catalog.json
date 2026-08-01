@@ -18,7 +18,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-f7586e2fdfae54c742be47bedec8e559c0604a5ffcc98a0da3ab02647cdec62b"
       },
-      "bundle_digest": "sha256:553d00f6850fd87858c236d913966d8ce2a0c94986d6ab1ca7f6f1443e50bec4",
+      "bundle_digest": "sha256:21b5caae553b55292488c82fedd5d99e990e6222d96ce8275716a53d496f280f",
       "bundle_path": "kb/logicguard/bundles/auto-merge-smoke-20260424/bundle.json",
       "entry_id": "auto-merge-smoke-20260424",
       "lifecycle_status": "rejected",
@@ -26,11 +26,11 @@
       "mesh_path": "kb/logicguard/bundles/auto-merge-smoke-20260424/mesh.json",
       "model_digest": "sha256:a5352a76ac808409b62180be45e849bd2e3f0f6ca0fad6bccdf30d221312ffc0",
       "model_path": "kb/logicguard/bundles/auto-merge-smoke-20260424/model.json",
-      "projection_digest": "sha256:2c3fc3df9dfd0beb14b3d5248a6152637df23f7dc8a90fb70431f310957dc769",
+      "projection_digest": "sha256:fe1f7894234bb9257a778070828749c12fb1dc24692f9ff590b36eee34416f35",
       "projection_path": "kb/logicguard/bundles/auto-merge-smoke-20260424/projection.json",
-      "projection_sha256": "b4b31be40712ec7049116f08a2613bfc19d21df4dd7a78863b4adc771d01787b",
+      "projection_sha256": "cc5ccba0db7883e1dbc3ea8a0f0275edabf77255d4cc1f6997bdea6f4b8e859b",
       "source_path": "kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml",
-      "source_sha256": "6bfab656e67e2d6e493a49ec6772568addcca974f2be0c07ed040681ee2be7eb"
+      "source_sha256": "91434c65794a596c994c53c8cd5e904f0ae3ee35a9c7253e4531f9eeb6a0a6ec"
     },
     {
       "active": true,
@@ -43,7 +43,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-4dc2f3b61fcd891bd6a167c3ce9da2bc711108e283a36b8d3f046c0d14d21bef"
       },
-      "bundle_digest": "sha256:51635d39c15dedba1aa99ac203cb826c5a5bedfdaa4744b5cb21eee06bdedd6e",
+      "bundle_digest": "sha256:19e01f3fa3a380c39a859a4e1bec2307d620e43f3c15c7d722fc7c6d5b946933",
       "bundle_path": "kb/logicguard/bundles/cand-2026-04-20-codex-runtime-kb-postflight/bundle.json",
       "entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
       "lifecycle_status": "candidate",
@@ -51,11 +51,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-04-20-codex-runtime-kb-postflight/mesh.json",
       "model_digest": "sha256:81de2d0a507381af618d29a410f77bcb0a087dbbdea81e43544b935e4b156a35",
       "model_path": "kb/logicguard/bundles/cand-2026-04-20-codex-runtime-kb-postflight/model.json",
-      "projection_digest": "sha256:db90a784c1e55b1810090b1da497f61c24ffa691d189ec517edb5acb33390df3",
+      "projection_digest": "sha256:0075e9dd83d58d24e49a1a8a3215574ccef56530f797b32736458652c3d97441",
       "projection_path": "kb/logicguard/bundles/cand-2026-04-20-codex-runtime-kb-postflight/projection.json",
-      "projection_sha256": "c19028cca1b93f60108b395971772c5b58800c9a8d127ab090d5ae1694c068d4",
+      "projection_sha256": "eb8603ecb72849607c63f803eb35fb3a68cf86ee72fa89e79f4aa4b894b534f4",
       "source_path": "kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml",
-      "source_sha256": "a1a84c84a4a09b0e41b2acb67224f5e675456a40bade67c9ed2af82480667d60"
+      "source_sha256": "958e78429de8c9a7f0ac9fc614040045dc05ff92c7a6bfd8541e7b37603a1e2b"
     },
     {
       "active": true,
@@ -68,7 +68,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-878401c433d7d0c625003cb780592827f00dfe77efe7f06ad8fa7da530ce7eab"
       },
-      "bundle_digest": "sha256:d433bc996c66d6974cda8cdb0c1a59cfa087efd2f3b92896f5f342101895b74b",
+      "bundle_digest": "sha256:79e55ceda9932fa0dcca9cd2b856c3029711aae543531925cfda0318fc3bd990",
       "bundle_path": "kb/logicguard/bundles/cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1/bundle.json",
       "entry_id": "cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1",
       "lifecycle_status": "candidate",
@@ -76,11 +76,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1/mesh.json",
       "model_digest": "sha256:22504d67b02800a821b3aa23fb8306604a57e1bc3851fdc978e3297093504704",
       "model_path": "kb/logicguard/bundles/cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1/model.json",
-      "projection_digest": "sha256:b8ddf94fc20ed5b59bf9864fec21e8162e590dec6caebdcdc80dba0d5e69030b",
+      "projection_digest": "sha256:ce2fcb18f804e687cc81e743be3930c009eb4f0a32668627d02700e15dc071ae",
       "projection_path": "kb/logicguard/bundles/cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1/projection.json",
-      "projection_sha256": "3c3ad4d1c6d235814b13b30eac935f6e93c3400f4b659d56e20d7b7da5f16e25",
+      "projection_sha256": "d6cfd1ecf6b9732b77c9789ae6c4afb7573f93d6f72616d183bd44e14518542e",
       "source_path": "kb/main/system/knowledge-library/update/cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1.yaml",
-      "source_sha256": "a895f8f95f83f6439d08fa59ad9228779c9f73c0abc84dbab3abdabc6ce0a030"
+      "source_sha256": "b9310dbe6ebb42e314e5d4105c4fab7e7dc79e2afa21eebb88844bfd94930691"
     },
     {
       "active": true,
@@ -93,7 +93,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-e33588d1fc92e7e20aefcd3ac8bc78bac5d478db7c5f034910c59e420e62c4b7"
       },
-      "bundle_digest": "sha256:0ecc94fd79622583de637b0fd46a464e52ee7083e41b943959e2a60507739c4c",
+      "bundle_digest": "sha256:5e587d9fc467bcc05b2284c9c4dadaa80876e657f32f16fe85bbf7083fcc6cdb",
       "bundle_path": "kb/logicguard/bundles/cand-2026-04-26-release-audit-must-honor/bundle.json",
       "entry_id": "cand-2026-04-26-release-audit-must-honor",
       "lifecycle_status": "candidate",
@@ -101,11 +101,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-04-26-release-audit-must-honor/mesh.json",
       "model_digest": "sha256:9ed7afa3433af994098f1b8c445b6ffeff7890e2e5fb08d0d2d7a96bdfc079c5",
       "model_path": "kb/logicguard/bundles/cand-2026-04-26-release-audit-must-honor/model.json",
-      "projection_digest": "sha256:6cb72a892ce42e397249dc898efd0ee93ee8b6b1cc76b88fd9a4542effa4ce11",
+      "projection_digest": "sha256:fef5cbb5a0f25cb22676ecd2322519a8f0f5acbae0275ad71dfdc6e21f6f4f13",
       "projection_path": "kb/logicguard/bundles/cand-2026-04-26-release-audit-must-honor/projection.json",
-      "projection_sha256": "28069b264fddb1cb8b8f37c792944bba097a59ba6a45d08dcaeec1e34b2394e6",
+      "projection_sha256": "b340604415de82388bc8d0af81cf7377a1072a43d79b695f7657372bd2fcb453",
       "source_path": "kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml",
-      "source_sha256": "47d232d5e3304b655e440866b597d446d081706e419e693e233d86301c2a54c9"
+      "source_sha256": "06a87143c0fd5897a624a2433b0dafcc32d486dc15a0cd0b5af0565fa44d061a"
     },
     {
       "active": true,
@@ -118,7 +118,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-7d4b4a056adcb54a0af61ce2d446bceb18492bb66ab629fd1eb31a67b9ac2b9f"
       },
-      "bundle_digest": "sha256:858af2ea129abb0927fad85e12d0491d4d0f7fe37d1973517c386b5eb6e55ac2",
+      "bundle_digest": "sha256:44e7c18a48dfb458201e9a30a3c404180b9b6eeea149dab5c269f3be8bf0b9da",
       "bundle_path": "kb/logicguard/bundles/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b/bundle.json",
       "entry_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
       "lifecycle_status": "trusted",
@@ -126,11 +126,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b/mesh.json",
       "model_digest": "sha256:ed3b8785131146d27a7b26d3cc4b36f178a5ca26b14074c2edbcdd49dd70976e",
       "model_path": "kb/logicguard/bundles/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b/model.json",
-      "projection_digest": "sha256:8949fd59e1ccd423297dd26fa8ab7eb054957e8001add1d157c0c8546381e2b1",
+      "projection_digest": "sha256:c183571942c01a80d138aff41334809846cddc84830ba87bb6fb3b135e9ae107",
       "projection_path": "kb/logicguard/bundles/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b/projection.json",
-      "projection_sha256": "af35f8699767361471d9694059705e40251b717df16f6c5e8949a81e739cb65c",
+      "projection_sha256": "70e19fca4726e95d07989d73db42443bf22fefe93e75a7106fe8856fe8204540",
       "source_path": "kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b.yaml",
-      "source_sha256": "9d8c485f1c5abc3a6ae806c3383a987d925f44d5a7bc51b3258caf0d2846bdf5"
+      "source_sha256": "fff168a35e3341086f1b6dbc8102d443b25425b11b0c18dd703b35cd45275317"
     },
     {
       "active": true,
@@ -143,7 +143,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-23a2f5b8b6d616b7b85d29283e8e1af98557fac1746a27ef49ad17b9f9e3892a"
       },
-      "bundle_digest": "sha256:abf0f8dae9e2c12a53e01c07a39ce475308f85f7714e074cfbab6800ce8a3808",
+      "bundle_digest": "sha256:8b11fc6cdc7dfd297aff2c71eb10656a9fffe11aaea53aa5c3486e6e381ffcdf",
       "bundle_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b/bundle.json",
       "entry_id": "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b",
       "lifecycle_status": "candidate",
@@ -151,36 +151,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b/mesh.json",
       "model_digest": "sha256:94ac5b3d100f91adda176bc78536e066c115f7f85bdd3cb1d4aafbaca8b3f67e",
       "model_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b/model.json",
-      "projection_digest": "sha256:f6b70e4f2d5c2c834ba939fa60382221ecf694254bff2e0a6aed6bcc2f05d162",
+      "projection_digest": "sha256:30bb01d164139f8c130d799e5c63e581e72abf4c097fa1c708f531da78d298ad",
       "projection_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b/projection.json",
-      "projection_sha256": "527723ab3ee03a8e8b5f2ba88805c6aae80046275332d777c35a2806a97c8501",
+      "projection_sha256": "f54f51c182f9d632755892b2ec74042431c510c3024c166ff866a52dfa3b1d12",
       "source_path": "kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml",
-      "source_sha256": "8ea02cdf8f98eb83b9a0068277bd5118d0efec281ecc11d8cf52098a899bd886"
-    },
-    {
-      "active": true,
-      "binding": {
-        "authority_scope": "public",
-        "logicguard_block_id": "card-argument",
-        "logicguard_mesh_id": "khaos-brain-public",
-        "logicguard_mesh_revision_id": "mesh-rev-7e637bb4e33e258d550f49530afa82232c38afc53ec8801a36c3315e338215b5",
-        "logicguard_model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-81bdba14a6c4",
-        "logicguard_node_id": "claim-root",
-        "logicguard_revision_id": "rev-861a5811577f8f66b8cb84718418bd2cda56fa10055577825764d70a5658b2a0"
-      },
-      "bundle_digest": "sha256:eb10df5babe34f1bbe802200c284ed0453458d6906c7f1c8a83012f8e52f174d",
-      "bundle_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b/bundle.json",
-      "entry_id": "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b",
-      "lifecycle_status": "candidate",
-      "mesh_digest": "sha256:abfa6e86818d0edc34fb7187b93756ea7593e38e2e9e8911b30f6ab32882cbea",
-      "mesh_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b/mesh.json",
-      "model_digest": "sha256:bb4d5ad01550dbf2349fc72631bab83f0383ef2fc9c94c9d5f11b791feab87fc",
-      "model_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b/model.json",
-      "projection_digest": "sha256:96b92725dd49c33cb2870064b706568c40038705752261005a0491845a200e15",
-      "projection_path": "kb/logicguard/bundles/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b/projection.json",
-      "projection_sha256": "4fa180fea160aaf29196bc11119c3753afdd79ab1876117951738658fc9502b8",
-      "source_path": "kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b.yaml",
-      "source_sha256": "2dd4cab85b8e59de9d8bd2c229c5f288cee58b5927df3fc880cb837f25351cfc"
+      "source_sha256": "9ee9f468352867810cc5deef20f5b7756a4255f41e70e65b43ad53d6b6e2d53a"
     },
     {
       "active": true,
@@ -193,7 +168,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-af47969b76a831b3a98e2bcaa8b7807d532a2a78379c5f231dd3a051b87b73d6"
       },
-      "bundle_digest": "sha256:9207d04f1a0d847db5b0319857ffc77c2493cd5e52d0bc99707d5ea35cb2391e",
+      "bundle_digest": "sha256:ad9b61438b9f4f8f0b8c7fbb25883415b30fab0de269ebdb8a485f09b65ea5ec",
       "bundle_path": "kb/logicguard/bundles/cand-2026-05-08-flowpilot-repair-transac/bundle.json",
       "entry_id": "cand-2026-05-08-flowpilot-repair-transac",
       "lifecycle_status": "trusted",
@@ -201,11 +176,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-05-08-flowpilot-repair-transac/mesh.json",
       "model_digest": "sha256:bf9946f143a407752bc22216100addebe2163f5dbbd8cfb04e55114c65017cb3",
       "model_path": "kb/logicguard/bundles/cand-2026-05-08-flowpilot-repair-transac/model.json",
-      "projection_digest": "sha256:98d4c77713f77ec200f0a50b0c6d883d9043b50d2cf7303c7f243fce66560ce3",
+      "projection_digest": "sha256:c2b7a7c818cd88b3e411fd767474369a914fa41710d59af54dfe8ed231532d60",
       "projection_path": "kb/logicguard/bundles/cand-2026-05-08-flowpilot-repair-transac/projection.json",
-      "projection_sha256": "10f27b81748936654d65ed9ec08356809fde22ed8ad4d58bb6285eec9f567942",
+      "projection_sha256": "bd0070093a87532cb69302ce19b03a80d88e3419f6ae319900a4506d390272ad",
       "source_path": "kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml",
-      "source_sha256": "63cb01c094fcb2c23ff0236eb1516f8fee901e3267dcdc3c7c717039963c9939"
+      "source_sha256": "5ab4eb37a3cdcbeeb3b5d8d80c6245a786c313542f9552c0acfdeafc309818d7"
     },
     {
       "active": true,
@@ -218,7 +193,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-83e8f0adc94380b60ec7e821765d4c59377cb454e0065e58494f3fec61472a5e"
       },
-      "bundle_digest": "sha256:352d0e86182d86aae26ef60366c38cecdcf3503788f82de040084e499395876e",
+      "bundle_digest": "sha256:9cd61ff908f5d2535db607b88a773e73390883287ce0b4be73e59d2b07fd41fe",
       "bundle_path": "kb/logicguard/bundles/cand-2026-05-11-flowpilot-child-skill-st/bundle.json",
       "entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
       "lifecycle_status": "trusted",
@@ -226,11 +201,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-05-11-flowpilot-child-skill-st/mesh.json",
       "model_digest": "sha256:97994926222f3ff71743a32737da521d0320f16a793515d0912b75cb7ece1003",
       "model_path": "kb/logicguard/bundles/cand-2026-05-11-flowpilot-child-skill-st/model.json",
-      "projection_digest": "sha256:3d763498c2d42524707032c1f7f0efd926cd413716fcce774456fe47eb5ca9ad",
+      "projection_digest": "sha256:9569fc30257e93a3c6f3e6b2bf3c30c14dfbcad37d0f60a0b899412e0c55f201",
       "projection_path": "kb/logicguard/bundles/cand-2026-05-11-flowpilot-child-skill-st/projection.json",
-      "projection_sha256": "c9fe99a3426888005c481c806d73ab599bacf7b8228950685d534f27d514d727",
+      "projection_sha256": "9e2b0df0dfc185a64c2e38b053bcaa437760cc67f52794ab3dd2c0fb7aa0ca13",
       "source_path": "kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml",
-      "source_sha256": "95297d128411b25b7d84c815cb0f6e6db66f6b8a7cbd4a204f61bcac9d216a17"
+      "source_sha256": "b0c9f109f57c5ae9a0f2c67ed766c2294d8cc79d95a7899329b1831604213803"
     },
     {
       "active": true,
@@ -243,7 +218,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-a763242ab44d48cb7e7f3666bc85a628c7b17b4a3fa773d88914dd86da971929"
       },
-      "bundle_digest": "sha256:49b180b44abdfba6a18a6ca0dd226229077c83e643356006c9a54d0850005794",
+      "bundle_digest": "sha256:f5f0823d3412368e51f921522a6485fffe35d1db8268c1fa80bc0faff950f00f",
       "bundle_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-quality-repair/bundle.json",
       "entry_id": "cand-2026-05-17-flowpilot-quality-repair",
       "lifecycle_status": "trusted",
@@ -251,11 +226,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-quality-repair/mesh.json",
       "model_digest": "sha256:79ea56b5c3c202b8381da70c25b0e2b74c50dbdf3d01d12dde8aeef7f8bae797",
       "model_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-quality-repair/model.json",
-      "projection_digest": "sha256:947e20901177d7c806ef0ab6b6306dcef28d72e081511cabcd5973ac8d1cc09f",
+      "projection_digest": "sha256:f134cc570e4b92415b9206fac291b1b330c63e7de6d115b39173debd6b6b190f",
       "projection_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-quality-repair/projection.json",
-      "projection_sha256": "502828ba2322b6d01115402cee579ff4ba4fcf4a6415307dbe089aae2e3d09e5",
+      "projection_sha256": "452adf431a3efa7f85c7bbe3de94d66074c25a044b1adae4c40b28df9d1f2ddd",
       "source_path": "kb/main/repository/flowpilot/prompt-boundaries/cand-2026-05-17-flowpilot-quality-repair.yaml",
-      "source_sha256": "0e6f1b33d8c77d8270fa0804c71646f9922159e69edb777e77cc8973440847f9"
+      "source_sha256": "2a9460b1248b2bb99a7377c9f1464920c9b8fff85bb85116adde820a0d4609c7"
     },
     {
       "active": true,
@@ -268,7 +243,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-2d9ce95a5b8a8a63d5ec5693b404c11df3cce214841b671154ec969b259fbb6b"
       },
-      "bundle_digest": "sha256:07b7fe9dacff1d0350744ed43f464181f3b4c08452bad22581571a268158804e",
+      "bundle_digest": "sha256:9fbaf4ad4b74354ce6d59683b4abcd3ed92fe55c6914860de45dcc58e2dcbdff",
       "bundle_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-route-replacem/bundle.json",
       "entry_id": "cand-2026-05-17-flowpilot-route-replacem",
       "lifecycle_status": "trusted",
@@ -276,11 +251,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-route-replacem/mesh.json",
       "model_digest": "sha256:7a0f3813b67c9d3f28046304f1d86c332c865f3bf3aea93b11fe40393751e915",
       "model_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-route-replacem/model.json",
-      "projection_digest": "sha256:10d1c26ba2ff4ca1edd31e279e3c8f89740a6906319b580704bf5c981d853889",
+      "projection_digest": "sha256:0655e3dd6a9191f9296110e3a1dd8b71b978c9ba1190e2c1b8f865a85b3b6d4f",
       "projection_path": "kb/logicguard/bundles/cand-2026-05-17-flowpilot-route-replacem/projection.json",
-      "projection_sha256": "22077138294caa84b10fd686b1eddb7ba394efb854c8bb293758ca65f7b58edc",
+      "projection_sha256": "01230c1b28cbf634fabce54944bf4a917a9f3863edae8c6246f2c4d1842fb36c",
       "source_path": "kb/main/engineering/flowguard/flowpilot/route-mutation/cand-2026-05-17-flowpilot-route-replacem.yaml",
-      "source_sha256": "98cd073c8f5875decf93e30f8bb461da413cd29b74a2f5e01b3feadc12beb96b"
+      "source_sha256": "9be80e9d3a547dfc936a07d38f618fa6cbba9f75680b794d96d1805c28641204"
     },
     {
       "active": true,
@@ -293,7 +268,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-3dea0208355485304d9625c8f9ba81f1e2028ad2caf6a8e92356a0ca3fcd6e62"
       },
-      "bundle_digest": "sha256:09cf4cc22b392f32f69fddb33596adfdd5ad3675f5340538b445cf49a6d8547e",
+      "bundle_digest": "sha256:53bc0030eef5b7974b0adc596a81b41fd4e6a21f9ef5a24f20221dc48d29696d",
       "bundle_path": "kb/logicguard/bundles/cand-20260429T071120Z-inst677836cf-771be5/bundle.json",
       "entry_id": "cand-20260429T071120Z-inst677836cf-771be5",
       "lifecycle_status": "trusted",
@@ -301,11 +276,11 @@
       "mesh_path": "kb/logicguard/bundles/cand-20260429T071120Z-inst677836cf-771be5/mesh.json",
       "model_digest": "sha256:15c5e954e40605e12ec2252fbdcb2c301a7c6eddc0d65ef4646dccd7cbf2438a",
       "model_path": "kb/logicguard/bundles/cand-20260429T071120Z-inst677836cf-771be5/model.json",
-      "projection_digest": "sha256:26567dc0f958eed09b5bf67c99f0571d58d60a45b476ec82ecc2b0de9f7c0f4a",
+      "projection_digest": "sha256:0bd960951647a838dbcd02db49a129d65877df6229c9c211ce55afac4cfc5a2a",
       "projection_path": "kb/logicguard/bundles/cand-20260429T071120Z-inst677836cf-771be5/projection.json",
-      "projection_sha256": "a89819e9f0b1e478e248f9c196111b3eb891ddb8b90b61a2b5295629632fe07b",
+      "projection_sha256": "c47eb8ea73ebe492d1e4d0c95dd3f4274c7888a7731b3e31ce4516333d58c070",
       "source_path": "kb/main/system/knowledge-library/installation/cand-20260429T071120Z-inst677836cf-771be5.yaml",
-      "source_sha256": "2cec63904c93cdcefd1e46e65bd52c91dda46bd08324cb097ce4679ea9b5958e"
+      "source_sha256": "755ddc00aec9cb139f8cbef53899c4b9d5df8fde92e362b9b87c467fb08eb348"
     },
     {
       "active": true,
@@ -318,7 +293,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-4c133414010fac48a33c97b15c8706a6510ae676d65ee830908a338096c89785"
       },
-      "bundle_digest": "sha256:244e3c3da1d1339f8481b1dbf3bc01bbbf74478f17ffbdbc710334a7544b2690",
+      "bundle_digest": "sha256:2ff8cddb90ec0102664ae37183310ecd8595fe005e02a9fd003e11e59fbf3fdd",
       "bundle_path": "kb/logicguard/bundles/model-001/bundle.json",
       "entry_id": "model-001",
       "lifecycle_status": "trusted",
@@ -326,11 +301,11 @@
       "mesh_path": "kb/logicguard/bundles/model-001/mesh.json",
       "model_digest": "sha256:3484df5806ae1cc807646a871e81ebb4d5556d8a41990bcc997efb7f909915f7",
       "model_path": "kb/logicguard/bundles/model-001/model.json",
-      "projection_digest": "sha256:d13c52bcdc0228ee328b75f9d3024237210a854affbf40a93c0a6742698f8034",
+      "projection_digest": "sha256:89c0da30dc06ab5346f3545e09791361bf1e72d2d6a7b68b573b536311597ed9",
       "projection_path": "kb/logicguard/bundles/model-001/projection.json",
-      "projection_sha256": "0ac3bc9264ab65f5a5b1095a28112834ffc26e3e5ee586f95bddb0f7bf4159e6",
+      "projection_sha256": "6335319cfda4d4e4fc2edf67223ba320927cff8df3f93f037d59c559587ca0ff",
       "source_path": "kb/main/engineering/debugging/version-change/model-release-notes-first.yaml",
-      "source_sha256": "0fbae21b5b986da002e0b6ed0c44e940707abf0d89ff0fd821f4584e996e79df"
+      "source_sha256": "cd9450742970ff6ec37c81d4fced1eabe5f2d6d1e0b9217b70240822839db643"
     },
     {
       "active": true,
@@ -343,7 +318,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-93c1d17dc0bfe2f26ae977fed514da9c5905089662ec9348e7cff09ac7f2b671"
       },
-      "bundle_digest": "sha256:b97e51dd99c89cc9433c23e91a4eb54e420efdc3e458fffa87a99db8712614e0",
+      "bundle_digest": "sha256:d2218ba5eca2bb4e69997296f42d4711f30b867ea5ac587c548fbf37b4fb7824",
       "bundle_path": "kb/logicguard/bundles/model-004/bundle.json",
       "entry_id": "model-004",
       "lifecycle_status": "trusted",
@@ -351,11 +326,11 @@
       "mesh_path": "kb/logicguard/bundles/model-004/mesh.json",
       "model_digest": "sha256:d4131d9d87113452cb9331716f129792e8ad873b102105a19c99e510b7592d79",
       "model_path": "kb/logicguard/bundles/model-004/model.json",
-      "projection_digest": "sha256:77bfa725cc3d76ecaa2999a1cf66a490cf1ccd1b61453c4501b2a1ee3562a098",
+      "projection_digest": "sha256:c7b0a6786506f51df5c0fc42a0df4afdc208e04ea695bb90d5d863a190bcf47e",
       "projection_path": "kb/logicguard/bundles/model-004/projection.json",
-      "projection_sha256": "67d8d19cbb12e21c1f06ac3b218cf84d5ffa5b287f6ae22f083aac1be8545066",
+      "projection_sha256": "7f871934b1aa73200bc18bcba9c89ab06ef82e23e6a8c35f4a9c89bf85883e64",
       "source_path": "kb/main/system/knowledge-library/retrieval/model-local-kb-retrieval-first.yaml",
-      "source_sha256": "a586c7a17f863be29781f40a3964bc359e6e0952f9758504db45acb76fb6db11"
+      "source_sha256": "6ba79e466fdd2f5f93c9a34b9e4ee3c93917f1094a0597d5f47ed7198b74813b"
     },
     {
       "active": true,
@@ -368,7 +343,7 @@
         "logicguard_node_id": "claim-root",
         "logicguard_revision_id": "rev-3765968269359800c80e03287da6f8d821d8498814fcc4889a0220f7c86fcc6c"
       },
-      "bundle_digest": "sha256:296f33ce51c5ae17e4afef30a207c4ffa2a96e5f33048ff2e8bffb4be004f9be",
+      "bundle_digest": "sha256:87b1995c76e9b5a6d73fb75572076e5850fff614430353f47abb9d8992906661",
       "bundle_path": "kb/logicguard/bundles/sandbox-candidate-skill-use-observation/bundle.json",
       "entry_id": "sandbox-candidate-skill-use-observation",
       "lifecycle_status": "candidate",
@@ -376,19 +351,19 @@
       "mesh_path": "kb/logicguard/bundles/sandbox-candidate-skill-use-observation/mesh.json",
       "model_digest": "sha256:c5998beb4fb50884685fe72b1c15f1e6b5f8bd0fecd8df9f4bbf47f266fd7ffd",
       "model_path": "kb/logicguard/bundles/sandbox-candidate-skill-use-observation/model.json",
-      "projection_digest": "sha256:1e657605bb98115ff3838fd530fe19a94ecb3a929085798a0faf206af2055c35",
+      "projection_digest": "sha256:f902e6e47ebb453c60f3d13a5e76c22797922349b13f31e16dd95264213436d2",
       "projection_path": "kb/logicguard/bundles/sandbox-candidate-skill-use-observation/projection.json",
-      "projection_sha256": "ff0b23665ef1c67aaf5bac404694b062da6f556aba533a7013d532f1c57a7b99",
+      "projection_sha256": "ee3a08ea0d8aff990ea4c95ee505b9bc0508b637599809fafc60de5ece05f268",
       "source_path": "kb/main/codex/workflow/skills/sandbox-candidate-skill-use-observation.yaml",
-      "source_sha256": "7700cc1b7066e9f0684fb2091edadf1b2d9c1089a05f16d599a5e656573b34b5"
+      "source_sha256": "8cbb653da8164fee8527c669b323e27fa0abd135f50e4849f82a5301db30e407"
     }
   ],
-  "catalog_digest": "sha256:e4e40ce4835f88d12ce96461cddac5d040db5a9dbf23b594dddfa3228ad5b3da",
+  "catalog_digest": "sha256:1a02dcb53834438dad3d69fd2044a8e1763315aaea927fc354664d72086675ca",
   "migration_dispositions": [],
   "organization_id": "sandbox",
   "schema_version": "khaos-brain.organization-card-catalog.v1",
   "source_commit": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc",
-  "source_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "source_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "tombstones": [
     {
       "disposition": "merged",
@@ -425,6 +400,15 @@
         "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b"
       ],
       "source_path": "kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml"
+    },
+    {
+      "disposition": "merged",
+      "old_entry_id": "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b",
+      "packet_id": "packet-0c26e5d9cb2454e8ea7f",
+      "retained_entry_ids": [
+        "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b"
+      ],
+      "source_path": "kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-ce1faee9066b.yaml"
     }
   ]
 }

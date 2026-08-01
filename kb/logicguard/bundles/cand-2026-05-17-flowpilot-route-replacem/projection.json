@@ -2,7 +2,7 @@
   "action": {
     "description": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes."
   },
-  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
+  "authority_generation_id": "org-source-8de1499e81791f608020d471cb5aaa030bd3148ade21881f6bd8dfa21af582e1",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -55,7 +55,7 @@
     "alternatives": [],
     "expected_result": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence."
   },
-  "projection_digest": "sha256:10d1c26ba2ff4ca1edd31e279e3c8f89740a6906319b580704bf5c981d853889",
+  "projection_digest": "sha256:0655e3dd6a9191f9296110e3a1dd8b71b978c9ba1190e2c1b8f865a85b3b6d4f",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",
