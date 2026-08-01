@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:7173eb6582c61ce04e78cfacd905ced8dc04083f3b3ed52c36b2b9f32fb98bb9",
+  "bundle_digest": "sha256:abf0f8dae9e2c12a53e01c07a39ce475308f85f7714e074cfbab6800ce8a3808",
   "entry_id": "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b",
-  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:1b96c632dd3236fa9eb2e13bcf789794292193e2dfbddea5361109603bddff3e",
-    "created_at": "2026-08-01T13:03:33.460957Z",
+    "created_at": "2026-08-01T13:08:15.862208Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -510,7 +510,7 @@
     "action": {
       "description": "Build or update a small executable function-flow model before changing production code. Explore repeated inputs and failure paths, then replay representative model expectations against production functions after implementation."
     },
-    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
     "authority_scope": "public",
     "confidence": 0.72,
     "cross_index": [
@@ -598,7 +598,7 @@
       ],
       "expected_result": "State-machine defects such as failed-update retry loops, stale lock recovery dependence, duplicate exchange side effects, or imports/main boundary mistakes are more likely to surface before they become daily automation behavior."
     },
-    "projection_digest": "sha256:396d9998247a912ddc723ac43303144c185f1008e1af4207ac7ba0e8330994d8",
+    "projection_digest": "sha256:f6b70e4f2d5c2c834ba939fa60382221ecf694254bff2e0a6aed6bcc2f05d162",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "cand-2026-04-26-recovery-update-skill-mu",
@@ -639,6 +639,6 @@
       "guidance": "Treat model-first checks as part of the design review for stateful KB mechanism changes. If the formal flowguard package is unavailable, use a clearly documented local executable fallback and record the skipped formal step as a limitation, not as a pass."
     }
   },
-  "projection_digest": "sha256:396d9998247a912ddc723ac43303144c185f1008e1af4207ac7ba0e8330994d8",
+  "projection_digest": "sha256:f6b70e4f2d5c2c834ba939fa60382221ecf694254bff2e0a6aed6bcc2f05d162",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

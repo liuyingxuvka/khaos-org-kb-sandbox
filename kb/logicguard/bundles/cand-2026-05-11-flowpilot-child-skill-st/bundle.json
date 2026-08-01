@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:d85e926f7d82cf03274f7eca730a2b5e6b772c3920b7b013f7c07ffa39200323",
+  "bundle_digest": "sha256:352d0e86182d86aae26ef60366c38cecdcf3503788f82de040084e499395876e",
   "entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
-  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:c0f2351ce40d5747d3e7921275da8e115385574d36ab1d831415f598ae45ee4c",
-    "created_at": "2026-08-01T13:03:35.692036Z",
+    "created_at": "2026-08-01T13:08:18.375100Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -415,7 +415,7 @@
     "action": {
       "description": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks."
     },
-    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [],
@@ -483,7 +483,7 @@
       "alternatives": [],
       "expected_result": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection."
     },
-    "projection_digest": "sha256:70f5af3e55f9fbb0a57a02dea6204e8976a127454378b0ff878b6eec294d26c2",
+    "projection_digest": "sha256:3d763498c2d42524707032c1f7f0efd926cd413716fcce774456fe47eb5ca9ad",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -515,6 +515,6 @@
       "guidance": "Do not treat inherited skill standards as sufficient execution evidence. Keep the fix minimal: plan field, packet/result template sections, role/reviewer card wording, router metadata checks, output-contract conditional section, and focused tests."
     }
   },
-  "projection_digest": "sha256:70f5af3e55f9fbb0a57a02dea6204e8976a127454378b0ff878b6eec294d26c2",
+  "projection_digest": "sha256:3d763498c2d42524707032c1f7f0efd926cd413716fcce774456fe47eb5ca9ad",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

@@ -2,7 +2,7 @@
   "action": {
     "description": "Build or update a small executable function-flow model before changing production code. Explore repeated inputs and failure paths, then replay representative model expectations against production functions after implementation."
   },
-  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "authority_scope": "public",
   "confidence": 0.72,
   "cross_index": [
@@ -91,7 +91,7 @@
     ],
     "expected_result": "State-machine defects such as failed-update retry loops, stale lock recovery dependence, duplicate exchange side effects, or imports/main boundary mistakes are more likely to surface before they become daily automation behavior."
   },
-  "projection_digest": "sha256:12445917c67444c6de3bbd5a1e94ae260fdcd06699f452d43939996b3a0f88b9",
+  "projection_digest": "sha256:96b92725dd49c33cb2870064b706568c40038705752261005a0491845a200e15",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-recovery-update-skill-mu",

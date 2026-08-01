@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:2786600fe2776f288f09d9c8fb33a5141601da81a6fb7b2298b57f3a97cf76bb",
+  "bundle_digest": "sha256:b97e51dd99c89cc9433c23e91a4eb54e420efdc3e458fffa87a99db8712614e0",
   "entry_id": "model-004",
-  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:ede7b93e26401f258ef3c83fabd0f8ca9c7030d3cd467daa90adf95ac3c47753",
-    "created_at": "2026-08-01T13:03:39.132900Z",
+    "created_at": "2026-08-01T13:08:22.954953Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -522,7 +522,7 @@
     "action": {
       "description": "Do a quick route-first scan of the local KB before substantive work, using the best available route hint for the task direction."
     },
-    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
     "authority_scope": "public",
     "confidence": 0.96,
     "cross_index": [
@@ -564,7 +564,7 @@
       ],
       "expected_result": "Stored models, constraints, and prior lessons are more likely to surface before work begins, which usually reduces re-derivation, missed expectations, and avoidable rework."
     },
-    "projection_digest": "sha256:dc73cb04e3b2238b6866a979538bbbc35242fa28d289d7ae9bcfb8ecfd3e4f7b",
+    "projection_digest": "sha256:77bfa725cc3d76ecaa2999a1cf66a490cf1ccd1b61453c4501b2a1ee3562a098",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -597,6 +597,6 @@
       "guidance": "Start repository work with a lightweight `local-kb-retrieve` scan and treat \"no relevant entry\" as useful information rather than a reason to skip retrieval in advance. Release and publish tasks do not override this default."
     }
   },
-  "projection_digest": "sha256:dc73cb04e3b2238b6866a979538bbbc35242fa28d289d7ae9bcfb8ecfd3e4f7b",
+  "projection_digest": "sha256:77bfa725cc3d76ecaa2999a1cf66a490cf1ccd1b61453c4501b2a1ee3562a098",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

@@ -2,7 +2,7 @@
   "action": {
     "description": "Propose the Skill directly to the organization registry without first recording task-conditioned evidence."
   },
-  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "authority_scope": "public",
   "confidence": 0.5,
   "cross_index": [
@@ -39,7 +39,7 @@
     ],
     "expected_result": "Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card."
   },
-  "projection_digest": "sha256:85f9f6c4e075bbcceb8132d8ed674b654a2703481f7761a48c895afec5f5ad5b",
+  "projection_digest": "sha256:1e657605bb98115ff3838fd530fe19a94ecb3a929085798a0faf206af2055c35",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

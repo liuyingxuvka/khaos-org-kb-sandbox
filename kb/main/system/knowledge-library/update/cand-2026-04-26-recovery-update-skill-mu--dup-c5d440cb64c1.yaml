@@ -42,6 +42,8 @@ related_cards:
 - cand-2026-04-26-software-update-coordina
 - cand-2026-04-28-model-first-stateful-kb-maintenance
 - cand-20260426T103923Z-inst677836cf-055bec
+- cand-auto-system-knowledge-library-human-u-405e6a6a
+- cand-auto-system-knowledge-library-mainten-30e7358e
 i18n:
   zh-CN:
     title: 系统 / 知识库 / 更新 的候选经验
@@ -81,15 +83,15 @@ authority_scope: public
 logicguard_model_id: khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099
 logicguard_node_id: claim-root
 logicguard_block_id: card-argument
-logicguard_revision_id: rev-7db40d671e711740ca3a78c3282497267c692a66844ca8bc0af8eeb8366c9824
+logicguard_revision_id: rev-878401c433d7d0c625003cb780592827f00dfe77efe7f06ad8fa7da530ce7eab
 logicguard_mesh_id: khaos-brain-public
-logicguard_mesh_revision_id: mesh-rev-69b481147088d4f05ccb06ef93fd76090a745f71443727a3e487571941bf2eaa
+logicguard_mesh_revision_id: mesh-rev-674196329336f0cdf0337c443c98f0c3c2b4986a46aed8fa5be3c0351716e588
 projection_schema_version: khaos-brain.card-projection.v1
-authority_generation_id: org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b
+authority_generation_id: org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e
 logicguard_open_role_gaps:
 - evidence
 - warrant
 - assumption
 - opposition
 - boundary
-projection_digest: sha256:e8b29fe101b82ffc80d6a63ddd4834fd8f4ade7bc1766e0c1f3d71cccbc5f2ee
+projection_digest: sha256:b8ddf94fc20ed5b59bf9864fec21e8162e590dec6caebdcdc80dba0d5e69030b

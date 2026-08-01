@@ -15,13 +15,13 @@
     "text_digest_policy": "utf8-lf-v1",
     "version": 2
   },
-  "bundle_digest": "sha256:c9bc2c99c40c6ba27c19171547daccbc4bde7238d21832e6a3413ad9334a58e7",
+  "bundle_digest": "sha256:296f33ce51c5ae17e4afef30a207c4ffa2a96e5f33048ff2e8bffb4be004f9be",
   "entry_id": "sandbox-candidate-skill-use-observation",
-  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:52af5310342630b434a3bca03d272642816ff278724ee140be2c82c6bf0827c8",
-    "created_at": "2026-08-01T13:03:39.867576Z",
+    "created_at": "2026-08-01T13:08:23.672188Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -448,7 +448,7 @@
     "action": {
       "description": "Propose the Skill directly to the organization registry without first recording task-conditioned evidence."
     },
-    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+    "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
     "authority_scope": "public",
     "confidence": 0.5,
     "cross_index": [
@@ -485,7 +485,7 @@
       ],
       "expected_result": "Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card."
     },
-    "projection_digest": "sha256:85f9f6c4e075bbcceb8132d8ed674b654a2703481f7761a48c895afec5f5ad5b",
+    "projection_digest": "sha256:1e657605bb98115ff3838fd530fe19a94ecb3a929085798a0faf206af2055c35",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -515,6 +515,6 @@
       "guidance": "Treat meaningful Skill-use evidence as a prerequisite for normal organization Skill sharing."
     }
   },
-  "projection_digest": "sha256:85f9f6c4e075bbcceb8132d8ed674b654a2703481f7761a48c895afec5f5ad5b",
+  "projection_digest": "sha256:1e657605bb98115ff3838fd530fe19a94ecb3a929085798a0faf206af2055c35",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }
