@@ -2,7 +2,7 @@
   "action": {
     "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
   },
-  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "authority_scope": "public",
   "confidence": 0.64,
   "cross_index": [
@@ -83,7 +83,7 @@
     ],
     "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
   },
-  "projection_digest": "sha256:f975d750369807bb7cb3c662d057022ae86d2a28a609b146d7eb45ca38f9a9ed",
+  "projection_digest": "sha256:db90a784c1e55b1810090b1da497f61c24ffa691d189ec517edb5acb33390df3",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "model-004"

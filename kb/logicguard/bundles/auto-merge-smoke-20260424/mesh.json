@@ -1,7 +1,7 @@
 {
   "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
   "content_digest": "sha256:1c2a547218e414b93aa83b757ff2519b362931c90cfd37040700af67935c34b2",
-  "created_at": "2026-08-01T13:03:26.807453Z",
+  "created_at": "2026-08-01T13:08:11.140247Z",
   "created_by": "khaos-brain.organization-source-builder",
   "cross_model_edges": [],
   "invalidation_baseline": null,

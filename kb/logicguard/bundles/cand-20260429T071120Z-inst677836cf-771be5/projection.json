@@ -2,7 +2,7 @@
   "action": {
     "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
   },
-  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
+  "authority_generation_id": "org-source-0d1caaa16b2d8f88e2e0337d2b18101114541c79f6de094a687b2352f949d10e",
   "authority_scope": "public",
   "confidence": 0.92,
   "cross_index": [
@@ -71,7 +71,7 @@
     "alternatives": [],
     "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
   },
-  "projection_digest": "sha256:e9d4755f52133fe51a76c6f9c7bf173c21829ed4485c4079cb78d104fd6d8b5f",
+  "projection_digest": "sha256:26567dc0f958eed09b5bf67c99f0571d58d60a45b476ec82ecc2b0de9f7c0f4a",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",
