@@ -2,7 +2,7 @@
   "action": {
     "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
   "authority_scope": "public",
   "confidence": 0.82,
   "cross_index": [
@@ -37,7 +37,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-b58589ee04b845b0ac82054abf94bf86efb4f43b163dae87402bacc459ecb6ad",
+  "logicguard_mesh_revision_id": "mesh-rev-546109c58554447e1cf6cb6c6b077a22316a084466130cfb62e5148719d9f039",
   "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -47,7 +47,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-e18953bc8c9afc370d8973c7218ded12dc80f44814046a6eb8b0dd464561f0d0",
+  "logicguard_revision_id": "rev-d217ce1c64622ffd2a5ecb336e7540b204dbf114b23136f776dac0b7c3ba029d",
   "organization_cleanup": {
     "last_action_id": "accept-import-4af06e911375",
     "last_action_type": "accept-import",
@@ -79,12 +79,14 @@
     "alternatives": [],
     "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
   },
-  "projection_digest": "sha256:0a57b72e15943a57ed2026fb6a52c3d95d163956a3108ca9204a3470b0d3c4b1",
+  "projection_digest": "sha256:5889f9fec5ebf8a97cbc16dedc98221e6fe5f3e9df38c97cec593ada107a15c2",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-software-update-coordina",
     "cand-2026-04-28-model-first-stateful-kb-maintenance",
-    "cand-20260426T103923Z-inst677836cf-055bec"
+    "cand-20260426T103923Z-inst677836cf-055bec",
+    "cand-auto-system-knowledge-library-human-u-405e6a6a",
+    "cand-auto-system-knowledge-library-mainten-30e7358e"
   ],
   "scope": "public",
   "source": [

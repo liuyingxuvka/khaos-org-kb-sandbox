@@ -118,11 +118,13 @@
       }
     },
     "id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
-    "legacy_content_digest": "0ab84ef89c1f44bcb1d3c7cdb1de6870ffa8fbe9f81cdd10f83a9bfeb2b47bb1",
+    "legacy_content_digest": "2771fbb082955813a889c3bab3593c502ef3e3382dc6c5136bbe32bae7d35455",
     "legacy_related_card_candidates": [
       "cand-2026-04-26-software-update-coordina",
       "cand-2026-04-28-model-first-stateful-kb-maintenance",
-      "cand-20260426T103923Z-inst677836cf-055bec"
+      "cand-20260426T103923Z-inst677836cf-055bec",
+      "cand-auto-system-knowledge-library-human-u-405e6a6a",
+      "cand-auto-system-knowledge-library-mainten-30e7358e"
     ],
     "open_role_gaps": [
       "evidence",

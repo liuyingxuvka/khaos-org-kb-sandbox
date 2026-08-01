@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:2d333af9bf69e8e725b16c1648ee68a4509490c0f22361807824c3e2f41f50b1",
+  "bundle_digest": "sha256:cb2e6418ba13daf1be076038bb93ad24243e6bf4d2c064e543f99c17f4f06f25",
   "entry_id": "model-001",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:40778f9b60d37038b6c9a541b1bbbf32848be0c6e3c72277cfb5e53726867fd7",
-    "created_at": "2026-08-01T09:03:08.487840Z",
+    "created_at": "2026-08-01T09:03:26.548809Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -451,7 +451,7 @@
     "action": {
       "description": "Start deep root-cause analysis immediately without checking dependency version or changelog."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
     "authority_scope": "public",
     "confidence": 0.88,
     "cross_index": [
@@ -489,7 +489,7 @@
       ],
       "expected_result": "Investigation time will likely increase and obvious causes may be missed."
     },
-    "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+    "projection_digest": "sha256:3cf01586e668786e91f894c8fa373e2a2c51faf57e1d503dc2407f8e8f34deb3",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "model-004"
@@ -522,6 +522,6 @@
       "guidance": "Check the dependency version, release notes, and changelog before doing deep debugging."
     }
   },
-  "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+  "projection_digest": "sha256:3cf01586e668786e91f894c8fa373e2a2c51faf57e1d503dc2407f8e8f34deb3",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }
