@@ -2,7 +2,7 @@
   "action": {
     "description": "Add in-scope self-check/fix/recheck wording only to executable worker/current-node/repair packets; for research/material/officer prompts limit correction to the agent's own report/model/evidence; for reviewer prompts add anti-repair wording and route target defects back to PM or repair workers."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -23,7 +23,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-8512500d21b6d081347291259155842caa45a588d74ff8b6861c6db09b2dc0d1",
+  "logicguard_mesh_revision_id": "mesh-rev-b93c437d572481318e5cdca8280fda26aecc77c82946eee9bab9bd7fbae0e857",
   "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-quality-repair-f712c73f1cb7",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -33,7 +33,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-9c49d5fb441a47fb914c68e6ada4cc7ef59be7f8069aaede425f88a91e7f47b4",
+  "logicguard_revision_id": "rev-a763242ab44d48cb7e7f3666bc85a628c7b17b4a3fa773d88914dd86da971929",
   "organization_cleanup": {
     "last_action_id": "promote-card-1f7735b4a1b8",
     "last_action_type": "promote-card",
@@ -58,7 +58,7 @@
     "alternatives": [],
     "expected_result": "Workers improve completion quality without giving reviewers, officers, or evidence gatherers authority to directly modify artifacts outside their role."
   },
-  "projection_digest": "sha256:1750975f6b3022e2d47f6413adfd2686414c5fcc2ea3f0f9458c21fdf25799d0",
+  "projection_digest": "sha256:898f860623d501389b5542e0ae9c3b5312a0899fce624406a43b64b6ac6d4eba",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

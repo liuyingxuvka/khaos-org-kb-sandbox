@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "logicguard_mesh_revision_id": "mesh-rev-d04deed3a9818a758f6809ab2d78eff5802446eef6af5fff6c976e90320d615c",
     "logicguard_model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57"
+    "logicguard_revision_id": "rev-200e2bf49f2fd32aad12ca040a683b7c25c108983355e5c3d97995e7f8993e4c"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:a969b68dc57c9b3e5eb824bb682c68809fd060e61fec61a19c4745bf30c24743",
+  "bundle_digest": "sha256:06e1f63cafc0410a933e0dce5be37165ed3454016b9bb382cfffbe85e39ec9f5",
   "entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:2a634ef94ab2cbde6eb84e512cccf6be79f24248b6124f09f41313e10d7e9f90",
-    "created_at": "2026-08-01T09:03:02.209793Z",
+    "content_digest": "sha256:3b3e2e43ed2d3bf6438df9ac1377d02a9ba9b38c53c8a498e6623406e6043c81",
+    "created_at": "2026-08-01T13:03:31.906922Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:a2412b4fa7c28f8591cf702ca98277f8ec6230ca9ea02c74b7e8b5283dda2972",
-        "independence_group": "ind-78c864da0d1be13b71b9c1a748226b33180c3efa0283735578c921765ca92213",
+        "content_hash": "sha256:90e280a496706e1e2d1c814908bb65181fa911f19ac351e03c1c0cc64f2eac26",
+        "independence_group": "ind-d72afc91fe17b561de9359eecc5fe40cd4413c9bcfc037f8d80cf617e1b6326a",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:cc0db28765c103a0e3475cd1f9b36c694f6e58be70cb73f59a2d12df31856d28",
+        "content_digest": "sha256:c45742676e04d5ef12a0091e040e628f48a009321319606990e5c70fc84e9b1f",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
-          "revision": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57"
+          "revision": "rev-200e2bf49f2fd32aad12ca040a683b7c25c108983355e5c3d97995e7f8993e4c"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:5c7b63da5292fab890975eae87c523a1f4d7f9d0861c898434e6f6eaf071a748",
-    "revision": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "registry_digest": "sha256:db957f680e48d4311c66fd779cdc468ad95815a966d2ebafc6cb77d47773a6f2",
+    "revision": "mesh-rev-d04deed3a9818a758f6809ab2d78eff5802446eef6af5fff6c976e90320d615c",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:791b02b509b01a7629697eb8591336e5ba2e9e376e860c286d4d98c343b64bc6",
+            "digest": "sha256:ea421d84087b912f3e07750b674b75235e882aefcf75f8d8413e9846ace26e9d",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:d5063bdedd0adbfba284b4889f0a7d68497223a2cd78984934815df57ce98452",
+            "digest": "sha256:9f088f4614d64e0f7f4db0622e032e471f27d27282268b28d3eb74b2c94faf17",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:e53952217a8ec91f088e8e198114cba279fe432ea615a2b128f4ca28b7bbac39",
+            "digest": "sha256:0e5537951e95f26b7232e47f35c9b59624845af645e3cfd681590ea166378416",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:5b47246e95e5775ec3e56e5658f27e2d87c254cdf08d070440a5e5ad30968511",
+            "digest": "sha256:3ab09fe92500accd66987cc319349c1262abd7eb834fb41ba37b2bf65945c64a",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:03ccafeb3785554324a77502c4df14c644f2a5a3c81eb5297a57997aa474efa6",
+            "digest": "sha256:b2b17905baabd23b2edcaff8d5a3fecb1a003abd44f77ddd39c1082b372c0200",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:c3ad210e455903206dbc532a5a75d02f6f2c62c8b55434c6cca6f9f068a1abd2",
+            "digest": "sha256:aa067e3dc1804d6c5486c2a5cdb43474ac99522724e098956fececa6920633a9",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:50e9ee54c66fbee7f4d85b42dbdf75b52fcb6c2c680b15124eabda8718093e5c",
+            "digest": "sha256:90ffde988597609533b8fab3b3cc3c24e47104d927278d1d966ae16e5def6fe9",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 778,
-            "digest": "sha256:17620995f9ad22f38ed7127b435c1a93aa91cbad2d17e82b3d37325bfba78e49",
+            "digest": "sha256:609c19afcf3f0642be0ac41bd45c8e44d55e5feee93c2e776df1e5684bba6724",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:2a634ef94ab2cbde6eb84e512cccf6be79f24248b6124f09f41313e10d7e9f90",
+  "mesh_digest": "sha256:3b3e2e43ed2d3bf6438df9ac1377d02a9ba9b38c53c8a498e6623406e6043c81",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -217,7 +218,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-27",
             "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -330,7 +331,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-27",
             "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -353,7 +354,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-27",
             "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
           }
         ],
         "role": "predicted_result",
@@ -376,7 +377,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-27",
             "source_id": "card:cand-2026-04-27-skill-prompt-changes-nee:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/installation/cand-2026-04-27-skill-prompt-changes-nee.yaml"
           }
         ],
         "role": "applicability_context",
@@ -386,13 +387,13 @@
       }
     }
   },
-  "model_digest": "sha256:cc0db28765c103a0e3475cd1f9b36c694f6e58be70cb73f59a2d12df31856d28",
+  "model_digest": "sha256:c45742676e04d5ef12a0091e040e628f48a009321319606990e5c70fc84e9b1f",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [],
@@ -407,7 +408,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+    "logicguard_mesh_revision_id": "mesh-rev-d04deed3a9818a758f6809ab2d78eff5802446eef6af5fff6c976e90320d615c",
     "logicguard_model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -417,7 +418,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57",
+    "logicguard_revision_id": "rev-200e2bf49f2fd32aad12ca040a683b7c25c108983355e5c3d97995e7f8993e4c",
     "organization_cleanup": {
       "last_action_id": "promote-card-2da9b173d3fc",
       "last_action_type": "promote-card",
@@ -442,7 +443,7 @@
       "alternatives": [],
       "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
     },
-    "projection_digest": "sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f",
+    "projection_digest": "sha256:c2d659897db4f6a6d863cd4a65194f31e3b52b76710f82c48d8c96a54f28d94e",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -469,6 +470,6 @@
       "guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts."
     }
   },
-  "projection_digest": "sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f",
+  "projection_digest": "sha256:c2d659897db4f6a6d863cd4a65194f31e3b52b76710f82c48d8c96a54f28d94e",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

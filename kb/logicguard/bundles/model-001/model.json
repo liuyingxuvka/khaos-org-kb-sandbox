@@ -54,7 +54,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "root_claim": "claim-root",
@@ -176,7 +176,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "role": "action_under_consideration",
@@ -199,7 +199,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "role": "alternative_result",
@@ -222,7 +222,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "role": "alternative_context",
@@ -245,7 +245,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "role": "predicted_result",
@@ -268,7 +268,7 @@
           "origin_kind": "human_observation",
           "source_date": "2026-04-19",
           "source_id": "card:model-001:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
         }
       ],
       "role": "applicability_context",

@@ -2,7 +2,7 @@
   "action": {
     "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [],
@@ -17,7 +17,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-a3e1cbf7516aa9c6364c5821e738cd1bf91a5803ef7f8a43cdef8d24639a0ccf",
+  "logicguard_mesh_revision_id": "mesh-rev-d04deed3a9818a758f6809ab2d78eff5802446eef6af5fff6c976e90320d615c",
   "logicguard_model_id": "khaos-card-cand-2026-04-27-skill-prompt-changes-nee-519ec4e5176f",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -27,7 +27,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-c2a9f0c574661715d15734712e788bf6cd8120a88bbc045186b1c20c97058c57",
+  "logicguard_revision_id": "rev-200e2bf49f2fd32aad12ca040a683b7c25c108983355e5c3d97995e7f8993e4c",
   "organization_cleanup": {
     "last_action_id": "promote-card-2da9b173d3fc",
     "last_action_type": "promote-card",
@@ -52,7 +52,7 @@
     "alternatives": [],
     "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
   },
-  "projection_digest": "sha256:8dea2777ffbeb62921b9b75daec817e5fdca1e79cde0f49d36dc3b0128eb0d3f",
+  "projection_digest": "sha256:c2d659897db4f6a6d863cd4a65194f31e3b52b76710f82c48d8c96a54f28d94e",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

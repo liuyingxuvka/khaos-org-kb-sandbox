@@ -2,7 +2,7 @@
   "action": {
     "description": "Build or update a small executable function-flow model before changing production code. Explore repeated inputs and failure paths, then replay representative model expectations against production functions after implementation."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.72,
   "cross_index": [
@@ -44,7 +44,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-68aba33288e5f1f8a6c367702a4436c6f2e521303de0ecdea2bd723d52767cc8",
+  "logicguard_mesh_revision_id": "mesh-rev-2c6645da5de31763f10531dc9c5666a6b5b43cbd92ebd9dc0861632e66658260",
   "logicguard_model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-49166ed3b4d7",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -53,7 +53,7 @@
     "assumption",
     "opposition"
   ],
-  "logicguard_revision_id": "rev-46888fbc5a947aa40f55180ab8a80cec1bc18e7dd1372a678c4b1961a8b3e06f",
+  "logicguard_revision_id": "rev-8ab2b4365696e39a7139a5f4b658ab392bb115ba850226c86664b8ddfe4dcb2e",
   "organization_cleanup": {
     "last_action_id": "accept-import-e67cb4294b0c",
     "last_action_type": "accept-import",
@@ -90,7 +90,7 @@
     ],
     "expected_result": "State-machine defects such as failed-update retry loops, stale lock recovery dependence, duplicate exchange side effects, or imports/main boundary mistakes are more likely to surface before they become daily automation behavior."
   },
-  "projection_digest": "sha256:8ca674b0b45c431be322d21fd274ef621d0ca06bc813cca1a1f53c4549fa24c5",
+  "projection_digest": "sha256:dffba2308528315963d1a60759a81af0b79d126e612f1a257f5e26ae9a0fbf44",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-software-update-coordina",

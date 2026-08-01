@@ -2,7 +2,7 @@
   "action": {
     "description": "Submit a low-risk candidate-only PR with the org-kb:auto-merge label."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.25,
   "cross_index": [],
@@ -17,7 +17,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-d2a50370abacc651804be178cf92dd5fb039b56e8af943730e6b0c01d323bcb3",
+  "logicguard_mesh_revision_id": "mesh-rev-3ca808d1a98942ec89978760cfae0f185ba758a0179fdb4da2be5dac6432996c",
   "logicguard_model_id": "khaos-card-auto-merge-smoke-20260424-bed8a5c6991f",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -27,7 +27,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-cabc53121b7de85097e6ee538cc12572c084c67c393758d0f91f75b7e695e04d",
+  "logicguard_revision_id": "rev-f7586e2fdfae54c742be47bedec8e559c0604a5ffcc98a0da3ab02647cdec62b",
   "organization_cleanup": {
     "last_action_id": "status-adjust-5eabdee9c72a",
     "last_action_type": "status-adjust",
@@ -43,7 +43,7 @@
   "predict": {
     "expected_result": "The organization KB check workflow passes and the cloud merge workflow can merge the PR."
   },
-  "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+  "projection_digest": "sha256:fc47f2ff8f8737aaa8bf5a079b50603ebce408a0a3d1b0a19422557639b336b3",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

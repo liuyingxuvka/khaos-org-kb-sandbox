@@ -2,7 +2,7 @@
   "action": {
     "description": "Do a quick route-first scan of the local KB before substantive work, using the best available route hint for the task direction."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.96,
   "cross_index": [
@@ -21,7 +21,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-98b4535f73f381446651ea2c5cabd9d29e9036d66f48a02364f3dd31d5340e7e",
+  "logicguard_mesh_revision_id": "mesh-rev-017a2fd5693e4401a2cfee573b24f4ba2a6e9456b2bc10048764c696776b4b03",
   "logicguard_model_id": "khaos-card-model-004-9cc02e5d21bc",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -30,7 +30,7 @@
     "assumption",
     "opposition"
   ],
-  "logicguard_revision_id": "rev-52badf506d9d68d97e51d63fadc07f95bc77e19445f344cf84c312af879687d5",
+  "logicguard_revision_id": "rev-93c1d17dc0bfe2f26ae977fed514da9c5905089662ec9348e7cff09ac7f2b671",
   "predict": {
     "alternatives": [
       {
@@ -44,7 +44,7 @@
     ],
     "expected_result": "Stored models, constraints, and prior lessons are more likely to surface before work begins, which usually reduces re-derivation, missed expectations, and avoidable rework."
   },
-  "projection_digest": "sha256:b93a65527ea5a626afd5edc66d3fd0cb2c9c28cd6d5d61fb450bde3cd34b49a2",
+  "projection_digest": "sha256:dc73cb04e3b2238b6866a979538bbbc35242fa28d289d7ae9bcfb8ecfd3e4f7b",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

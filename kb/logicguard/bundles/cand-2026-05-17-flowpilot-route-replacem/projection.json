@@ -2,7 +2,7 @@
   "action": {
     "description": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -20,7 +20,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-2a1bcd0d174e99a27585fd00eaf018124385bee5409938c4ec9ad6426abcbdb8",
+  "logicguard_mesh_revision_id": "mesh-rev-9771b839bc565c8bd81dc5e02e672a4b2e40fedd9e55be6bf0ded8912f32ea38",
   "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -30,7 +30,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-c4277f4869b426f985888cff789d34c5e55c1d16d0ae1da0218b99538f970178",
+  "logicguard_revision_id": "rev-2d9ce95a5b8a8a63d5ec5693b404c11df3cce214841b671154ec969b259fbb6b",
   "organization_cleanup": {
     "last_action_id": "promote-card-5f5214ba529d",
     "last_action_type": "promote-card",
@@ -55,7 +55,7 @@
     "alternatives": [],
     "expected_result": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence."
   },
-  "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+  "projection_digest": "sha256:c5d08e3636ecf26d0ca03f05cf02594113ab871e7c0babd70eed1eca8b6ee9b0",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

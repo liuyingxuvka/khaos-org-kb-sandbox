@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "logicguard_mesh_revision_id": "mesh-rev-4856b66badec937a86a21fb2847b6aad40ff31069c4fe3cb0b8adc134643815b",
     "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b"
+    "logicguard_revision_id": "rev-4dc2f3b61fcd891bd6a167c3ce9da2bc711108e283a36b8d3f046c0d14d21bef"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:e5486db336c31cfa0911f3a234d290c7d697f2a692c8a35e0346f626e4f4bd3e",
+  "bundle_digest": "sha256:bd1c66cb54c6069ad65614fd68f4afb773485052b0a5e651c35150b9c879b8ab",
   "entry_id": "cand-2026-04-20-codex-runtime-kb-postflight",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:62cca9a285d482244027fad6c94105ab56a3fc50b47e99c79feb0ad631626f01",
-    "created_at": "2026-08-01T09:02:57.831938Z",
+    "content_digest": "sha256:a3f7954d5f3f0befd5ffb879d095ffc05832a20e4b6afa23fbd33f25e1923602",
+    "created_at": "2026-08-01T13:03:27.523904Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:770b2debf5e8eba3cb19d2873ab9241d766aef320dbf2c1725c7b0b8e0d5e363",
-        "independence_group": "ind-d02cd9f139e78ddf155b4e22100430691cc8da306133ee4b03e3187aa527b47e",
+        "content_hash": "sha256:f82cda3e09745a21d582e1abc2fdd726ebd4d2dfc3194dda2469513953266c7b",
+        "independence_group": "ind-2b6f1c83c5ef36c7cd3213fd1a7562e2e12ec801ff7dfc412c563587cebfef05",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:acffabbc163b277a75d1b93554d4343a15a26371ff19df91e681e2335f5a3128",
+        "content_digest": "sha256:81de2d0a507381af618d29a410f77bcb0a087dbbdea81e43544b935e4b156a35",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
-          "revision": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b"
+          "revision": "rev-4dc2f3b61fcd891bd6a167c3ce9da2bc711108e283a36b8d3f046c0d14d21bef"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:f486ab6e216890594b0c96ef236a6658a254ff1c986471383573a4b3b949722d",
-    "revision": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "registry_digest": "sha256:77f51a358978c5bb4f4138d662c757ffd94986897b6b87f166bdc051dcfdec55",
+    "revision": "mesh-rev-4856b66badec937a86a21fb2847b6aad40ff31069c4fe3cb0b8adc134643815b",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:69547e297f820819fd16485f42169a4109a5628b21b0b8453edddaf33561da8c",
+            "digest": "sha256:cfdbb5a01436d35531a650bcdc7c2bdf20519017080b377796428b4667d34d18",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:2a5d9fe602446609a89333dfd189078c1334ad99a1baf61a8e4536f77367689c",
+            "digest": "sha256:9711737b3cdfa28b6866223d752b339bd2764078bf1833a1383c02ef1703e0fc",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:211823c6fc742531f6eb42b53c1a4f6404c4064453b7f08faa6feaee870d7e11",
+            "digest": "sha256:7e397268f480b0001c16b0f4badd5a52067fe54343290c14b2217fc487f9855d",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:a272cd19d6f53092385132b38f25f4c9f1909090cccd377aa372be88a110f758",
+            "digest": "sha256:f7b3838987174bb1d1261ef04d4b6808e858f310e29dccb5b0717e50b4040452",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:63ff8fb5b85274b0da585eab0e4ef0530cfe702ae5cdd07e31b9e7d129aa2310",
+            "digest": "sha256:0292ed1934654449770884f9f8afd3d617ecd5227eeb3695a105f935f73636ab",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:4633e2d6c11e0d22de845aa28bac7ca0eec0ea3f30fa856b80650c01138e34b3",
+            "digest": "sha256:100a7953a9727ce18ec08f3632f3a15c5d574f64a94b393016c816a2642584ff",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:0d269ded3b170b17787a086136a996b6fd857278057f0e3f6d3811d7abeeb756",
+            "digest": "sha256:aa618c69aefb408590d86d9396d69cc23556780bac62d85deb1937d4f44f808b",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 781,
-            "digest": "sha256:b3c9c4cf953ab4c94ad6d4449c09687aab801f9e2409028697f62855f9c542f0",
+            "digest": "sha256:feb29f27376dbf0c0cdfae68a15207942249eab01c3618fd886215b59769403c",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:62cca9a285d482244027fad6c94105ab56a3fc50b47e99c79feb0ad631626f01",
+  "mesh_digest": "sha256:a3f7954d5f3f0befd5ffb879d095ffc05832a20e4b6afa23fbd33f25e1923602",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -221,7 +222,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -390,7 +391,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -413,7 +414,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "role": "alternative_result",
@@ -436,7 +437,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "role": "alternative_context",
@@ -459,7 +460,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "role": "predicted_result",
@@ -482,7 +483,7 @@
             "origin_kind": "observed_event",
             "source_date": "2026-04-20",
             "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
           }
         ],
         "role": "applicability_context",
@@ -492,13 +493,13 @@
       }
     }
   },
-  "model_digest": "sha256:acffabbc163b277a75d1b93554d4343a15a26371ff19df91e681e2335f5a3128",
+  "model_digest": "sha256:81de2d0a507381af618d29a410f77bcb0a087dbbdea81e43544b935e4b156a35",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.64,
     "cross_index": [
@@ -540,7 +541,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+    "logicguard_mesh_revision_id": "mesh-rev-4856b66badec937a86a21fb2847b6aad40ff31069c4fe3cb0b8adc134643815b",
     "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -549,7 +550,7 @@
       "assumption",
       "opposition"
     ],
-    "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b",
+    "logicguard_revision_id": "rev-4dc2f3b61fcd891bd6a167c3ce9da2bc711108e283a36b8d3f046c0d14d21bef",
     "organization_cleanup": {
       "last_action_id": "accept-import-e9a3d9638094",
       "last_action_type": "accept-import",
@@ -579,7 +580,7 @@
       ],
       "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
     },
-    "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+    "projection_digest": "sha256:f975d750369807bb7cb3c662d057022ae86d2a28a609b146d7eb45ca38f9a9ed",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "model-004"
@@ -616,6 +617,6 @@
       "guidance": "When KB write-back matters, state it explicitly as part of done, then verify whether an observation, miss, route gap, or card weakness should be recorded before finalizing."
     }
   },
-  "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+  "projection_digest": "sha256:f975d750369807bb7cb3c662d057022ae86d2a28a609b146d7eb45ca38f9a9ed",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

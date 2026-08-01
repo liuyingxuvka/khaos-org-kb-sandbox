@@ -50,7 +50,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-05-08",
           "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
         }
       ],
       "root_claim": "claim-root",
@@ -183,7 +183,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-05-08",
           "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
         }
       ],
       "role": "action_under_consideration",
@@ -206,7 +206,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-05-08",
           "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
         }
       ],
       "role": "predicted_result",
@@ -229,7 +229,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-05-08",
           "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
         }
       ],
       "role": "applicability_context",

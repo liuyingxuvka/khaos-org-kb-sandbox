@@ -1,7 +1,7 @@
 {
   "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-  "content_digest": "sha256:a223a32f514d4ff2252c1335e8b01236934acc015df32298ed1b9b6be599187c",
-  "created_at": "2026-08-01T09:03:02.950218Z",
+  "content_digest": "sha256:b6b078a30489b50013d5e3c74e9a334308e5a5afac1566f8b5925d09a982e62a",
+  "created_at": "2026-08-01T13:03:32.680454Z",
   "created_by": "khaos-brain.organization-source-builder",
   "cross_model_edges": [],
   "invalidation_baseline": null,
@@ -18,8 +18,8 @@
   "provenance": [
     {
       "actor": "khaos-brain.organization-source-builder",
-      "content_hash": "sha256:9722095cc339400e5d904aed793afd0b65bd0377a92ca4f5a2f43aad71e776f3",
-      "independence_group": "ind-c184ca0861cc33f8cf02e01d8ff29a61949e56bbfcfc00c09bc2d7ad859df839",
+      "content_hash": "sha256:9eaad053712f37ca847b3773d33baa7fdbf4a39235fc07391532a6be646a05af",
+      "independence_group": "ind-653b5c7268c105b48ea72e48fa0e70b20b4c43ae4bb627cba32995436d7228d1",
       "origin_kind": "derived",
       "source_id": "khaos-brain:public:sleep-model-mesh",
       "source_reference": "local_kb.model_maintenance"
@@ -27,17 +27,17 @@
   ],
   "registry": [
     {
-      "content_digest": "sha256:08c276f647ae8f1c2ea9d79763d71ebf67f79cb08d2fe6146e7f85c6090f06ef",
+      "content_digest": "sha256:0369fce20405fcffda678d8ac430a46d3bf8842dad0352011008923c4bc32347",
       "model_ref": {
         "model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-49166ed3b4d7",
-        "revision": "rev-46888fbc5a947aa40f55180ab8a80cec1bc18e7dd1372a678c4b1961a8b3e06f"
+        "revision": "rev-8ab2b4365696e39a7139a5f4b658ab392bb115ba850226c86664b8ddfe4dcb2e"
       },
       "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
       "store_schema_version": "researchguard.logic.model-store.v1"
     }
   ],
-  "registry_digest": "sha256:f87a308e54554b4a410697cd2432d3477cf12f860680854b18379339c2d9d1e8",
-  "revision": "mesh-rev-68aba33288e5f1f8a6c367702a4436c6f2e521303de0ecdea2bd723d52767cc8",
+  "registry_digest": "sha256:35cbbc5101a8b506e39b045746d4862cbe794fea856a7b4535047970bc3c2949",
+  "revision": "mesh-rev-2c6645da5de31763f10531dc9c5666a6b5b43cbd92ebd9dc0861632e66658260",
   "shard_sets": [
     {
       "kind": "cross-adjacency-in",
@@ -45,7 +45,7 @@
       "partitions": [
         {
           "byte_count": 395,
-          "digest": "sha256:67484aaeb0b1a84a8c705ddb4cf855ad9dfaead910c805f789e1809dd81d9a56",
+          "digest": "sha256:810de99fd35d2d35e95ddbade2d32fcb7248799a93adb19b937159b29abc2ef6",
           "kind": "cross-adjacency-in",
           "partition": "all",
           "record_count": 0
@@ -58,7 +58,7 @@
       "partitions": [
         {
           "byte_count": 396,
-          "digest": "sha256:2930552ef0ba374d1017d35d067be859e9c9db0d2e2b1a4a315fe7db0616d156",
+          "digest": "sha256:5358cf1cde48cd40169833f08bc08db5e877ece03559dcbb8c2820a3cfd5a889",
           "kind": "cross-adjacency-out",
           "partition": "all",
           "record_count": 0
@@ -71,7 +71,7 @@
       "partitions": [
         {
           "byte_count": 405,
-          "digest": "sha256:a8e7d560fc3caa68833f2d7d36162cf5e712acad4d9d3637c389b1052a1aa94f",
+          "digest": "sha256:8f701ab5dd7c8fe533d9014f473aeabdd40f4a0c6951c65a856f33b721031fb9",
           "kind": "evidence-contribution-by-key",
           "partition": "all",
           "record_count": 0
@@ -84,7 +84,7 @@
       "partitions": [
         {
           "byte_count": 406,
-          "digest": "sha256:b595a170d6e157bb2eeb66bf455a41fbf7ab903b326b1d934b6569db404c2034",
+          "digest": "sha256:cc7a1fc778ce2db42d8402aacb5a8ca525b70ff41323677da02fdec2c82541db",
           "kind": "evidence-contribution-by-node",
           "partition": "all",
           "record_count": 0
@@ -97,7 +97,7 @@
       "partitions": [
         {
           "byte_count": 395,
-          "digest": "sha256:363a3c4061c42579ebf16480bc31e77dfa5007787a85d5a64820d5caf72afc6e",
+          "digest": "sha256:403aa91dfb49c688d6efdc006a60fccbddf6132ee8d9778bbb3f6ead736f8836",
           "kind": "membership-forward",
           "partition": "all",
           "record_count": 0
@@ -110,7 +110,7 @@
       "partitions": [
         {
           "byte_count": 395,
-          "digest": "sha256:6d8006527231b15bce0fcb642b2e932c4e900ef440d4a787b11822743be98180",
+          "digest": "sha256:c3d7799acad364b4e0db44a5586599730fffda51ae669d22e08d5fab2db18efe",
           "kind": "membership-reverse",
           "partition": "all",
           "record_count": 0
@@ -123,7 +123,7 @@
       "partitions": [
         {
           "byte_count": 393,
-          "digest": "sha256:7be951fefeab7050d119dc5485343735c376ef48a2910b0549000fcfe153b612",
+          "digest": "sha256:39525c2f22ce0b01e7c930769b668f4dc43a7cee3ae914325225dc17856e856a",
           "kind": "model-dependency",
           "partition": "all",
           "record_count": 0
@@ -136,7 +136,7 @@
       "partitions": [
         {
           "byte_count": 786,
-          "digest": "sha256:da29d8fe57de4daae4b23d28fd2c6292c8ea5a1757d693072a2435157212b701",
+          "digest": "sha256:209cf8f2064dfd06b723564c393161b06d97506fd23534295a1b4e62e3ce7af1",
           "kind": "registry",
           "partition": "all",
           "record_count": 1

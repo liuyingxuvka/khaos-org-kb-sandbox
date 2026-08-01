@@ -2,7 +2,7 @@
   "action": {
     "description": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -37,7 +37,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-1ac88615974531c7c99be565d398ac1b9919c9cd11e26d788cfbb992fc269819",
+  "logicguard_mesh_revision_id": "mesh-rev-cbc077487c0e0d67a16bfea94e24add163e4bbb7e2f1f628f54ffc53657d662f",
   "logicguard_model_id": "khaos-card-cand-2026-04-26-software-update-coordina-4c5438d0692d",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -47,7 +47,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-40a4665a020584b358a01e23f75b256cba89d7c5781d354f05891e2ceb10b86b",
+  "logicguard_revision_id": "rev-970c7e37ac415ef884ad1401bce44b0f2ca3016177cac976667b2bd06332eadc",
   "organization_cleanup": {
     "last_action_id": "promote-card-09ad023c8ad2",
     "last_action_type": "promote-card",
@@ -79,7 +79,7 @@
     "alternatives": [],
     "expected_result": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable."
   },
-  "projection_digest": "sha256:2085ff4dd1494c145238271f1b796faa79f667ca89322d71093f2f31ada48ae2",
+  "projection_digest": "sha256:adbb390a84d8205190417006fbe4065f8796fa090077ab6f268b2411d815a3e1",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-recovery-update-skill-mu",

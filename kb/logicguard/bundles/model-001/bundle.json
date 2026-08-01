@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "logicguard_mesh_revision_id": "mesh-rev-85be30cd6a2b32a2a5e3895302b736d25a657cbe3acb56da4f6bd901506e7fe9",
     "logicguard_model_id": "khaos-card-model-001-4de46e7f0954",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7"
+    "logicguard_revision_id": "rev-4c133414010fac48a33c97b15c8706a6510ae676d65ee830908a338096c89785"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:2d333af9bf69e8e725b16c1648ee68a4509490c0f22361807824c3e2f41f50b1",
+  "bundle_digest": "sha256:44670a41889579fa0e93fd09704f197960fcfefcd53b1b49881ac880f69433d1",
   "entry_id": "model-001",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:40778f9b60d37038b6c9a541b1bbbf32848be0c6e3c72277cfb5e53726867fd7",
-    "created_at": "2026-08-01T09:03:08.487840Z",
+    "content_digest": "sha256:f7292c248455a8c5d2e3d4516c954012a039294bcedf82605aae22c072febd08",
+    "created_at": "2026-08-01T13:03:38.423870Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:7056670b0972dddaa22e29e7d4884890f495d55c421c87f5ba080911456fe856",
-        "independence_group": "ind-e2389712d7d402c5ac6d97b57efc825935dbc14987cf3f8cd766d4ea27d4d1c3",
+        "content_hash": "sha256:6a064e628410f6471f664f9e6b8702808b50e94f65fc95718ff8221557d7bb3a",
+        "independence_group": "ind-8b4eb9331119cd1dd004639dee291c00e0e692f552dd05fd648a41f19e2c50d4",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:27069ffecb1bf832bbaf0112e7cb29177f09affea6f011286b1891057759fd61",
+        "content_digest": "sha256:3484df5806ae1cc807646a871e81ebb4d5556d8a41990bcc997efb7f909915f7",
         "model_ref": {
           "model_id": "khaos-card-model-001-4de46e7f0954",
-          "revision": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7"
+          "revision": "rev-4c133414010fac48a33c97b15c8706a6510ae676d65ee830908a338096c89785"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:db15bf68f8e98d587bfe531469def3c9933ca594ccaaf5d4e2fab69164f3baf3",
-    "revision": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "registry_digest": "sha256:5e9528086aea10bc2cb54ebcd1cb1403d1e318b79d735c3b4ca585edd47046e0",
+    "revision": "mesh-rev-85be30cd6a2b32a2a5e3895302b736d25a657cbe3acb56da4f6bd901506e7fe9",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:3b7f703a9bc5385726a88a774e0b684ea1b19700c0affae60bc02a255f4d1bb1",
+            "digest": "sha256:be43fde012c89bad7989610244972a38e92a9cfc5a54bf987e55c54013d27057",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:6e463dacd5a7792bb456341df34bde34d90390271d59cbec3301793dfbeebb5e",
+            "digest": "sha256:3053d02a33b30d917b4a6c82fd0a691f720503e9517cf6f8523d970539c8d267",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:3cd6c3dc601d7f11c1d826d671e429e0365822f9d2a10f2e5f20983b6998ec98",
+            "digest": "sha256:e3a30a0b2af9d11462f16aaf84ff054185a0b31789425e418b4ffc5276a6284c",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:d29e725fd5d4a89f1ac698c2fca8847e160b4a6025df84c7b859dd8dfdd26b90",
+            "digest": "sha256:850ee1bea6bb761a142511f52dd8b9af54e4c7ecb6d0d8125068d963b5359132",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:ebc0ef7920debd1cb290cfe8fea4b2804d11b4303233f06dc7e5ccd6a1f82e94",
+            "digest": "sha256:259b6ed1fb46f554e207ad63cf235df668276647d1a3551c3f1444e6595017fa",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:2ef99e8e7af9355852dd9797ba85584ef0a01cce5774a27422cb86396d348430",
+            "digest": "sha256:6e1a797d5b17f67a74c0ce7f851697c072b27dc63f301db35c38f86267867dc8",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:741ec75a4c3aac93877aaca24b24580bc79663cebeea83f49de86063e7c42056",
+            "digest": "sha256:886299c65d9b8b3f398e1fbafd5d564412cef6b4f3f33a2e9dad4acfb14dc47f",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 747,
-            "digest": "sha256:f35a33c098f3b2d00b2ae84cbb9de1d418ac030f21219cacbf72ee87245eccb1",
+            "digest": "sha256:89842b2a44eccc53a6277f5834dec9a79dc89d7147c786f427ba9f08e7277fe7",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:40778f9b60d37038b6c9a541b1bbbf32848be0c6e3c72277cfb5e53726867fd7",
+  "mesh_digest": "sha256:f7292c248455a8c5d2e3d4516c954012a039294bcedf82605aae22c072febd08",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -221,7 +222,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -343,7 +344,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -366,7 +367,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "role": "alternative_result",
@@ -389,7 +390,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "role": "alternative_context",
@@ -412,7 +413,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "role": "predicted_result",
@@ -435,7 +436,7 @@
             "origin_kind": "human_observation",
             "source_date": "2026-04-19",
             "source_id": "card:model-001:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/engineering/debugging/version-change/model-release-notes-first.yaml"
           }
         ],
         "role": "applicability_context",
@@ -445,13 +446,13 @@
       }
     }
   },
-  "model_digest": "sha256:27069ffecb1bf832bbaf0112e7cb29177f09affea6f011286b1891057759fd61",
+  "model_digest": "sha256:3484df5806ae1cc807646a871e81ebb4d5556d8a41990bcc997efb7f909915f7",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Start deep root-cause analysis immediately without checking dependency version or changelog."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.88,
     "cross_index": [
@@ -470,7 +471,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-70134ea608e44359d85fbd3c48bd109051d026d8d1b4e92b329076465d7cfb8a",
+    "logicguard_mesh_revision_id": "mesh-rev-85be30cd6a2b32a2a5e3895302b736d25a657cbe3acb56da4f6bd901506e7fe9",
     "logicguard_model_id": "khaos-card-model-001-4de46e7f0954",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -479,7 +480,7 @@
       "assumption",
       "opposition"
     ],
-    "logicguard_revision_id": "rev-84fe66ff890994e2be2d72e92bf44ebda5593139557cfc3a121a9e36d57b2cf7",
+    "logicguard_revision_id": "rev-4c133414010fac48a33c97b15c8706a6510ae676d65ee830908a338096c89785",
     "predict": {
       "alternatives": [
         {
@@ -489,7 +490,7 @@
       ],
       "expected_result": "Investigation time will likely increase and obvious causes may be missed."
     },
-    "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+    "projection_digest": "sha256:fd461b2dce7e09050d227cf7cfc53e9729a31878f6c488a069f164b8aa2fa542",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "model-004"
@@ -522,6 +523,6 @@
       "guidance": "Check the dependency version, release notes, and changelog before doing deep debugging."
     }
   },
-  "projection_digest": "sha256:e6f5b4669e015ba52f70bef90dc02d893f195c069b6654c2d62b0c6a2bc5e46d",
+  "projection_digest": "sha256:fd461b2dce7e09050d227cf7cfc53e9729a31878f6c488a069f164b8aa2fa542",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

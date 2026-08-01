@@ -54,7 +54,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "root_claim": "claim-root",
@@ -223,7 +223,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "role": "action_under_consideration",
@@ -246,7 +246,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "role": "alternative_result",
@@ -269,7 +269,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "role": "alternative_context",
@@ -292,7 +292,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "role": "predicted_result",
@@ -315,7 +315,7 @@
           "origin_kind": "observed_event",
           "source_date": "2026-04-20",
           "source_id": "card:cand-2026-04-20-codex-runtime-kb-postflight:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/codex/runtime-behavior/prompt-following/cand-2026-04-20-codex-runtime-kb-postflight.yaml"
         }
       ],
       "role": "applicability_context",

@@ -2,7 +2,7 @@
   "action": {
     "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.82,
   "cross_index": [
@@ -37,7 +37,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-b58589ee04b845b0ac82054abf94bf86efb4f43b163dae87402bacc459ecb6ad",
+  "logicguard_mesh_revision_id": "mesh-rev-69b481147088d4f05ccb06ef93fd76090a745f71443727a3e487571941bf2eaa",
   "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -47,7 +47,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-e18953bc8c9afc370d8973c7218ded12dc80f44814046a6eb8b0dd464561f0d0",
+  "logicguard_revision_id": "rev-7db40d671e711740ca3a78c3282497267c692a66844ca8bc0af8eeb8366c9824",
   "organization_cleanup": {
     "last_action_id": "accept-import-4af06e911375",
     "last_action_type": "accept-import",
@@ -79,7 +79,7 @@
     "alternatives": [],
     "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
   },
-  "projection_digest": "sha256:0a57b72e15943a57ed2026fb6a52c3d95d163956a3108ca9204a3470b0d3c4b1",
+  "projection_digest": "sha256:e8b29fe101b82ffc80d6a63ddd4834fd8f4ade7bc1766e0c1f3d71cccbc5f2ee",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-software-update-coordina",

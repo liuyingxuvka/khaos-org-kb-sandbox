@@ -75,15 +75,15 @@ authority_scope: public
 logicguard_model_id: khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6
 logicguard_node_id: claim-root
 logicguard_block_id: card-argument
-logicguard_revision_id: rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46
+logicguard_revision_id: rev-e33588d1fc92e7e20aefcd3ac8bc78bac5d478db7c5f034910c59e420e62c4b7
 logicguard_mesh_id: khaos-brain-public
-logicguard_mesh_revision_id: mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75
+logicguard_mesh_revision_id: mesh-rev-1fd5a86d5f312c7b4f25d5cb5a72e3764364f2f4c2e98ba542f998baa7c12897
 projection_schema_version: khaos-brain.card-projection.v1
-authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+authority_generation_id: org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b
 logicguard_open_role_gaps:
 - evidence
 - warrant
 - assumption
 - opposition
 - boundary
-projection_digest: sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b
+projection_digest: sha256:588c0bca74ec0a065656b044f585d715c65d8f4ad2cdc4a6721196c1efc19d57

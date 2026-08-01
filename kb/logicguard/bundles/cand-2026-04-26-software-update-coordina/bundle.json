@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-1ac88615974531c7c99be565d398ac1b9919c9cd11e26d788cfbb992fc269819",
+    "logicguard_mesh_revision_id": "mesh-rev-cbc077487c0e0d67a16bfea94e24add163e4bbb7e2f1f628f54ffc53657d662f",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-software-update-coordina-4c5438d0692d",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-40a4665a020584b358a01e23f75b256cba89d7c5781d354f05891e2ceb10b86b"
+    "logicguard_revision_id": "rev-970c7e37ac415ef884ad1401bce44b0f2ca3016177cac976667b2bd06332eadc"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:beec43f6ee502eac8e282a4e787e4c54e3a5d3b0e951f8acf4feac08bdaacbd0",
+  "bundle_digest": "sha256:5c9bc37ad1fceecd4757c8b8b75945a92428fc78c6a01c37ea62beb49ae122f1",
   "entry_id": "cand-2026-04-26-software-update-coordina",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:651b31cf4adc92183f1d6e4fa5ce118f88e7639325803e0a27d6c89a9ee402fa",
-    "created_at": "2026-08-01T09:03:00.676328Z",
+    "content_digest": "sha256:baab0d739961bf5abd93ba8c869f0d0f6099cd70816edf665c4364e9d5d5755b",
+    "created_at": "2026-08-01T13:03:30.399297Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:fd1433bea7bb8b6609cb89de8d88e476060bd569a956dd1135fcf7f0f3bfe302",
-        "independence_group": "ind-4e9768c14d565ba3a0d81024a92f9f65a724782ddd12e2071796663a07ee86c9",
+        "content_hash": "sha256:5d1cdb383459558880c1be5248f45bf4b9336bf35e8eb1aa3e0e95cf5756031e",
+        "independence_group": "ind-ba4ed1d0a22ffbfa3e0ed5e9419d578bbdf020663785d036128ad3b112da528b",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:dba7b4ecb6de842312bbaf15f04ba9d4a0714c34fcbc0cbedc14bebd29f04f20",
+        "content_digest": "sha256:c451aecf97b35a9db66c3c55846583480ba649118cbfeafaf942c06b013a686d",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-26-software-update-coordina-4c5438d0692d",
-          "revision": "rev-40a4665a020584b358a01e23f75b256cba89d7c5781d354f05891e2ceb10b86b"
+          "revision": "rev-970c7e37ac415ef884ad1401bce44b0f2ca3016177cac976667b2bd06332eadc"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:b6aba3ce87735ced7ba307e7751e46d79aee6d953e15006fb36561a490c09039",
-    "revision": "mesh-rev-1ac88615974531c7c99be565d398ac1b9919c9cd11e26d788cfbb992fc269819",
+    "registry_digest": "sha256:d26c4fd6f3c0f44d8ee65810bdab42fa2b3d8532b207876853df27323c0ff803",
+    "revision": "mesh-rev-cbc077487c0e0d67a16bfea94e24add163e4bbb7e2f1f628f54ffc53657d662f",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:2c46feecf92bc6bdfb38c8a23134c9479f7bb7252549143499ad1bf64371ff5c",
+            "digest": "sha256:48e69abc3b1a85e7ecd199a181ef1f29f72187702d5d255ecf635e37a1a76eae",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:c1aad153c89d9d4e95dbe0c99f389dd6d3252d58d60d8eda42014e23476f47d9",
+            "digest": "sha256:52230b01dfb227e659a21e6be07e59c71a71e314974c28b742723229781dbaed",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:84fa034d5e070da9e1d40052cb3122ba337d2200e13f309ef898fa5183dd3515",
+            "digest": "sha256:9a3511b1a0c2e3a82104800aad18a12143ddeb3f2659aa6185c7b3f6ee1741e0",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:ecb7e3d42dcd98f10a104a3ccda0600d9dcc08dd851d54478dd80db15585dd22",
+            "digest": "sha256:65bef739a00a3ef2a1bbd25384f5e083590e287bca77e94f1581d10f4b37c9db",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:d91d111aa33021f585d1e475ab533721908485da7b74c3a4626a316ffaf72acc",
+            "digest": "sha256:2d4bc221e224dc8c1782bff5aa52f811abb62091c2be4738316a2d46c2615979",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:3b3c05589d47e8b2f42fe6cf8dc95feee6c6ec8086e47be4f86449ab5c62e8dd",
+            "digest": "sha256:4258e28943033b21ae0003d9e99c4e4519cc5a05969e8aa2b188c34b642fd211",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:11daa4a200d19eb803d37b02bff74829ccb246b04903d0fd7a3b6f3d21326ea2",
+            "digest": "sha256:7f8c75d23de8b6ce92bab67c3aa499c5109619395c469b06148de299736b1568",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 778,
-            "digest": "sha256:11b84b422a9aac24ab1c75bd290ce658da2efeef967d12b92b7acdfbba658370",
+            "digest": "sha256:b4d8fc2e608063a8292f780205017c74480229918bf5e2a91323d88e907c720d",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:651b31cf4adc92183f1d6e4fa5ce118f88e7639325803e0a27d6c89a9ee402fa",
+  "mesh_digest": "sha256:baab0d739961bf5abd93ba8c869f0d0f6099cd70816edf665c4364e9d5d5755b",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -217,7 +218,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-software-update-coordina:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -360,7 +361,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-software-update-coordina:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -383,7 +384,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-software-update-coordina:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
           }
         ],
         "role": "predicted_result",
@@ -406,7 +407,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-software-update-coordina:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina.yaml"
           }
         ],
         "role": "applicability_context",
@@ -416,13 +417,13 @@
       }
     }
   },
-  "model_digest": "sha256:dba7b4ecb6de842312bbaf15f04ba9d4a0714c34fcbc0cbedc14bebd29f04f20",
+  "model_digest": "sha256:c451aecf97b35a9db66c3c55846583480ba649118cbfeafaf942c06b013a686d",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [
@@ -457,7 +458,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-1ac88615974531c7c99be565d398ac1b9919c9cd11e26d788cfbb992fc269819",
+    "logicguard_mesh_revision_id": "mesh-rev-cbc077487c0e0d67a16bfea94e24add163e4bbb7e2f1f628f54ffc53657d662f",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-software-update-coordina-4c5438d0692d",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -467,7 +468,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-40a4665a020584b358a01e23f75b256cba89d7c5781d354f05891e2ceb10b86b",
+    "logicguard_revision_id": "rev-970c7e37ac415ef884ad1401bce44b0f2ca3016177cac976667b2bd06332eadc",
     "organization_cleanup": {
       "last_action_id": "promote-card-09ad023c8ad2",
       "last_action_type": "promote-card",
@@ -499,7 +500,7 @@
       "alternatives": [],
       "expected_result": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable."
     },
-    "projection_digest": "sha256:2085ff4dd1494c145238271f1b796faa79f667ca89322d71093f2f31ada48ae2",
+    "projection_digest": "sha256:adbb390a84d8205190417006fbe4065f8796fa090077ab6f268b2411d815a3e1",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "cand-2026-04-26-recovery-update-skill-mu",
@@ -530,6 +531,6 @@
       "guidance": "Do not let the UI perform the update directly. Do not let Architect upgrade while a desktop UI process is running. While status is upgrading, launchers should refuse to open the UI and show a short updating message."
     }
   },
-  "projection_digest": "sha256:2085ff4dd1494c145238271f1b796faa79f667ca89322d71093f2f31ada48ae2",
+  "projection_digest": "sha256:adbb390a84d8205190417006fbe4065f8796fa090077ab6f268b2411d815a3e1",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

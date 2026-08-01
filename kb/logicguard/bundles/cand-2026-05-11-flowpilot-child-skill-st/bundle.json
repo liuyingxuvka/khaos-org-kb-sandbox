@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "logicguard_mesh_revision_id": "mesh-rev-c189a3785d921055d04608e6c0d74ea6ca15acd0d0c290a888949ae0375cb9ac",
     "logicguard_model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de"
+    "logicguard_revision_id": "rev-83e8f0adc94380b60ec7e821765d4c59377cb454e0065e58494f3fec61472a5e"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:2fe228f3a7f16fce15693c10da54b5d5d72e7c1d6d85cd3ef9d2f01038a14fdb",
+  "bundle_digest": "sha256:d85e926f7d82cf03274f7eca730a2b5e6b772c3920b7b013f7c07ffa39200323",
   "entry_id": "cand-2026-05-11-flowpilot-child-skill-st",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:b83d9a9153b679f98421c6dfd9a2b92e9493fc7bb1ef4cac35489f62a7f75092",
-    "created_at": "2026-08-01T09:03:05.869361Z",
+    "content_digest": "sha256:c0f2351ce40d5747d3e7921275da8e115385574d36ab1d831415f598ae45ee4c",
+    "created_at": "2026-08-01T13:03:35.692036Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:bdabed2b82176bf3fee837b705f8ade481f940e2cb4f7a40ca97e68b07df1d8b",
-        "independence_group": "ind-a7166f187f974636db1f9145ba8ecaea1e897e39d3ecfc2ccefc5097e313d813",
+        "content_hash": "sha256:d2de060f26ef979346e5f0c5344fd76807f4424b00e694b0efbe54c6a03de702",
+        "independence_group": "ind-57207f971278df5e7bb8c8c8c3e94fb30cc9a04a20f0aee8ddcff858eb103b12",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:17292bb29699420b9b2bf31f36c855b4dff0d0984d2b0e714ebc54137d0635af",
+        "content_digest": "sha256:97994926222f3ff71743a32737da521d0320f16a793515d0912b75cb7ece1003",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
-          "revision": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de"
+          "revision": "rev-83e8f0adc94380b60ec7e821765d4c59377cb454e0065e58494f3fec61472a5e"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:a7930c5473ff1873294f52aee18dafe7880b0addeeda556714e3ee6a25f5329b",
-    "revision": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "registry_digest": "sha256:d396393b2c20434cc74203c5c26373752ee2873d4f67534814f3016af4056e5e",
+    "revision": "mesh-rev-c189a3785d921055d04608e6c0d74ea6ca15acd0d0c290a888949ae0375cb9ac",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:3bf5bad0e3173d9e1b14cc9f7a7d9897e61dd879a167de31b27d9c07488931bd",
+            "digest": "sha256:ce8de1af1221b6ef81594a55072f038a3154a6a6df982071c6973bf052feaec6",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:dcfa0b637cc2c075faab2d9f29fd77209267ab904fdb7db67cb70a8b3e6d92ed",
+            "digest": "sha256:38f419efce34588ce5ced203ac0252fb9c383c9ba1e5a06636a75da300d36184",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:0ac69e410d73413158720ed1a49c233ee552f6b00dcbbe016835e6a2de3f2f69",
+            "digest": "sha256:ac954ca3ae405145d03ca509e140077a49e59c9ff554305c6009ada8c43d1005",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:b0559aa88511f6b0774ce24156aa5b74cc916eab9c3c85c22f92c7561068f69a",
+            "digest": "sha256:b4f7c2b1246d23fb682687f9d40b997d2d6aa71bceb1e27b36fecbd48c756ee9",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:c81f3c3ea26543d7ac95b7a5deae8a975245f1f768972a42798f3edb8e17acc7",
+            "digest": "sha256:3b0dbc0893156e84efe872363c6fd57ec5cf0e893f90783fe174ea39f5a3ea6d",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:de2fcd7f98b63aa85bce321c8b83ce0216ac8195aab0bda0de2de0be2d9c39e9",
+            "digest": "sha256:a0d56f52664dc42215e66fe5c0ba4367c38128e6bde24c6d20f070e364b58166",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:9737f2f3cb49cbc61278707ab4adb1a3b4ce70a869dece3b215c3894f074b4aa",
+            "digest": "sha256:c1d944c8f6209b18504524c6a1525c24b97b23f74eae30961ee696fffae7b307",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 778,
-            "digest": "sha256:d1a65172296ddff9fc4683f659d7eb4b99c787dc96d1f3f85cf55dddecb3c403",
+            "digest": "sha256:2a80d452b965617c786f9ca7bc922c66bc24216a9430d6a076fb160d52ba91f8",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:b83d9a9153b679f98421c6dfd9a2b92e9493fc7bb1ef4cac35489f62a7f75092",
+  "mesh_digest": "sha256:c0f2351ce40d5747d3e7921275da8e115385574d36ab1d831415f598ae45ee4c",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -217,7 +218,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-11",
             "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -352,7 +353,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-11",
             "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -375,7 +376,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-11",
             "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
           }
         ],
         "role": "predicted_result",
@@ -398,7 +399,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-11",
             "source_id": "card:cand-2026-05-11-flowpilot-child-skill-st:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/coding/flowpilot/protocol/cand-2026-05-11-flowpilot-child-skill-st.yaml"
           }
         ],
         "role": "applicability_context",
@@ -408,13 +409,13 @@
       }
     }
   },
-  "model_digest": "sha256:17292bb29699420b9b2bf31f36c855b4dff0d0984d2b0e714ebc54137d0635af",
+  "model_digest": "sha256:97994926222f3ff71743a32737da521d0320f16a793515d0912b75cb7ece1003",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [],
@@ -447,7 +448,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-345a6f0e07a51854b402be9ab75e20b1594c1de04e8a91d9e6eff7ff1a32dba2",
+    "logicguard_mesh_revision_id": "mesh-rev-c189a3785d921055d04608e6c0d74ea6ca15acd0d0c290a888949ae0375cb9ac",
     "logicguard_model_id": "khaos-card-cand-2026-05-11-flowpilot-child-skill-st-6b20449fae24",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -457,7 +458,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-77ac86f20a7597ff16f4255f5698a3ebfdeba1187914eb25420c87ce079101de",
+    "logicguard_revision_id": "rev-83e8f0adc94380b60ec7e821765d4c59377cb454e0065e58494f3fec61472a5e",
     "organization_cleanup": {
       "last_action_id": "promote-card-a4004c288ee7",
       "last_action_type": "promote-card",
@@ -482,7 +483,7 @@
       "alternatives": [],
       "expected_result": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection."
     },
-    "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+    "projection_digest": "sha256:70f5af3e55f9fbb0a57a02dea6204e8976a127454378b0ff878b6eec294d26c2",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -514,6 +515,6 @@
       "guidance": "Do not treat inherited skill standards as sufficient execution evidence. Keep the fix minimal: plan field, packet/result template sections, role/reviewer card wording, router metadata checks, output-contract conditional section, and focused tests."
     }
   },
-  "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+  "projection_digest": "sha256:70f5af3e55f9fbb0a57a02dea6204e8976a127454378b0ff878b6eec294d26c2",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

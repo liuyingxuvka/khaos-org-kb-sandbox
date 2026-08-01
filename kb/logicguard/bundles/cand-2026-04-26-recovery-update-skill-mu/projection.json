@@ -2,7 +2,7 @@
   "action": {
     "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.82,
   "cross_index": [
@@ -37,7 +37,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-094679d781a4dd97129b04e74936aa5204e2a462efc60d58c5ff4af760317a0c",
+  "logicguard_mesh_revision_id": "mesh-rev-589d7c867a488e26d5bce65183daa206779519592608e19d7e9272878db052ab",
   "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -47,7 +47,7 @@
     "opposition",
     "boundary"
   ],
-  "logicguard_revision_id": "rev-e98a2041aa73a8a274261fac0a3ee09ca4f7497db36bd5c19b990427e7708f85",
+  "logicguard_revision_id": "rev-6c2c4940a441bbf2e403572f99e49ec447673f975eba5b3d0f3a0cd29f0290bb",
   "organization_cleanup": {
     "last_action_id": "accept-import-4af06e911375",
     "last_action_type": "accept-import",
@@ -79,7 +79,7 @@
     "alternatives": [],
     "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
   },
-  "projection_digest": "sha256:cb9da57bebdd7e78e1f62a3013c6e2cf323396817853ff3171570513df2d7069",
+  "projection_digest": "sha256:0aa1b3e83b04947048e7467a52a8919b05c423d7b20661adc68f1b8e3b0780b4",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "cand-2026-04-26-software-update-coordina",

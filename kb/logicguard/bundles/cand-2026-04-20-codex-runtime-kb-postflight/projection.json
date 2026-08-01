@@ -2,7 +2,7 @@
   "action": {
     "description": "Leave the KB postflight requirement implicit instead of stating it as an explicit completion condition."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "authority_scope": "public",
   "confidence": 0.64,
   "cross_index": [
@@ -44,7 +44,7 @@
   },
   "logicguard_block_id": "card-argument",
   "logicguard_mesh_id": "khaos-brain-public",
-  "logicguard_mesh_revision_id": "mesh-rev-8028ec31d7565471b6dd68aefa6ecb6ed94fef6594531204761544205c44c3c3",
+  "logicguard_mesh_revision_id": "mesh-rev-4856b66badec937a86a21fb2847b6aad40ff31069c4fe3cb0b8adc134643815b",
   "logicguard_model_id": "khaos-card-cand-2026-04-20-codex-runtime-kb-postflight-34cf3a75bd36",
   "logicguard_node_id": "claim-root",
   "logicguard_open_role_gaps": [
@@ -53,7 +53,7 @@
     "assumption",
     "opposition"
   ],
-  "logicguard_revision_id": "rev-be3900a05552128eff72b1b2eb6c248d03e14da6512e34397f9c8c360a13b16b",
+  "logicguard_revision_id": "rev-4dc2f3b61fcd891bd6a167c3ce9da2bc711108e283a36b8d3f046c0d14d21bef",
   "organization_cleanup": {
     "last_action_id": "accept-import-e9a3d9638094",
     "last_action_type": "accept-import",
@@ -83,7 +83,7 @@
     ],
     "expected_result": "The main task outcome is still likely to be completed, but KB write-back, observation recording, or postflight checking becomes more likely to be skipped or under-applied."
   },
-  "projection_digest": "sha256:140c893df61abb62973fd640c5343ef5ae58a523904e40ccce1d04c062f98be6",
+  "projection_digest": "sha256:f975d750369807bb7cb3c662d057022ae86d2a28a609b146d7eb45ca38f9a9ed",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [
     "model-004"

@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "logicguard_mesh_revision_id": "mesh-rev-8cdea60321d6ab4f83c88767e0bd9390e8128b8c8e36f9fb1881fbfcdb45bfd7",
     "logicguard_model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c"
+    "logicguard_revision_id": "rev-af47969b76a831b3a98e2bcaa8b7807d532a2a78379c5f231dd3a051b87b73d6"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:44a56c450d0679327ac7ad1047d4039f15824f584c3685f0df6f85967c27ce11",
+  "bundle_digest": "sha256:f5db01736eefd7875e54242b3e92800ae26fb58133de25d8c80a7e20ba048dbd",
   "entry_id": "cand-2026-05-08-flowpilot-repair-transac",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:09d54280e00dbae66197069efc7c8437bc41a1333948af7acbdd0f3c84dd73c5",
-    "created_at": "2026-08-01T09:03:05.224801Z",
+    "content_digest": "sha256:018eb23da9bd0ce196ec996bf7cca1cca7e240951793911523fe61bc376cfbf6",
+    "created_at": "2026-08-01T13:03:34.988619Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:b38beee24f601c22dc1b265caf8eb8d458e5ed073e3ee0469f6e202651b5bb0b",
-        "independence_group": "ind-72f31c2952b9ff8430f0d474a6d2fe1ad2dc8d47a0833c3e424c2b7dbef0f7d5",
+        "content_hash": "sha256:581e1c12248c47a499a4ea44845ea78ae34b39f72e120d2acf7e0c4f24c0c455",
+        "independence_group": "ind-b570e4655eaa64a682e72015525f16fbb49b688521b3861bafcb09f6331b69d2",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:ac03aa61b4fb1984d357033d4a7c38c9ecddb51ab15f0579f3003766327f39f8",
+        "content_digest": "sha256:bf9946f143a407752bc22216100addebe2163f5dbbd8cfb04e55114c65017cb3",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
-          "revision": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c"
+          "revision": "rev-af47969b76a831b3a98e2bcaa8b7807d532a2a78379c5f231dd3a051b87b73d6"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:85fc7e42a0544884ccfa4c6a50a73130348e84e12fdbec54c28ccfd9a80fd417",
-    "revision": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "registry_digest": "sha256:36be584436c407f343b5948dcb6f9f53e1a9a2042cbd9527bd958fced3547c76",
+    "revision": "mesh-rev-8cdea60321d6ab4f83c88767e0bd9390e8128b8c8e36f9fb1881fbfcdb45bfd7",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:52f52172c5d48d7a8995c2b01aadb6ce48e815df000b3e3f1ea6b309c2407431",
+            "digest": "sha256:43e3cde237c7cd29ec29be5777f4d593f6b6cddf99d5d2bd9bca234f655d8218",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:b34fd0bcffbca0ec4928b2cd1f5941c641d39f7b5e261b542e114aaa2baeb865",
+            "digest": "sha256:3e8465e00bb233635f202f47ffb0e5da638d720cdd99ca816899ebe72d2718c1",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:a9e9b655f571c5797a245f2eabe7a46b70ddba52da4d3315ae65ae11dcfea6a6",
+            "digest": "sha256:29200f1d936aaf04566217e068a9443fb117bd03b463223f5e0d21f37e823a55",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:697d1cd5bf4f14af8de0be019a72e3ee6ff4715bf47527be4aeb26ca1e0bc528",
+            "digest": "sha256:7d812213b0515955ef2941826f5d581f466c8fdcb71969cd9a7b6c3bdf52d7bf",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:3bf6e64bc14fcbc2b1ff2984e5982ca07d019dcf7128e567627eb086c6964a8e",
+            "digest": "sha256:63ec4ebebdf2ec780c9c4dd10c1eb96754d345111b8bb7cffcc2924a481aa24b",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:81aa8ec24a672050951f05d8f467723652e730633449094408a7ef95dd6ae013",
+            "digest": "sha256:0ed325afccfa449be802e6b3f1132423ef4cde9b82732db672f628c4ab5adaa7",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:d87e40e1a13c6bbdaba5f7a149b2ca8097b4aba3e9ffdca8496b2906996b72b7",
+            "digest": "sha256:9863af1fe75b684693c666a3dd31e29afe68dc630d8068dbfd5e51fbbe376fb6",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 778,
-            "digest": "sha256:dbdd937e0c0b51bb75981c87fd5f8205944dca298be1c49a4adc29669e7a13b7",
+            "digest": "sha256:6468bab0f87d7bfc291149549976aa25e2b1a979c684432e0c1e32fa128f4cad",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:09d54280e00dbae66197069efc7c8437bc41a1333948af7acbdd0f3c84dd73c5",
+  "mesh_digest": "sha256:018eb23da9bd0ce196ec996bf7cca1cca7e240951793911523fe61bc376cfbf6",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -217,7 +218,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-08",
             "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -350,7 +351,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-08",
             "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -373,7 +374,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-08",
             "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
           }
         ],
         "role": "predicted_result",
@@ -396,7 +397,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-05-08",
             "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
           }
         ],
         "role": "applicability_context",
@@ -406,13 +407,13 @@
       }
     }
   },
-  "model_digest": "sha256:ac03aa61b4fb1984d357033d4a7c38c9ecddb51ab15f0579f3003766327f39f8",
+  "model_digest": "sha256:bf9946f143a407752bc22216100addebe2163f5dbbd8cfb04e55114c65017cb3",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Classify packet envelopes versus result envelopes by schema/completed_by_role rather than by result_body_path alone, finalize event_replay repair transactions on the actual successful rerun event including already-recorded events, and clear only the repair transaction's stale pending/action state while scoping material lane cleanup to material outcomes."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.95,
     "cross_index": [],
@@ -444,7 +445,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "logicguard_mesh_revision_id": "mesh-rev-8cdea60321d6ab4f83c88767e0bd9390e8128b8c8e36f9fb1881fbfcdb45bfd7",
     "logicguard_model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -454,7 +455,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c",
+    "logicguard_revision_id": "rev-af47969b76a831b3a98e2bcaa8b7807d532a2a78379c5f231dd3a051b87b73d6",
     "organization_cleanup": {
       "last_action_id": "promote-card-d98b6d0cf62a",
       "last_action_type": "promote-card",
@@ -479,7 +480,7 @@
       "alternatives": [],
       "expected_result": "Successful repair returns to the main flow without active_repair_transaction or stale repair pending_action; packet reissue envelopes and ledgers can expose explicit result_body_path without being mistaken for result envelopes."
     },
-    "projection_digest": "sha256:f338605499a37035c598a8870b4e4740df43250b67d88b3f469f48fca3a2e413",
+    "projection_digest": "sha256:8d191aeec1e6f44a95538ba2705855e6f818a5b67a41848102634ced98fbedd4",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -510,6 +511,6 @@
       "guidance": "Add executable model and router runtime tests for role-name completed_by_agent_id blocker, event_replay success resume, packet_reissue result_body_path/write target, reviewer blocker/protocol blocker exits, and stale repair lane cleanup before committing."
     }
   },
-  "projection_digest": "sha256:f338605499a37035c598a8870b4e4740df43250b67d88b3f469f48fca3a2e413",
+  "projection_digest": "sha256:8d191aeec1e6f44a95538ba2705855e6f818a5b67a41848102634ced98fbedd4",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

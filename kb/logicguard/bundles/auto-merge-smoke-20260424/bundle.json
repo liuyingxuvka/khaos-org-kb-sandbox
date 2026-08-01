@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-d2a50370abacc651804be178cf92dd5fb039b56e8af943730e6b0c01d323bcb3",
+    "logicguard_mesh_revision_id": "mesh-rev-3ca808d1a98942ec89978760cfae0f185ba758a0179fdb4da2be5dac6432996c",
     "logicguard_model_id": "khaos-card-auto-merge-smoke-20260424-bed8a5c6991f",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-cabc53121b7de85097e6ee538cc12572c084c67c393758d0f91f75b7e695e04d"
+    "logicguard_revision_id": "rev-f7586e2fdfae54c742be47bedec8e559c0604a5ffcc98a0da3ab02647cdec62b"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:2786ea9fd0709b82437530a242f0767005d0ae5968de456bece868a3a9fe61ed",
+  "bundle_digest": "sha256:76ec7992b1e2eb4adf57746f236927ddda1c70f78b89382c32f190dff761c0ad",
   "entry_id": "auto-merge-smoke-20260424",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:6b5d1979bbc475a496528989d0017bdc346b1090e315088979a9993a1cb9e508",
-    "created_at": "2026-08-01T09:02:57.131033Z",
+    "content_digest": "sha256:1c2a547218e414b93aa83b757ff2519b362931c90cfd37040700af67935c34b2",
+    "created_at": "2026-08-01T13:03:26.807453Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:dee6f1ebdc9ddc60efb430b4a3659cb019ae1fbb90397cee2cd5bce29d5ce852",
-        "independence_group": "ind-43acd7382121cbb51bc63910c1e18058a43fc7cdc0706341d92434cdf78e3aa8",
+        "content_hash": "sha256:6d74d31de7aaf2115f510539aa59d5e51974dcc058bec807de9de44685d7a593",
+        "independence_group": "ind-e0b6ce599f63b666804ad8d471f301ed10106a75dd4703df8f2a091066392237",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:7306dc51cec2673da7c3ec2d4f5134c8b9194c1df8810dc96ba316c3c134da69",
+        "content_digest": "sha256:a5352a76ac808409b62180be45e849bd2e3f0f6ca0fad6bccdf30d221312ffc0",
         "model_ref": {
           "model_id": "khaos-card-auto-merge-smoke-20260424-bed8a5c6991f",
-          "revision": "rev-cabc53121b7de85097e6ee538cc12572c084c67c393758d0f91f75b7e695e04d"
+          "revision": "rev-f7586e2fdfae54c742be47bedec8e559c0604a5ffcc98a0da3ab02647cdec62b"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:4b4b89129cd2f1400bc652d76637252c8379293c3c075a42cd3a71ee86f84a42",
-    "revision": "mesh-rev-d2a50370abacc651804be178cf92dd5fb039b56e8af943730e6b0c01d323bcb3",
+    "registry_digest": "sha256:e42747ca765720aa46cf6359433bd9d72e68b7eb5b69639f89a16f0e3f5df08b",
+    "revision": "mesh-rev-3ca808d1a98942ec89978760cfae0f185ba758a0179fdb4da2be5dac6432996c",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:5cbfc6e0ae1bb631f595f2144da5b8e5d3974a7961f2a65ed34cd2a2b76fef5f",
+            "digest": "sha256:5e969af2fa255c3c98d437864defa8313e378dc534e81ce3c24b8a8904847ba2",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:04bce527f8dbe1293ab7c7eb54cddda03dd548ea9aa0b95b166e9bd23723f83b",
+            "digest": "sha256:a568c8eb77617a1354d7739dfd23972458f9f181a7b0bcf065f6dab662cc81f1",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:85de511e35c45673ab6acd377e92f38d7f843af4a36d13e456f5274bab0a3b0f",
+            "digest": "sha256:8c1adb480ecf9c4997f6fbfee4f3e814893c4c2aed2daf25c70c6bca2064e1ec",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:b4a68df8e2729d13ad08ac35ebc47115834154ad6e1a9dcb04478fefe2e2091a",
+            "digest": "sha256:57fd716f0957b48840c39071540f53590480562e634d460da5b9685b3f27e341",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:41a62ca3201bc7baca37471161b732d5a555b75a64f0bce3ed72b979041bc2e5",
+            "digest": "sha256:ce6d661aaf4b43e577bec1e29406727332a8591f6f5bb24ced887782a3dc5e0e",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:b30f104cac5ed6e4f691394dd369047f43a64234cf25a3403f41207a46892658",
+            "digest": "sha256:383b4c496c4d84cb0958a693b23f9faa456c40f32cbd8babb576f7d18c32bc6b",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:9e9b13bc0b7add2409a7e19dfcd598b9f941bdfd230aeebe57c7166fccfae7ec",
+            "digest": "sha256:128af39882875eeb2885d035f4f20c1b9ef6619f21f47b547827071944c1df3b",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 763,
-            "digest": "sha256:d1826185bc0d4cf3cea2ced2fcc6a15267ed45e84d7bc0a3cda1692d4118b040",
+            "digest": "sha256:0550f5f7fd19266099afdbde01b9b0d407a48c7b2fbb18658976f7e582edaa01",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:6b5d1979bbc475a496528989d0017bdc346b1090e315088979a9993a1cb9e508",
+  "mesh_digest": "sha256:1c2a547218e414b93aa83b757ff2519b362931c90cfd37040700af67935c34b2",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -216,7 +217,7 @@
             "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
             "origin_kind": "imported_record",
             "source_id": "card:auto-merge-smoke-20260424:legacy-record",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -315,7 +316,7 @@
             "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
             "origin_kind": "imported_record",
             "source_id": "card:auto-merge-smoke-20260424:legacy-record",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -337,7 +338,7 @@
             "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
             "origin_kind": "imported_record",
             "source_id": "card:auto-merge-smoke-20260424:legacy-record",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
           }
         ],
         "role": "predicted_result",
@@ -359,7 +360,7 @@
             "independence_group": "ind-48587610c5dcf7b5b0b132569febce74409583ea72730a85b10f6d7bff8af57c",
             "origin_kind": "imported_record",
             "source_id": "card:auto-merge-smoke-20260424:legacy-record",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/organization-kb/auto-merge-smoke-20260424.yaml"
           }
         ],
         "role": "applicability_context",
@@ -369,13 +370,13 @@
       }
     }
   },
-  "model_digest": "sha256:7306dc51cec2673da7c3ec2d4f5134c8b9194c1df8810dc96ba316c3c134da69",
+  "model_digest": "sha256:a5352a76ac808409b62180be45e849bd2e3f0f6ca0fad6bccdf30d221312ffc0",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Submit a low-risk candidate-only PR with the org-kb:auto-merge label."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.25,
     "cross_index": [],
@@ -390,7 +391,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-d2a50370abacc651804be178cf92dd5fb039b56e8af943730e6b0c01d323bcb3",
+    "logicguard_mesh_revision_id": "mesh-rev-3ca808d1a98942ec89978760cfae0f185ba758a0179fdb4da2be5dac6432996c",
     "logicguard_model_id": "khaos-card-auto-merge-smoke-20260424-bed8a5c6991f",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -400,7 +401,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-cabc53121b7de85097e6ee538cc12572c084c67c393758d0f91f75b7e695e04d",
+    "logicguard_revision_id": "rev-f7586e2fdfae54c742be47bedec8e559c0604a5ffcc98a0da3ab02647cdec62b",
     "organization_cleanup": {
       "last_action_id": "status-adjust-5eabdee9c72a",
       "last_action_type": "status-adjust",
@@ -416,7 +417,7 @@
     "predict": {
       "expected_result": "The organization KB check workflow passes and the cloud merge workflow can merge the PR."
     },
-    "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+    "projection_digest": "sha256:fc47f2ff8f8737aaa8bf5a079b50603ebce408a0a3d1b0a19422557639b336b3",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -436,6 +437,6 @@
       "guidance": "Use this candidate only as a sandbox smoke test for the organization KB automation path."
     }
   },
-  "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+  "projection_digest": "sha256:fc47f2ff8f8737aaa8bf5a079b50603ebce408a0a3d1b0a19422557639b336b3",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

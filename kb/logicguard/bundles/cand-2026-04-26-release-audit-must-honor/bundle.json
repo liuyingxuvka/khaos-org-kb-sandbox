@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "logicguard_mesh_revision_id": "mesh-rev-1fd5a86d5f312c7b4f25d5cb5a72e3764364f2f4c2e98ba542f998baa7c12897",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46"
+    "logicguard_revision_id": "rev-e33588d1fc92e7e20aefcd3ac8bc78bac5d478db7c5f034910c59e420e62c4b7"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:752eea88c63a72330e32056c62d8de6fca20f6b780f793ec26d2019020abc486",
+  "bundle_digest": "sha256:12e3962cccdae4609989663422565f1bd097cfa4ce8c44dc134d15694b507482",
   "entry_id": "cand-2026-04-26-release-audit-must-honor",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:7589a2250387f244b6928e5615a76e84baa27f0da4228e3e7d34ba6165e48e94",
-    "created_at": "2026-08-01T09:02:59.827736Z",
+    "content_digest": "sha256:f76cca6bc8c9ca687a2eb13ece1371ead87efce6b7ce5fc80c78541b172a4302",
+    "created_at": "2026-08-01T13:03:29.689368Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:84f74a3f15412957c78ecd6003c85faf6d71d48612fc5a9e3dc7551fa02ea9a1",
-        "independence_group": "ind-2f3ef722d51c07a992d4bd503736770f8e36c72936216c1326f7cfc38757fe41",
+        "content_hash": "sha256:ec7a1210ed60d2e595adee504d08fa8454c2b77f36ed2d13fc5b93f3c66f9614",
+        "independence_group": "ind-38119a4ff82e470232ffafc913ba27dde94bd60c676eaf0ec02f7778622210ea",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:c20e9af77ce8fc1dfe7c430976e72479dd76474eb84ae21884796f54b8211a60",
+        "content_digest": "sha256:9ed7afa3433af994098f1b8c445b6ffeff7890e2e5fb08d0d2d7a96bdfc079c5",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
-          "revision": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46"
+          "revision": "rev-e33588d1fc92e7e20aefcd3ac8bc78bac5d478db7c5f034910c59e420e62c4b7"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:447d40ec7797c5d791cb4c17426a4eb0d2513cec92f9d5dced385bf7dc71dddc",
-    "revision": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "registry_digest": "sha256:71a3697c4f7eb0c47a8719815bcfce1a0d9eaceda46684b1ee5fe8cb26fce206",
+    "revision": "mesh-rev-1fd5a86d5f312c7b4f25d5cb5a72e3764364f2f4c2e98ba542f998baa7c12897",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:be8ffff64ecbf4bc4ee2958298ebf0e91e0fe6c620eabb40ce1e4394ea308970",
+            "digest": "sha256:f21e08d2d2e5584406397f343d5e2034eb834ad8c53fdc1df7c319a73435608f",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:e263847237c88b847ab8cbc22417d2e3ce0b8f19c5cc4c1cce758b623edd3e9a",
+            "digest": "sha256:dcf38ff9db55bc32d5a9ffae9cc0e0ed279810aebe9b169c912a4e8d29f68410",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:5ca332f217c8dc4f8bae890e022d92ab4c0a23f84b8d5b0e0285beb3687a0726",
+            "digest": "sha256:58df61e5319386d2f009c8279f4e4ecf83aa483e4b8b345c7556f5d6d71ec9ca",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:f0bafa51a98ad0d5f8329b39225d3ed5642ab0aec3787c4dbbcc6d224be02d1f",
+            "digest": "sha256:0008d98652fe6176aca88f5bd81c32c858a8520d68bb7a7a801c686899253bc6",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:2a1d4561720edf090ab2190d0a219c77ec5a4c47c47131e987c48fa3040c95e3",
+            "digest": "sha256:05248585265eaa7d03af00ee4a8925ac55f366c12178a147acc1d0d2f34fab46",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:abfead3e350a197b658650c2088aa1ca1fac29efc5f52a39cfbda095c181caf7",
+            "digest": "sha256:b7e3d7317b4619d7157c5563df6556fd382b8a7ca5d27ca752c01373b866c0ee",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:93bbf7027555e771ffe4a2eda157047b88fd05165efa24d65af5a8394307b514",
+            "digest": "sha256:0b43d9ea13d504824806d66ec4b9795f42222f68fe51bb14856763e5aff7a186",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 778,
-            "digest": "sha256:e2a61e8380d2b6760a12b2e7a06568b5c0feb00d1ce92705964529ad140b9fcc",
+            "digest": "sha256:ad11098ff5f88189c601598d1f82acaaeeccb016b8541e1c78b39a1286e301f7",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:7589a2250387f244b6928e5615a76e84baa27f0da4228e3e7d34ba6165e48e94",
+  "mesh_digest": "sha256:f76cca6bc8c9ca687a2eb13ece1371ead87efce6b7ce5fc80c78541b172a4302",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -217,7 +218,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -350,7 +351,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -373,7 +374,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
           }
         ],
         "role": "predicted_result",
@@ -396,7 +397,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-26",
             "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
           }
         ],
         "role": "applicability_context",
@@ -406,13 +407,13 @@
       }
     }
   },
-  "model_digest": "sha256:c20e9af77ce8fc1dfe7c430976e72479dd76474eb84ae21884796f54b8211a60",
+  "model_digest": "sha256:9ed7afa3433af994098f1b8c445b6ffeff7890e2e5fb08d0d2d7a96bdfc079c5",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.74,
     "cross_index": [
@@ -447,7 +448,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "logicguard_mesh_revision_id": "mesh-rev-1fd5a86d5f312c7b4f25d5cb5a72e3764364f2f4c2e98ba542f998baa7c12897",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -457,7 +458,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46",
+    "logicguard_revision_id": "rev-e33588d1fc92e7e20aefcd3ac8bc78bac5d478db7c5f034910c59e420e62c4b7",
     "organization_cleanup": {
       "last_action_id": "accept-import-678aa2ab3c4e",
       "last_action_type": "accept-import",
@@ -482,7 +483,7 @@
       "alternatives": [],
       "expected_result": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset."
     },
-    "projection_digest": "sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b",
+    "projection_digest": "sha256:588c0bca74ec0a065656b044f585d715c65d8f4ad2cdc4a6721196c1efc19d57",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -510,6 +511,6 @@
       "guidance": "Do not stop at committing, tagging, and pushing source when public docs promise a release asset. Treat that promise as part of the release boundary, verify previous release asset state, build/check the binary, upload it, and confirm the remote asset digest."
     }
   },
-  "projection_digest": "sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b",
+  "projection_digest": "sha256:588c0bca74ec0a065656b044f585d715c65d8f4ad2cdc4a6721196c1efc19d57",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

@@ -3,24 +3,25 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-e0f00435fc2bb920fda75e464a67884589af43f5a9eb6a1a0301b3955040ae24",
+    "logicguard_mesh_revision_id": "mesh-rev-1430490b5fe2dfbf2e0b78d92eb9195e6247528d40edecf54e8036f7d879a358",
     "logicguard_model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-e67fd4972b3c",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-b63be137214131d602a0f633db3fae1a24db29d2f7c7359cce628275ded5b88a"
+    "logicguard_revision_id": "rev-23a2f5b8b6d616b7b85d29283e8e1af98557fac1746a27ef49ad17b9f9e3892a"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
     "card_projection_schema": "khaos-brain.card-projection.v1",
     "name": "khaos-brain.organization-source-builder",
-    "version": 1
+    "text_digest_policy": "utf8-lf-v1",
+    "version": 2
   },
-  "bundle_digest": "sha256:ef23769a6c17287af89bf36b6055a7f6e88d81c78b30a6459783f0e69328734c",
+  "bundle_digest": "sha256:7173eb6582c61ce04e78cfacd905ced8dc04083f3b3ed52c36b2b9f32fb98bb9",
   "entry_id": "cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:e175d7e4ea22daf71b8449fab96a471647650d8ca0c5b1cc88ba43174ba33cba",
-    "created_at": "2026-08-01T09:03:03.663125Z",
+    "content_digest": "sha256:1b96c632dd3236fa9eb2e13bcf789794292193e2dfbddea5361109603bddff3e",
+    "created_at": "2026-08-01T13:03:33.460957Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +38,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:c4363f8dfb4ed30761271d559ff6b009a20c2957ae3c3624aadaebb948136720",
-        "independence_group": "ind-5b8484e6ad99dc0a6f46ea09262c0cdfa2b59e92565f017864b12b847059bb68",
+        "content_hash": "sha256:e394c9e005a52ca36268b2b901a66604f7c82f40651e7c7a5f3bb0b19bd8f492",
+        "independence_group": "ind-183be0bb131a0b18a904196b48989b29246255716c3a5439e4b10ba8af3db833",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +47,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:b946963fe122b414e4ef8fad2797106629b167eb4cd1ce027a47f6053bd99a7a",
+        "content_digest": "sha256:94ac5b3d100f91adda176bc78536e066c115f7f85bdd3cb1d4aafbaca8b3f67e",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-e67fd4972b3c",
-          "revision": "rev-b63be137214131d602a0f633db3fae1a24db29d2f7c7359cce628275ded5b88a"
+          "revision": "rev-23a2f5b8b6d616b7b85d29283e8e1af98557fac1746a27ef49ad17b9f9e3892a"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:8cca1d296853d1e848ebc55151d4f45fad50de11d89c425e818677483a0ae3cb",
-    "revision": "mesh-rev-e0f00435fc2bb920fda75e464a67884589af43f5a9eb6a1a0301b3955040ae24",
+    "registry_digest": "sha256:d8eecd304259aaddfb60e6918a24342f2292efedb70455c86bdf6d1175df19d4",
+    "revision": "mesh-rev-1430490b5fe2dfbf2e0b78d92eb9195e6247528d40edecf54e8036f7d879a358",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +65,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:70b562f27c3721f7b0e1358e659f0a5620933e7efd447ced5ee75bbcd2c72f96",
+            "digest": "sha256:09f570cd770b4aa4c2b357e63e1b31436db640662cfffd384b505e86f88bc45c",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +78,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:9ef9e1ce811391e7d93edd5cdf4bce012ff7779443edc54e87e10608fd10f7bc",
+            "digest": "sha256:17e0d4da9661ee6666f38beeb62b6f143f56708cf8df71a557e0b78faead0997",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +91,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:6a22e77aa3ab48ad1212dac047c7b7f8ee7c441d69c3979d4051b5c3a43b8b68",
+            "digest": "sha256:e2aa2b46efb2cb4ee4fd4478f2bcbb2f604fa538fa5216a732d3db51b3cef5a1",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +104,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:8704d6d4a196334516231bb0513fa63330a1878be36d06f0c0938ad62a5f9cf4",
+            "digest": "sha256:063de0bdafa051fe3633f2eadabefb66810d8122058a26482d2a7e47960ba7cc",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +117,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:406ea07c7793a6750a4d5b6302fb0729ed811d8e72ff585fe11f8cb3d2214324",
+            "digest": "sha256:a8de03e9ae509553f778351714a0deb0c9e82a55f725599851e54b7f7f0c8458",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +130,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:a91e36101ed95a5c245b03112f41616c51c1c0c2598e0bb8fe547628dd010579",
+            "digest": "sha256:91c738607dcc307ae474bd9db6fd524fd45f2a832789723d1589bd985f78db9c",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +143,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:40c73a98d070424ede65ac740ba372d48ac3b914ed4bf810316f33da495424d7",
+            "digest": "sha256:cda08615dfc00c6135af9df3afb5075821cf0ed1cf7a055171e2a108a3c5f53a",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +156,7 @@
         "partitions": [
           {
             "byte_count": 786,
-            "digest": "sha256:4ed38e8997960d4fe71374a900f64aa6c7ddaf82454a78636e2a5e468b232e2d",
+            "digest": "sha256:c5528f3147313c6ce4900c6f7c24317ea7b09a9dad31061e9cdd0bd82005c360",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +165,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:e175d7e4ea22daf71b8449fab96a471647650d8ca0c5b1cc88ba43174ba33cba",
+  "mesh_digest": "sha256:1b96c632dd3236fa9eb2e13bcf789794292193e2dfbddea5361109603bddff3e",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -221,7 +222,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "root_claim": "claim-root",
@@ -401,7 +402,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "role": "action_under_consideration",
@@ -424,7 +425,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "role": "alternative_result",
@@ -447,7 +448,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "role": "alternative_context",
@@ -470,7 +471,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "role": "predicted_result",
@@ -493,7 +494,7 @@
             "origin_kind": "imported_record",
             "source_date": "2026-04-28",
             "source_id": "card:cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b:source:1",
-            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
+            "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/system/knowledge-library/maintenance/cand-2026-04-28-model-first-stateful-kb-maintenance--dup-6b1ed243d23b.yaml"
           }
         ],
         "role": "applicability_context",
@@ -503,13 +504,13 @@
       }
     }
   },
-  "model_digest": "sha256:b946963fe122b414e4ef8fad2797106629b167eb4cd1ce027a47f6053bd99a7a",
+  "model_digest": "sha256:94ac5b3d100f91adda176bc78536e066c115f7f85bdd3cb1d4aafbaca8b3f67e",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Build or update a small executable function-flow model before changing production code. Explore repeated inputs and failure paths, then replay representative model expectations against production functions after implementation."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-f0307ddf1731fbe018d5719f5083f0f77be1529d5ba9e0340be2d635543be44b",
     "authority_scope": "public",
     "confidence": 0.72,
     "cross_index": [
@@ -551,7 +552,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-e0f00435fc2bb920fda75e464a67884589af43f5a9eb6a1a0301b3955040ae24",
+    "logicguard_mesh_revision_id": "mesh-rev-1430490b5fe2dfbf2e0b78d92eb9195e6247528d40edecf54e8036f7d879a358",
     "logicguard_model_id": "khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-e67fd4972b3c",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -560,7 +561,7 @@
       "assumption",
       "opposition"
     ],
-    "logicguard_revision_id": "rev-b63be137214131d602a0f633db3fae1a24db29d2f7c7359cce628275ded5b88a",
+    "logicguard_revision_id": "rev-23a2f5b8b6d616b7b85d29283e8e1af98557fac1746a27ef49ad17b9f9e3892a",
     "organization_cleanup": {
       "last_action_id": "accept-import-e67cb4294b0c",
       "last_action_type": "accept-import",
@@ -597,7 +598,7 @@
       ],
       "expected_result": "State-machine defects such as failed-update retry loops, stale lock recovery dependence, duplicate exchange side effects, or imports/main boundary mistakes are more likely to surface before they become daily automation behavior."
     },
-    "projection_digest": "sha256:f18a66a76c826bdb1e373e537e775bbab925fc070f04eb1754eb276dd3b6330f",
+    "projection_digest": "sha256:396d9998247a912ddc723ac43303144c185f1008e1af4207ac7ba0e8330994d8",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "cand-2026-04-26-recovery-update-skill-mu",
@@ -638,6 +639,6 @@
       "guidance": "Treat model-first checks as part of the design review for stateful KB mechanism changes. If the formal flowguard package is unavailable, use a clearly documented local executable fallback and record the skipped formal step as a limitation, not as a pass."
     }
   },
-  "projection_digest": "sha256:f18a66a76c826bdb1e373e537e775bbab925fc070f04eb1754eb276dd3b6330f",
+  "projection_digest": "sha256:396d9998247a912ddc723ac43303144c185f1008e1af4207ac7ba0e8330994d8",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

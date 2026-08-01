@@ -50,7 +50,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-04-26",
           "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
         }
       ],
       "root_claim": "claim-root",
@@ -183,7 +183,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-04-26",
           "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
         }
       ],
       "role": "action_under_consideration",
@@ -206,7 +206,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-04-26",
           "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
         }
       ],
       "role": "predicted_result",
@@ -229,7 +229,7 @@
           "origin_kind": "imported_record",
           "source_date": "2026-04-26",
           "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
-          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          "source_reference": "a7590498ebe2a4df4a8d518bdfdfa27a118212fc:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
         }
       ],
       "role": "applicability_context",
