@@ -14,6 +14,13 @@ CURRENT_SOURCE_SCHEMA_VERSION = 2
 CURRENT_CATALOG_SCHEMA = "khaos-brain.organization-card-catalog.v1"
 CURRENT_BUNDLE_SCHEMA = "khaos-brain.organization-logicguard-bundle.v1"
 CURRENT_PROJECTION_SCHEMA = "khaos-brain.card-projection.v1"
+CURRENT_SOURCE_BUILDER = {
+    "name": "khaos-brain.organization-source-builder",
+    "version": 2,
+    "text_digest_policy": "utf8-lf-v1",
+    "card_projection_schema": CURRENT_PROJECTION_SCHEMA,
+    "bundle_schema": CURRENT_BUNDLE_SCHEMA,
+}
 CATALOG_PATH = "kb/organization_catalog.json"
 BUNDLE_ROOT = "kb/logicguard/bundles"
 LOW_RISK_PREFIXES = ("kb/imports/", "skills/candidates/")
@@ -84,11 +91,9 @@ def canonical_digest(payload: dict[str, Any], *, excluded_key: str) -> str:
 
 
 def file_sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
+    text = path.read_bytes().decode("utf-8")
+    portable = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+    return hashlib.sha256(portable).hexdigest()
 
 
 def append_machine_key_errors(payload: Any, errors: list[str], path_label: str, key_path: str = "") -> None:
@@ -163,6 +168,8 @@ def check_catalog(root: Path, manifest: dict[str, Any]) -> list[str]:
         catalog, excluded_key="catalog_digest"
     ):
         errors.append("organization card catalog digest mismatch")
+    if catalog.get("builder_identity") != CURRENT_SOURCE_BUILDER:
+        errors.append("organization card catalog builder identity is unsupported")
     rows = catalog.get("cards") if isinstance(catalog.get("cards"), list) else []
     seen_ids: set[str] = set()
     seen_paths: set[str] = set()
@@ -203,6 +210,8 @@ def check_catalog(root: Path, manifest: dict[str, Any]) -> list[str]:
         bundle = load_json(artifacts["bundle_path"])
         if bundle.get("schema_version") != CURRENT_BUNDLE_SCHEMA:
             errors.append(f"organization card {entry_id or '?'} bundle schema is unsupported")
+        if bundle.get("builder_identity") != CURRENT_SOURCE_BUILDER:
+            errors.append(f"organization card {entry_id or '?'} bundle builder identity is unsupported")
         if str(bundle.get("organization_id") or "") != organization_id:
             errors.append(f"organization card {entry_id or '?'} bundle organization_id mismatch")
         if str(bundle.get("entry_id") or "") != entry_id:
