@@ -70,3 +70,20 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml
   updated_at: '2026-05-14T13:35:36+00:00'
+related_cards: []
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:678de5f2d32f4b7ca610183e6bcdd55d6b365f62beb7f030a0610ff195b2f58b

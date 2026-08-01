@@ -1,0 +1,539 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-608f18f4a98bb8955ca25564ccb13c539b81ac5a40e13f8a1c54e0dafe59d77b",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-software-update-coordina-dup-6ed-f3abbdebdd6b",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-2efb82bbcc5d4df5a21798e360114bbc2e13549c3d40e96bafff783ebba80a61"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:78d302c7bd6a71ebdd9a810acdc4743152d39bb6c7a2c56902bf279baaf4f022",
+  "entry_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+  "generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:f1b34466875aa37dd529815761424decc3e5aa0e4b93ce7cf8f5bfd52819304d",
+    "created_at": "2026-08-01T09:03:22.715189Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:9804a75dbb6acd729a95e15d90eed699d63ba6dc7b4e62f85237494c62223eea",
+        "independence_group": "ind-17fc8d0f73431fa7fd72476da3b83b3c6c7b2a5c441c8d9fe05b80e951298d38",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:6a090f621a518e165629e4247b42115506ef00394e5d92bdf68688883cee09d5",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-04-26-software-update-coordina-dup-6ed-f3abbdebdd6b",
+          "revision": "rev-2efb82bbcc5d4df5a21798e360114bbc2e13549c3d40e96bafff783ebba80a61"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:b18371c3ce9de322dee69f840cb8f0e5a2f39ece3552713401bb5e2eb57dc0fc",
+    "revision": "mesh-rev-608f18f4a98bb8955ca25564ccb13c539b81ac5a40e13f8a1c54e0dafe59d77b",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:c4582399b3a15c5924fd51d22081f98220ec6990cbf39efee1d1163557cdc9c6",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:0be582d279d91013af4e5335d7a324978aff9374f8d2d1431de095922052c156",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:9191270de2b8ba352be24b3ee9f398c0ff62a9e66e34f9757a0dd4508aae22d2",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:ee511ad793976332e48cea7e74f21d2635677bebcca9258c26fd532f7aecb9d2",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:cef0d5e12ea0f7ac2083769c0dc08554e17f5f7533e2bf77a57fbadf4e3e5ed8",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:e51706183f6f499edf7fc33fcc840dc8b2250bcd10e017c1004ac2605dc760d5",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:9c61b246536cf32ec3ad7ec184772a344df960cb82d3f8a53dd9abf84c21309d",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 786,
+            "digest": "sha256:9dddb7a64b3b78dff762a04eb47549030224cd7a0f60c844caa0a655dcb91073",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:f1b34466875aa37dd529815761424decc3e5aa0e4b93ce7cf8f5bfd52819304d",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:9241b195a0e28733fefe7821e3a7d497056a74304f08fb2a35a0a90fea3bfa0d",
+            "independence_group": "ind-533d3e3157f22abdf6c84cd5edda3da33ff90e4be21a0beef3e9d976250f6351",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Software update coordination should be state-file mediated"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+      "card_type": "heuristic",
+      "confidence": 0.89,
+      "cross_index": [
+        "system/knowledge-library/organization",
+        "system/knowledge-library/maintenance"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-26",
+          "origin": "postflight: implemented Khaos Brain UI/Architect update gate"
+        }
+      ],
+      "domain_path": [
+        "system",
+        "knowledge-library",
+        "update"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。"
+          },
+          "if": {
+            "notes": "当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。"
+          },
+          "predict": {
+            "expected_result": "后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。"
+          },
+          "title": "系统 / 知识库 / 更新 的候选经验",
+          "use": {
+            "guidance": "把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文 canonical 字段和来源事件复核。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-04-26-software-update-coordina-dup-6ed-f3abbdebdd6b",
+      "legacy_content_digest": "e9b0b8d0de654efdee863a9936dd6c96343ea6ec8baf98984443e5d1a600f03c",
+      "legacy_related_card_candidates": [
+        "cand-2026-04-26-recovery-update-skill-mu",
+        "cand-2026-04-28-model-first-stateful-kb-maintenance",
+        "cand-20260426T103923Z-inst677836cf-055bec",
+        "cand-auto-system-knowledge-library-human-u-405e6a6a",
+        "cand-auto-system-knowledge-library-mainten-30e7358e"
+      ],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Do not let the UI perform the update directly. Do not let Architect upgrade while a desktop UI process is running. While status is upgrading, launchers should refuse to open the UI and show a short updating message.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "promote-card-09ad023c8ad2",
+          "last_action_type": "promote-card",
+          "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml",
+          "updated_at": "2026-05-14T13:35:36+00:00"
+        },
+        "organization_migration_gaps": [
+          {
+            "kind": "ambiguous-legacy-related-id",
+            "old_entry_id": "cand-2026-04-26-software-update-coordina",
+            "resolution": "unresolved"
+          }
+        ],
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "b144bc29787bd17a513a7c79a640c0ebf9483829e27f5da4d3602b0f970f53ae",
+          "created_at": "2026-05-14T11:12:39Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-04-26-software-update-coordina",
+          "source_path": "kb\\candidates\\cand-2026-04-26-software-update-coordina.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "software-update",
+        "ui-state",
+        "architect",
+        "skills"
+      ],
+      "title": "Software update coordination should be state-file mediated",
+      "trigger_keywords": [
+        "update capsule; prepared update; architect update gate; UI updating block"
+      ],
+      "updated_at": "2026-05-05"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+        "confidence": 0.89,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:9241b195a0e28733fefe7821e3a7d497056a74304f08fb2a35a0a90fea3bfa0d",
+            "independence_group": "ind-533d3e3157f22abdf6c84cd5edda3da33ff90e4be21a0beef3e9d976250f6351",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+        "confidence": 0.89,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:9241b195a0e28733fefe7821e3a7d497056a74304f08fb2a35a0a90fea3bfa0d",
+            "independence_group": "ind-533d3e3157f22abdf6c84cd5edda3da33ff90e4be21a0beef3e9d976250f6351",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+        "confidence": 0.89,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:9241b195a0e28733fefe7821e3a7d497056a74304f08fb2a35a0a90fea3bfa0d",
+            "independence_group": "ind-533d3e3157f22abdf6c84cd5edda3da33ff90e4be21a0beef3e9d976250f6351",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When adding Khaos Brain software update UX or automation, especially where the desktop UI, Architect automation, and update Skill need to cooperate without making the recovery update path depend on the UI.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:6a090f621a518e165629e4247b42115506ef00394e5d92bdf68688883cee09d5",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Use a small ignored .local update-state file as the handoff. Let the UI show current/available/prepared/upgrading state and toggle the user's prepared request. Let Architect check remote version and UI-process presence, and invoke the recovery update Skill only when the user prepared the update and the UI is closed."
+    },
+    "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+    "authority_scope": "public",
+    "confidence": 0.89,
+    "cross_index": [
+      "system/knowledge-library/organization",
+      "system/knowledge-library/maintenance"
+    ],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "update"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。"
+        },
+        "if": {
+          "notes": "当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。"
+        },
+        "predict": {
+          "expected_result": "后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。"
+        },
+        "title": "系统 / 知识库 / 更新 的候选经验",
+        "use": {
+          "guidance": "把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文 canonical 字段和来源事件复核。"
+        }
+      }
+    },
+    "id": "cand-2026-04-26-software-update-coordina--dup-6ed7b0b0b77b",
+    "if": {
+      "notes": "When adding Khaos Brain software update UX or automation, especially where the desktop UI, Architect automation, and update Skill need to cooperate without making the recovery update path depend on the UI."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-608f18f4a98bb8955ca25564ccb13c539b81ac5a40e13f8a1c54e0dafe59d77b",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-software-update-coordina-dup-6ed-f3abbdebdd6b",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-2efb82bbcc5d4df5a21798e360114bbc2e13549c3d40e96bafff783ebba80a61",
+    "organization_cleanup": {
+      "last_action_id": "promote-card-09ad023c8ad2",
+      "last_action_type": "promote-card",
+      "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-software-update-coordina.yaml",
+      "updated_at": "2026-05-14T13:35:36+00:00"
+    },
+    "organization_migration_gaps": [
+      {
+        "kind": "ambiguous-legacy-related-id",
+        "old_entry_id": "cand-2026-04-26-software-update-coordina",
+        "resolution": "unresolved"
+      }
+    ],
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "b144bc29787bd17a513a7c79a640c0ebf9483829e27f5da4d3602b0f970f53ae",
+      "created_at": "2026-05-14T11:12:39Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-04-26-software-update-coordina",
+      "source_path": "kb\\candidates\\cand-2026-04-26-software-update-coordina.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "The update flow is visible and reversible for the user, but actual software replacement stays quiet, scheduled, and recoverable."
+    },
+    "projection_digest": "sha256:716023cf168bf151164211ed813cedb6fe28fe0c697350ee268f3d7dbcfa117b",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [
+      "cand-2026-04-26-recovery-update-skill-mu",
+      "cand-2026-04-28-model-first-stateful-kb-maintenance",
+      "cand-20260426T103923Z-inst677836cf-055bec",
+      "cand-auto-system-knowledge-library-human-u-405e6a6a",
+      "cand-auto-system-knowledge-library-mainten-30e7358e"
+    ],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-26",
+        "origin": "postflight: implemented Khaos Brain UI/Architect update gate"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "software-update",
+      "ui-state",
+      "architect",
+      "skills"
+    ],
+    "title": "Software update coordination should be state-file mediated",
+    "trigger_keywords": [
+      "update capsule; prepared update; architect update gate; UI updating block"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-05",
+    "use": {
+      "guidance": "Do not let the UI perform the update directly. Do not let Architect upgrade while a desktop UI process is running. While status is upgrading, launchers should refuse to open the UI and show a short updating message."
+    }
+  },
+  "projection_digest": "sha256:716023cf168bf151164211ed813cedb6fe28fe0c697350ee268f3d7dbcfa117b",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

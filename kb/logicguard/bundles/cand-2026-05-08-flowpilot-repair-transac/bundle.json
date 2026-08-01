@@ -1,0 +1,515 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "logicguard_model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:e459184a83a634173b0cc8dd7c61641aec879f20e236ae3f9111d6c8451a08cf",
+  "entry_id": "cand-2026-05-08-flowpilot-repair-transac",
+  "generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:09d54280e00dbae66197069efc7c8437bc41a1333948af7acbdd0f3c84dd73c5",
+    "created_at": "2026-08-01T09:03:23.946375Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:b38beee24f601c22dc1b265caf8eb8d458e5ed073e3ee0469f6e202651b5bb0b",
+        "independence_group": "ind-72f31c2952b9ff8430f0d474a6d2fe1ad2dc8d47a0833c3e424c2b7dbef0f7d5",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:ac03aa61b4fb1984d357033d4a7c38c9ecddb51ab15f0579f3003766327f39f8",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
+          "revision": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:85fc7e42a0544884ccfa4c6a50a73130348e84e12fdbec54c28ccfd9a80fd417",
+    "revision": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:52f52172c5d48d7a8995c2b01aadb6ce48e815df000b3e3f1ea6b309c2407431",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:b34fd0bcffbca0ec4928b2cd1f5941c641d39f7b5e261b542e114aaa2baeb865",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:a9e9b655f571c5797a245f2eabe7a46b70ddba52da4d3315ae65ae11dcfea6a6",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:697d1cd5bf4f14af8de0be019a72e3ee6ff4715bf47527be4aeb26ca1e0bc528",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:3bf6e64bc14fcbc2b1ff2984e5982ca07d019dcf7128e567627eb086c6964a8e",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:81aa8ec24a672050951f05d8f467723652e730633449094408a7ef95dd6ae013",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:d87e40e1a13c6bbdaba5f7a149b2ca8097b4aba3e9ffdca8496b2906996b72b7",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:dbdd937e0c0b51bb75981c87fd5f8205944dca298be1c49a4adc29669e7a13b7",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:09d54280e00dbae66197069efc7c8437bc41a1333948af7acbdd0f3c84dd73c5",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-05-08-flowpilot-repair-transac",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f4d875076e00054f648c971b94fe37d8adb93b3af6d8c7f0aa8fb2c2df500c66",
+            "independence_group": "ind-0464f5ef341805c603177747ca1e52efb6c1ac1e5981b66c209678576b449053",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-08",
+            "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "FlowPilot repair transactions need schema-based packet/result classification"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-05-08-flowpilot-repair-transac",
+      "card_type": "heuristic",
+      "confidence": 0.95,
+      "cross_index": [],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-05-08",
+          "origin": "FlowPilot repair transaction recovery fix, commit 6e99104"
+        }
+      ],
+      "domain_path": [
+        "projects",
+        "flowpilot",
+        "control-plane"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "用 schema 和 completed_by_role 区分页包信封与结果信封，而不是只依据 result_body_path；在实际成功重跑事件上最终化 event_replay 修复事务，包括已记录事件；只清理该修复事务的陈旧 pending/action 状态，并把物料通道清理限制在物料结果范围内。"
+          },
+          "if": {
+            "notes": "当 FlowPilot 路由器或包运行时变更在包信封上暴露 result_body_path，或最终化修复事务成功路径时适用。"
+          },
+          "predict": {
+            "expected_result": "成功修复会回到主流程，不留下 active_repair_transaction 或陈旧修复 pending_action；包重发信封和账本可以显式暴露 result_body_path，而不会被误判为结果信封。"
+          },
+          "title": "FlowPilot 修复事务需要基于 schema 区分页包和结果",
+          "use": {
+            "guidance": "在提交前，为 role-name completed_by_agent_id 阻塞、event_replay 成功恢复、packet_reissue 的 result_body_path/写入目标、reviewer blocker/protocol blocker 退出，以及陈旧修复通道清理，添加可执行模型和路由器运行时测试。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
+      "legacy_content_digest": "28999848d8cd103672d7c571cc96dc63bdff75dc40f24dcd28fc5d7706800d6e",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Add executable model and router runtime tests for role-name completed_by_agent_id blocker, event_replay success resume, packet_reissue result_body_path/write target, reviewer blocker/protocol blocker exits, and stale repair lane cleanup before committing.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "promote-card-d98b6d0cf62a",
+          "last_action_type": "promote-card",
+          "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml",
+          "updated_at": "2026-05-14T13:35:36+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "11bf0a686d2eb40dc028487f1ed98449b7a24d5f626bb07694c9559859306895",
+          "created_at": "2026-05-14T11:12:39Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-05-08-flowpilot-repair-transac",
+          "source_path": "kb\\candidates\\cand-2026-05-08-flowpilot-repair-transac.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "trusted",
+      "structured_extension_fields": {},
+      "tags": [
+        "flowpilot",
+        "router",
+        "repair-transaction",
+        "packet-runtime"
+      ],
+      "title": "FlowPilot repair transactions need schema-based packet/result classification",
+      "trigger_keywords": [
+        "FlowPilot repair transaction",
+        "event_replay",
+        "result_body_path",
+        "packet envelope",
+        "stale pending_action"
+      ],
+      "updated_at": "2026-05-10"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-05-08-flowpilot-repair-transac",
+        "confidence": 0.95,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f4d875076e00054f648c971b94fe37d8adb93b3af6d8c7f0aa8fb2c2df500c66",
+            "independence_group": "ind-0464f5ef341805c603177747ca1e52efb6c1ac1e5981b66c209678576b449053",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-08",
+            "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Classify packet envelopes versus result envelopes by schema/completed_by_role rather than by result_body_path alone, finalize event_replay repair transactions on the actual successful rerun event including already-recorded events, and clear only the repair transaction's stale pending/action state while scoping material lane cleanup to material outcomes.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-05-08-flowpilot-repair-transac",
+        "confidence": 0.95,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f4d875076e00054f648c971b94fe37d8adb93b3af6d8c7f0aa8fb2c2df500c66",
+            "independence_group": "ind-0464f5ef341805c603177747ca1e52efb6c1ac1e5981b66c209678576b449053",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-08",
+            "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "Successful repair returns to the main flow without active_repair_transaction or stale repair pending_action; packet reissue envelopes and ledgers can expose explicit result_body_path without being mistaken for result envelopes.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-05-08-flowpilot-repair-transac",
+        "confidence": 0.95,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:f4d875076e00054f648c971b94fe37d8adb93b3af6d8c7f0aa8fb2c2df500c66",
+            "independence_group": "ind-0464f5ef341805c603177747ca1e52efb6c1ac1e5981b66c209678576b449053",
+            "origin_kind": "imported_record",
+            "source_date": "2026-05-08",
+            "source_id": "card:cand-2026-05-08-flowpilot-repair-transac:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/projects/flowpilot/control-plane/cand-2026-05-08-flowpilot-repair-transac.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When FlowPilot router or packet runtime changes expose result_body_path on packet envelopes or finalize repair transaction success paths.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:ac03aa61b4fb1984d357033d4a7c38c9ecddb51ab15f0579f3003766327f39f8",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Classify packet envelopes versus result envelopes by schema/completed_by_role rather than by result_body_path alone, finalize event_replay repair transactions on the actual successful rerun event including already-recorded events, and clear only the repair transaction's stale pending/action state while scoping material lane cleanup to material outcomes."
+    },
+    "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+    "authority_scope": "public",
+    "confidence": 0.95,
+    "cross_index": [],
+    "domain_path": [
+      "projects",
+      "flowpilot",
+      "control-plane"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "用 schema 和 completed_by_role 区分页包信封与结果信封，而不是只依据 result_body_path；在实际成功重跑事件上最终化 event_replay 修复事务，包括已记录事件；只清理该修复事务的陈旧 pending/action 状态，并把物料通道清理限制在物料结果范围内。"
+        },
+        "if": {
+          "notes": "当 FlowPilot 路由器或包运行时变更在包信封上暴露 result_body_path，或最终化修复事务成功路径时适用。"
+        },
+        "predict": {
+          "expected_result": "成功修复会回到主流程，不留下 active_repair_transaction 或陈旧修复 pending_action；包重发信封和账本可以显式暴露 result_body_path，而不会被误判为结果信封。"
+        },
+        "title": "FlowPilot 修复事务需要基于 schema 区分页包和结果",
+        "use": {
+          "guidance": "在提交前，为 role-name completed_by_agent_id 阻塞、event_replay 成功恢复、packet_reissue 的 result_body_path/写入目标、reviewer blocker/protocol blocker 退出，以及陈旧修复通道清理，添加可执行模型和路由器运行时测试。"
+        }
+      }
+    },
+    "id": "cand-2026-05-08-flowpilot-repair-transac",
+    "if": {
+      "notes": "When FlowPilot router or packet runtime changes expose result_body_path on packet envelopes or finalize repair transaction success paths."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-bc37ac67581baf358d7bdb4bd845037ca4d3c6aa67691c2c7d883ae588e8a2c1",
+    "logicguard_model_id": "khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-f6990d86bffdb49345f31ea1e3275f8c99c9ed23474d1272becd8e29cd76cb3c",
+    "organization_cleanup": {
+      "last_action_id": "promote-card-d98b6d0cf62a",
+      "last_action_type": "promote-card",
+      "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-05-08-flowpilot-repair-transac.yaml",
+      "updated_at": "2026-05-14T13:35:36+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "11bf0a686d2eb40dc028487f1ed98449b7a24d5f626bb07694c9559859306895",
+      "created_at": "2026-05-14T11:12:39Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-05-08-flowpilot-repair-transac",
+      "source_path": "kb\\candidates\\cand-2026-05-08-flowpilot-repair-transac.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "Successful repair returns to the main flow without active_repair_transaction or stale repair pending_action; packet reissue envelopes and ledgers can expose explicit result_body_path without being mistaken for result envelopes."
+    },
+    "projection_digest": "sha256:38dbed45ff6bf671e0432672ccbba8d4f4273f6693aa843ee8528c2f23797e5a",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-05-08",
+        "origin": "FlowPilot repair transaction recovery fix, commit 6e99104"
+      }
+    ],
+    "status": "trusted",
+    "tags": [
+      "flowpilot",
+      "router",
+      "repair-transaction",
+      "packet-runtime"
+    ],
+    "title": "FlowPilot repair transactions need schema-based packet/result classification",
+    "trigger_keywords": [
+      "FlowPilot repair transaction",
+      "event_replay",
+      "result_body_path",
+      "packet envelope",
+      "stale pending_action"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-10",
+    "use": {
+      "guidance": "Add executable model and router runtime tests for role-name completed_by_agent_id blocker, event_replay success resume, packet_reissue result_body_path/write target, reviewer blocker/protocol blocker exits, and stale repair lane cleanup before committing."
+    }
+  },
+  "projection_digest": "sha256:38dbed45ff6bf671e0432672ccbba8d4f4273f6693aa843ee8528c2f23797e5a",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

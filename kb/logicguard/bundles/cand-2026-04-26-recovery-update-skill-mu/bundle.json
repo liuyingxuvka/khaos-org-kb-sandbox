@@ -1,0 +1,533 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-094679d781a4dd97129b04e74936aa5204e2a462efc60d58c5ff4af760317a0c",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-e98a2041aa73a8a274261fac0a3ee09ca4f7497db36bd5c19b990427e7708f85"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:f27805b65341c535c8385737e01939af89b24441a626ea9af1fa416dee16a0b9",
+  "entry_id": "cand-2026-04-26-recovery-update-skill-mu",
+  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:f0bc46a58e676ab70bdb301510a14aaae9136c010edace6b1bf403ae0c30f83b",
+    "created_at": "2026-08-01T09:02:58.487906Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:c4bd93afb99f4044f2735cfb7b0ae322d38bbdfecdcc4cad5432413919226a15",
+        "independence_group": "ind-eb4441b3b6e4045aa4e0050d330aebca36ca949a3cb6ff8495d1116d95999fd6",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:547b6e94279e984463c1a5bd63b7cb794f8481cf20ef7d85db100e72c3430213",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37",
+          "revision": "rev-e98a2041aa73a8a274261fac0a3ee09ca4f7497db36bd5c19b990427e7708f85"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:2c2667a91590cfbdb6de11f56ded52373c6bd7457dc50d10eca60153af3fc789",
+    "revision": "mesh-rev-094679d781a4dd97129b04e74936aa5204e2a462efc60d58c5ff4af760317a0c",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:d3da9b78e8c78ad7b5e5dbc0df33be17fb63f97f9d21d5ff7c26d3444831140b",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:000c59d280d27a9c2ff680fa2f6bc44f379922edcebf418f8546977a709edc51",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:441842f1913c52723a43953aaf9aedde2ffa7d918271bbb28a496fda92ef7d24",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:e524b74334438a0a1612db15b268b4245bea44a2f7500ff9fbb9c5b085182d66",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:368667b6747a7bc18a0e9baf929dedcda2c1bc1c5658b090a990af9e67a336de",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:ea51b47aa6ee0b805f307e44ab37b66c1259f18dedcb4f5bb5f411bdd479d913",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:067a97da4b30bd2d2639c9ad746159ff6941d938799cc05a91cb96f409eba2b5",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:65d2228cf4da8939be52fef8cc45a17081aee52cb892f5cb2e8e3b9de4ae9af5",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:f0bc46a58e676ab70bdb301510a14aaae9136c010edace6b1bf403ae0c30f83b",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-04-26-recovery-update-skill-mu",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:8bc563ba13f3a5110f94f896cf3ed13134f69bfeae4e10cbf8d3329dbc8d83fe",
+            "independence_group": "ind-94ed6ed0f37cb4151897e7b2e12403d305d0a4999dc9be5de46e2bc2cf0c0ec8",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-recovery-update-skill-mu:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-recovery-update-skill-mu.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Recovery update Skill must stay independent from KB and UI"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-04-26-recovery-update-skill-mu",
+      "card_type": "heuristic",
+      "confidence": 0.82,
+      "cross_index": [
+        "system/knowledge-library/organization",
+        "system/knowledge-library/maintenance"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-26",
+          "origin": "postflight: created khaos-brain-update repo-managed Skill"
+        }
+      ],
+      "domain_path": [
+        "system",
+        "knowledge-library",
+        "update"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。"
+          },
+          "if": {
+            "notes": "当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。"
+          },
+          "predict": {
+            "expected_result": "后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。"
+          },
+          "title": "系统 / 知识库 / 更新 的候选经验",
+          "use": {
+            "guidance": "把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文 canonical 字段和来源事件复核。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37",
+      "legacy_content_digest": "b76beadec9297f08b29168a4f3a15c537ef6976ac6db96aaf1976632b00b87b6",
+      "legacy_related_card_candidates": [
+        "cand-2026-04-26-software-update-coordina",
+        "cand-auto-system-knowledge-library-human-u-405e6a6a",
+        "cand-auto-system-knowledge-library-mainten-30e7358e"
+      ],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Do not make the update Skill depend on predictive KB reads, desktop settings reads, organization repository reads, or card retrieval. Architect may do those healthy-path checks before it explicitly calls the update Skill.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "accept-import-4af06e911375",
+          "last_action_type": "accept-import",
+          "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml",
+          "updated_at": "2026-05-01T13:35:01+00:00"
+        },
+        "organization_migration_gaps": [
+          {
+            "kind": "ambiguous-legacy-related-id",
+            "old_entry_id": "cand-2026-04-26-recovery-update-skill-mu",
+            "resolution": "unresolved"
+          }
+        ],
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "eafd041d893d0ad470228fe2334573d48f59890f5069f1685d829e604cf9f190",
+          "created_at": "2026-05-01T11:14:43Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-04-26-recovery-update-skill-mu",
+          "source_path": "kb\\candidates\\cand-2026-04-26-recovery-update-skill-mu.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "candidate",
+      "structured_extension_fields": {},
+      "tags": [
+        "update-skill",
+        "recovery",
+        "architect"
+      ],
+      "title": "Recovery update Skill must stay independent from KB and UI",
+      "trigger_keywords": [
+        "software update skill; recovery update; auto update"
+      ],
+      "updated_at": "2026-05-01"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-04-26-recovery-update-skill-mu",
+        "confidence": 0.82,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:8bc563ba13f3a5110f94f896cf3ed13134f69bfeae4e10cbf8d3329dbc8d83fe",
+            "independence_group": "ind-94ed6ed0f37cb4151897e7b2e12403d305d0a4999dc9be5de46e2bc2cf0c0ec8",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-recovery-update-skill-mu:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-recovery-update-skill-mu.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-04-26-recovery-update-skill-mu",
+        "confidence": 0.82,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:8bc563ba13f3a5110f94f896cf3ed13134f69bfeae4e10cbf8d3329dbc8d83fe",
+            "independence_group": "ind-94ed6ed0f37cb4151897e7b2e12403d305d0a4999dc9be5de46e2bc2cf0c0ec8",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-recovery-update-skill-mu:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-recovery-update-skill-mu.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-04-26-recovery-update-skill-mu",
+        "confidence": 0.82,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:8bc563ba13f3a5110f94f896cf3ed13134f69bfeae4e10cbf8d3329dbc8d83fe",
+            "independence_group": "ind-94ed6ed0f37cb4151897e7b2e12403d305d0a4999dc9be5de46e2bc2cf0c0ec8",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-recovery-update-skill-mu:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/update/cand-2026-04-26-recovery-update-skill-mu.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When defining or invoking the Khaos Brain software update Skill itself, especially for recovery paths where local KB, UI, settings, or organization cache may be broken.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:547b6e94279e984463c1a5bd63b7cb794f8481cf20ef7d85db100e72c3430213",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
+    },
+    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_scope": "public",
+    "confidence": 0.82,
+    "cross_index": [
+      "system/knowledge-library/organization",
+      "system/knowledge-library/maintenance"
+    ],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "update"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。"
+        },
+        "if": {
+          "notes": "当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。"
+        },
+        "predict": {
+          "expected_result": "后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。"
+        },
+        "title": "系统 / 知识库 / 更新 的候选经验",
+        "use": {
+          "guidance": "把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文 canonical 字段和来源事件复核。"
+        }
+      }
+    },
+    "id": "cand-2026-04-26-recovery-update-skill-mu",
+    "if": {
+      "notes": "When defining or invoking the Khaos Brain software update Skill itself, especially for recovery paths where local KB, UI, settings, or organization cache may be broken."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-094679d781a4dd97129b04e74936aa5204e2a462efc60d58c5ff4af760317a0c",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-e98a2041aa73a8a274261fac0a3ee09ca4f7497db36bd5c19b990427e7708f85",
+    "organization_cleanup": {
+      "last_action_id": "accept-import-4af06e911375",
+      "last_action_type": "accept-import",
+      "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-recovery-update-skill-mu.yaml",
+      "updated_at": "2026-05-01T13:35:01+00:00"
+    },
+    "organization_migration_gaps": [
+      {
+        "kind": "ambiguous-legacy-related-id",
+        "old_entry_id": "cand-2026-04-26-recovery-update-skill-mu",
+        "resolution": "unresolved"
+      }
+    ],
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "eafd041d893d0ad470228fe2334573d48f59890f5069f1685d829e604cf9f190",
+      "created_at": "2026-05-01T11:14:43Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-04-26-recovery-update-skill-mu",
+      "source_path": "kb\\candidates\\cand-2026-04-26-recovery-update-skill-mu.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
+    },
+    "projection_digest": "sha256:cb9da57bebdd7e78e1f62a3013c6e2cf323396817853ff3171570513df2d7069",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [
+      "cand-2026-04-26-software-update-coordina",
+      "cand-auto-system-knowledge-library-human-u-405e6a6a",
+      "cand-auto-system-knowledge-library-mainten-30e7358e"
+    ],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-26",
+        "origin": "postflight: created khaos-brain-update repo-managed Skill"
+      }
+    ],
+    "status": "candidate",
+    "tags": [
+      "update-skill",
+      "recovery",
+      "architect"
+    ],
+    "title": "Recovery update Skill must stay independent from KB and UI",
+    "trigger_keywords": [
+      "software update skill; recovery update; auto update"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-01",
+    "use": {
+      "guidance": "Do not make the update Skill depend on predictive KB reads, desktop settings reads, organization repository reads, or card retrieval. Architect may do those healthy-path checks before it explicitly calls the update Skill."
+    }
+  },
+  "projection_digest": "sha256:cb9da57bebdd7e78e1f62a3013c6e2cf323396817853ff3171570513df2d7069",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

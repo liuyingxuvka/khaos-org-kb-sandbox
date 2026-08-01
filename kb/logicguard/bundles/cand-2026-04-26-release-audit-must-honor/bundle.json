@@ -1,0 +1,515 @@
+{
+  "binding": {
+    "authority_scope": "public",
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
+    "logicguard_node_id": "claim-root",
+    "logicguard_revision_id": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46"
+  },
+  "builder_identity": {
+    "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
+    "card_projection_schema": "khaos-brain.card-projection.v1",
+    "name": "khaos-brain.organization-source-builder",
+    "version": 1
+  },
+  "bundle_digest": "sha256:7c8b62fd914b16cf8fac6285da9a9216db7d94f24c7d6cb4d834cb1253ec9826",
+  "entry_id": "cand-2026-04-26-release-audit-must-honor",
+  "generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+  "mesh": {
+    "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+    "content_digest": "sha256:7589a2250387f244b6928e5615a76e84baa27f0da4228e3e7d34ba6165e48e94",
+    "created_at": "2026-08-01T09:03:22.237274Z",
+    "created_by": "khaos-brain.organization-source-builder",
+    "cross_model_edges": [],
+    "invalidation_baseline": null,
+    "memberships": [],
+    "mesh_id": "khaos-brain-public",
+    "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+    "metadata": {
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "created_by_owner": "khaos-brain.organization-source-builder",
+      "unresolved_relationships": []
+    },
+    "parent_revision": null,
+    "provenance": [
+      {
+        "actor": "khaos-brain.organization-source-builder",
+        "content_hash": "sha256:84f74a3f15412957c78ecd6003c85faf6d71d48612fc5a9e3dc7551fa02ea9a1",
+        "independence_group": "ind-2f3ef722d51c07a992d4bd503736770f8e36c72936216c1326f7cfc38757fe41",
+        "origin_kind": "derived",
+        "source_id": "khaos-brain:public:sleep-model-mesh",
+        "source_reference": "local_kb.model_maintenance"
+      }
+    ],
+    "registry": [
+      {
+        "content_digest": "sha256:c20e9af77ce8fc1dfe7c430976e72479dd76474eb84ae21884796f54b8211a60",
+        "model_ref": {
+          "model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
+          "revision": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46"
+        },
+        "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+        "store_schema_version": "researchguard.logic.model-store.v1"
+      }
+    ],
+    "registry_digest": "sha256:447d40ec7797c5d791cb4c17426a4eb0d2513cec92f9d5dced385bf7dc71dddc",
+    "revision": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "shard_sets": [
+      {
+        "kind": "cross-adjacency-in",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:be8ffff64ecbf4bc4ee2958298ebf0e91e0fe6c620eabb40ce1e4394ea308970",
+            "kind": "cross-adjacency-in",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "cross-adjacency-out",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 396,
+            "digest": "sha256:e263847237c88b847ab8cbc22417d2e3ce0b8f19c5cc4c1cce758b623edd3e9a",
+            "kind": "cross-adjacency-out",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-key",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 405,
+            "digest": "sha256:5ca332f217c8dc4f8bae890e022d92ab4c0a23f84b8d5b0e0285beb3687a0726",
+            "kind": "evidence-contribution-by-key",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "evidence-contribution-by-node",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 406,
+            "digest": "sha256:f0bafa51a98ad0d5f8329b39225d3ed5642ab0aec3787c4dbbcc6d224be02d1f",
+            "kind": "evidence-contribution-by-node",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-forward",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:2a1d4561720edf090ab2190d0a219c77ec5a4c47c47131e987c48fa3040c95e3",
+            "kind": "membership-forward",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "membership-reverse",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 395,
+            "digest": "sha256:abfead3e350a197b658650c2088aa1ca1fac29efc5f52a39cfbda095c181caf7",
+            "kind": "membership-reverse",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "model-dependency",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 393,
+            "digest": "sha256:93bbf7027555e771ffe4a2eda157047b88fd05165efa24d65af5a8394307b514",
+            "kind": "model-dependency",
+            "partition": "all",
+            "record_count": 0
+          }
+        ]
+      },
+      {
+        "kind": "registry",
+        "partition_scheme": "single-explicit-v1",
+        "partitions": [
+          {
+            "byte_count": 778,
+            "digest": "sha256:e2a61e8380d2b6760a12b2e7a06568b5c0feb00d1ce92705964529ad140b9fcc",
+            "kind": "registry",
+            "partition": "all",
+            "record_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "mesh_digest": "sha256:7589a2250387f244b6928e5615a76e84baa27f0da4228e3e7d34ba6165e48e94",
+  "model": {
+    "acceptance": {
+      "claim-root": {
+        "no_undefeated_rebuttal": true,
+        "scope_match": true,
+        "warrant_required": true
+      }
+    },
+    "blocks": {
+      "card-argument": {
+        "acceptance_conditions": {
+          "root_claim": "claim-root"
+        },
+        "authority_scope": "public",
+        "card_id": "cand-2026-04-26-release-audit-must-honor",
+        "diagnostics": [
+          "missing_role:evidence",
+          "missing_role:warrant",
+          "missing_role:assumption",
+          "missing_role:opposition",
+          "missing_role:boundary"
+        ],
+        "id": "card-argument",
+        "input_nodes": [
+          "context",
+          "action"
+        ],
+        "level": "card",
+        "member_nodes": [
+          "claim-root",
+          "context",
+          "action"
+        ],
+        "model_card_role": "argument_card",
+        "open_role_gaps": [
+          "evidence",
+          "warrant",
+          "assumption",
+          "opposition",
+          "boundary"
+        ],
+        "output_claims": [
+          "claim-root"
+        ],
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:72cf1642155c24d8dd29d513d75fadf07c86c587edbcaa7a1e0b5e7f30e72533",
+            "independence_group": "ind-a980bbb4abb2ba539592fa444848f4013a68e75fd108f213bd649da4107529b3",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          }
+        ],
+        "root_claim": "claim-root",
+        "title": "Release audit must honor README binary asset promises"
+      }
+    },
+    "edges": [
+      {
+        "explanation": "Applicability context bounds the prediction.",
+        "id": "edge-001-context-contextualizes-claim-root",
+        "source": "context",
+        "target": "claim-root",
+        "type": "contextualizes",
+        "weight": 1.0
+      },
+      {
+        "explanation": "The predicted result is conditional on this action or input.",
+        "id": "edge-002-action-derives-claim-root",
+        "source": "action",
+        "target": "claim-root",
+        "type": "derives",
+        "weight": 1.0
+      }
+    ],
+    "hierarchy": {},
+    "model": {
+      "alternatives": [],
+      "authority_schema": "khaos-brain.logicguard-authority.v1",
+      "authority_scope": "public",
+      "builder": "local_kb.logicguard_models:v1",
+      "card_id": "cand-2026-04-26-release-audit-must-honor",
+      "card_type": "heuristic",
+      "confidence": 0.74,
+      "cross_index": [
+        "repository/github-publishing/release-hygiene"
+      ],
+      "declared_scope": "public",
+      "display_source": [
+        {
+          "date": "2026-04-26",
+          "origin": "Khaos Brain v0.3.0 release audit on 2026-04-26"
+        }
+      ],
+      "domain_path": [
+        "repository",
+        "github",
+        "publishing",
+        "release-hygiene"
+      ],
+      "i18n": {
+        "zh-CN": {
+          "action": {
+            "description": "创建发布前审计公开下载契约；可行时构建承诺的资产，上传到 GitHub Release，并在发布说明中包含校验和或摘要信息。"
+          },
+          "if": {
+            "notes": "当为仓库发布 GitHub Release，且 README 或文档说明最新 Release 包含 Windows 可执行文件或其他二进制资产时适用。"
+          },
+          "predict": {
+            "expected_result": "发布的源码标签与面向用户的 GitHub Release 保持一致；按 README 下载说明操作的用户会得到当前二进制文件，而不是旧资产或缺失资产。"
+          },
+          "title": "发布审计必须兑现 README 中的二进制资产承诺",
+          "use": {
+            "guidance": "当公开文档承诺发布资产时，不要只提交、打标签并推送源码。把该承诺视为发布边界的一部分，检查上一个 Release 的资产状态，构建/校验二进制文件，上传并确认远端资产摘要。"
+          }
+        }
+      },
+      "id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
+      "legacy_content_digest": "d35755fda4bdbfa612f63308b391c3e4ad8d6030fb6e192f5b0dcf56616f85bb",
+      "legacy_related_card_candidates": [],
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "operational_guidance": "Do not stop at committing, tagging, and pushing source when public docs promise a release asset. Treat that promise as part of the release boundary, verify previous release asset state, build/check the binary, upload it, and confirm the remote asset digest.",
+      "projection_extensions": {
+        "organization_cleanup": {
+          "last_action_id": "accept-import-678aa2ab3c4e",
+          "last_action_type": "accept-import",
+          "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+          "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+          "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+          "updated_at": "2026-05-14T13:35:36+00:00"
+        },
+        "organization_proposal": {
+          "adoption_state": "",
+          "content_hash": "e6fe82f4244462566a7a1512076603916e6603a7398e7c369c4fe5332e6e9323",
+          "created_at": "2026-05-14T11:12:39Z",
+          "organization_id": "sandbox",
+          "original_status": "candidate",
+          "proposal_kind": "new-card",
+          "source_commit": "",
+          "source_entry_id": "cand-2026-04-26-release-audit-must-honor",
+          "source_path": "kb\\candidates\\cand-2026-04-26-release-audit-must-honor.yaml",
+          "source_repo": ""
+        }
+      },
+      "root_claim": "claim-root",
+      "schema_version": "researchguard.logic.model-store.v1",
+      "status": "candidate",
+      "structured_extension_fields": {},
+      "tags": [
+        "release",
+        "github",
+        "desktop-exe",
+        "readme",
+        "asset"
+      ],
+      "title": "Release audit must honor README binary asset promises",
+      "trigger_keywords": [
+        "GitHub release; publish; README; exe; asset; Windows"
+      ],
+      "updated_at": "2026-05-12"
+    },
+    "nodes": {
+      "action": {
+        "active": false,
+        "card_id": "cand-2026-04-26-release-audit-must-honor",
+        "confidence": 0.74,
+        "id": "action",
+        "importance": 0.6,
+        "projection_role": "action_under_consideration",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:72cf1642155c24d8dd29d513d75fadf07c86c587edbcaa7a1e0b5e7f30e72533",
+            "independence_group": "ind-a980bbb4abb2ba539592fa444848f4013a68e75fd108f213bd649da4107529b3",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          }
+        ],
+        "role": "action_under_consideration",
+        "scope": "public",
+        "text": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes.",
+        "type": "Method"
+      },
+      "claim-root": {
+        "active": false,
+        "card_id": "cand-2026-04-26-release-audit-must-honor",
+        "confidence": 0.74,
+        "id": "claim-root",
+        "importance": 0.9,
+        "projection_role": "predicted_result",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:72cf1642155c24d8dd29d513d75fadf07c86c587edbcaa7a1e0b5e7f30e72533",
+            "independence_group": "ind-a980bbb4abb2ba539592fa444848f4013a68e75fd108f213bd649da4107529b3",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          }
+        ],
+        "role": "predicted_result",
+        "scope": "public",
+        "text": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset.",
+        "type": "Claim"
+      },
+      "context": {
+        "active": false,
+        "card_id": "cand-2026-04-26-release-audit-must-honor",
+        "confidence": 0.74,
+        "id": "context",
+        "importance": 0.6,
+        "projection_role": "applicability_context",
+        "provenance": [
+          {
+            "actor": "khaos-brain.organization-source-builder",
+            "content_hash": "sha256:72cf1642155c24d8dd29d513d75fadf07c86c587edbcaa7a1e0b5e7f30e72533",
+            "independence_group": "ind-a980bbb4abb2ba539592fa444848f4013a68e75fd108f213bd649da4107529b3",
+            "origin_kind": "imported_record",
+            "source_date": "2026-04-26",
+            "source_id": "card:cand-2026-04-26-release-audit-must-honor:source:1",
+            "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/repository/github/publishing/release-hygiene/cand-2026-04-26-release-audit-must-honor.yaml"
+          }
+        ],
+        "role": "applicability_context",
+        "scope": "public",
+        "text": "When publishing a GitHub release for a repository whose README or docs say the latest Release includes a Windows executable or other binary asset.",
+        "type": "Context"
+      }
+    }
+  },
+  "model_digest": "sha256:c20e9af77ce8fc1dfe7c430976e72479dd76474eb84ae21884796f54b8211a60",
+  "organization_id": "sandbox",
+  "projection": {
+    "action": {
+      "description": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes."
+    },
+    "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+    "authority_scope": "public",
+    "confidence": 0.74,
+    "cross_index": [
+      "repository/github-publishing/release-hygiene"
+    ],
+    "domain_path": [
+      "repository",
+      "github",
+      "publishing",
+      "release-hygiene"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "创建发布前审计公开下载契约；可行时构建承诺的资产，上传到 GitHub Release，并在发布说明中包含校验和或摘要信息。"
+        },
+        "if": {
+          "notes": "当为仓库发布 GitHub Release，且 README 或文档说明最新 Release 包含 Windows 可执行文件或其他二进制资产时适用。"
+        },
+        "predict": {
+          "expected_result": "发布的源码标签与面向用户的 GitHub Release 保持一致；按 README 下载说明操作的用户会得到当前二进制文件，而不是旧资产或缺失资产。"
+        },
+        "title": "发布审计必须兑现 README 中的二进制资产承诺",
+        "use": {
+          "guidance": "当公开文档承诺发布资产时，不要只提交、打标签并推送源码。把该承诺视为发布边界的一部分，检查上一个 Release 的资产状态，构建/校验二进制文件，上传并确认远端资产摘要。"
+        }
+      }
+    },
+    "id": "cand-2026-04-26-release-audit-must-honor",
+    "if": {
+      "notes": "When publishing a GitHub release for a repository whose README or docs say the latest Release includes a Windows executable or other binary asset."
+    },
+    "logicguard_block_id": "card-argument",
+    "logicguard_mesh_id": "khaos-brain-public",
+    "logicguard_mesh_revision_id": "mesh-rev-5207813dcc04c56d0952f603c52e4e35707a2ca38904adc9c4ad55ee6c6f4d75",
+    "logicguard_model_id": "khaos-card-cand-2026-04-26-release-audit-must-honor-77673fe63cc6",
+    "logicguard_node_id": "claim-root",
+    "logicguard_open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "logicguard_revision_id": "rev-b46fa0bb60e3814c7872415c607c817e81a6135bd139c2d7e828e4e6d7e94c46",
+    "organization_cleanup": {
+      "last_action_id": "accept-import-678aa2ab3c4e",
+      "last_action_type": "accept-import",
+      "last_reason": "Imported candidate is usable organization exchange material and should enter main for future maintenance.",
+      "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+      "promoted_from": "kb/imports/inst677836cf/cand-2026-04-26-release-audit-must-honor.yaml",
+      "updated_at": "2026-05-14T13:35:36+00:00"
+    },
+    "organization_proposal": {
+      "adoption_state": "",
+      "content_hash": "e6fe82f4244462566a7a1512076603916e6603a7398e7c369c4fe5332e6e9323",
+      "created_at": "2026-05-14T11:12:39Z",
+      "organization_id": "sandbox",
+      "original_status": "candidate",
+      "proposal_kind": "new-card",
+      "source_commit": "",
+      "source_entry_id": "cand-2026-04-26-release-audit-must-honor",
+      "source_path": "kb\\candidates\\cand-2026-04-26-release-audit-must-honor.yaml",
+      "source_repo": ""
+    },
+    "predict": {
+      "alternatives": [],
+      "expected_result": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset."
+    },
+    "projection_digest": "sha256:678de5f2d32f4b7ca610183e6bcdd55d6b365f62beb7f030a0610ff195b2f58b",
+    "projection_schema_version": "khaos-brain.card-projection.v1",
+    "related_cards": [],
+    "scope": "public",
+    "source": [
+      {
+        "date": "2026-04-26",
+        "origin": "Khaos Brain v0.3.0 release audit on 2026-04-26"
+      }
+    ],
+    "status": "candidate",
+    "tags": [
+      "release",
+      "github",
+      "desktop-exe",
+      "readme",
+      "asset"
+    ],
+    "title": "Release audit must honor README binary asset promises",
+    "trigger_keywords": [
+      "GitHub release; publish; README; exe; asset; Windows"
+    ],
+    "type": "heuristic",
+    "updated_at": "2026-05-12",
+    "use": {
+      "guidance": "Do not stop at committing, tagging, and pushing source when public docs promise a release asset. Treat that promise as part of the release boundary, verify previous release asset state, build/check the binary, upload it, and confirm the remote asset digest."
+    }
+  },
+  "projection_digest": "sha256:678de5f2d32f4b7ca610183e6bcdd55d6b365f62beb7f030a0610ff195b2f58b",
+  "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
+}

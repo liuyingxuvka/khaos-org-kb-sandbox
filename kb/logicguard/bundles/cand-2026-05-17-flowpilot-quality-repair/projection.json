@@ -1,0 +1,93 @@
+{
+  "action": {
+    "description": "Add in-scope self-check/fix/recheck wording only to executable worker/current-node/repair packets; for research/material/officer prompts limit correction to the agent's own report/model/evidence; for reviewer prompts add anti-repair wording and route target defects back to PM or repair workers."
+  },
+  "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+  "authority_scope": "public",
+  "confidence": 0.89,
+  "cross_index": [
+    "OpenSpec",
+    "FlowGuard",
+    "FlowPilot",
+    "work-packets",
+    "reviewer-boundary"
+  ],
+  "domain_path": [
+    "repository",
+    "flowpilot",
+    "prompt-boundaries"
+  ],
+  "id": "cand-2026-05-17-flowpilot-quality-repair",
+  "if": {
+    "notes": "When changing FlowPilot PM work packets or role prompts to require quality self-checks after work completion."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-8512500d21b6d081347291259155842caa45a588d74ff8b6861c6db09b2dc0d1",
+  "logicguard_model_id": "khaos-card-cand-2026-05-17-flowpilot-quality-repair-f712c73f1cb7",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition",
+    "boundary"
+  ],
+  "logicguard_revision_id": "rev-9c49d5fb441a47fb914c68e6ada4cc7ef59be7f8069aaede425f88a91e7f47b4",
+  "organization_cleanup": {
+    "last_action_id": "promote-card-1f7735b4a1b8",
+    "last_action_type": "promote-card",
+    "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+    "moved_to_main_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml",
+    "promoted_from": "kb/imports/inst677836cf/cand-2026-05-17-flowpilot-quality-repair.yaml",
+    "updated_at": "2026-05-17T13:36:39+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "",
+    "content_hash": "d0c0dea77c8f198cda2047d26dcda2dcde705133aea7cf328c55e4a8bb43f2ba",
+    "created_at": "2026-05-17T11:13:25Z",
+    "organization_id": "sandbox",
+    "original_status": "candidate",
+    "proposal_kind": "new-card",
+    "source_commit": "",
+    "source_entry_id": "cand-2026-05-17-flowpilot-quality-repair",
+    "source_path": "kb\\candidates\\cand-2026-05-17-flowpilot-quality-repair.yaml",
+    "source_repo": ""
+  },
+  "predict": {
+    "alternatives": [],
+    "expected_result": "Workers improve completion quality without giving reviewers, officers, or evidence gatherers authority to directly modify artifacts outside their role."
+  },
+  "projection_digest": "sha256:a7e196b440ef83db44c493fbf6e64ac370eea25369c5729daf65145425131cb9",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-05-17",
+      "origin": "FlowGuardProjectAutopilot_20260430 role-scoped-quality-repair-prompts implementation on 2026-05-17"
+    }
+  ],
+  "status": "trusted",
+  "tags": [
+    "flowpilot",
+    "prompt-boundary",
+    "quality-repair",
+    "reviewer",
+    "flowguard"
+  ],
+  "title": "FlowPilot quality repair wording must be role-scoped",
+  "trigger_keywords": [
+    "工作包",
+    "PM",
+    "发现bug直接修",
+    "reviewer",
+    "审查者",
+    "quality repair"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-05-17",
+  "use": {
+    "guidance": "Avoid blanket 'all packages fix bugs directly' wording. Model role authority with FlowGuard/OpenSpec before broad prompt changes and add negative tests for reviewer/officer direct-repair leakage."
+  }
+}

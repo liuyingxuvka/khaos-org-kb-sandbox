@@ -1,0 +1,147 @@
+{
+  "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
+  "content_digest": "sha256:3dddd0bf0d6debd49a1b7cd34dd171c8e17ecce807388611f712524dd7c217d5",
+  "created_at": "2026-08-01T09:03:27.128718Z",
+  "created_by": "khaos-brain.organization-source-builder",
+  "cross_model_edges": [],
+  "invalidation_baseline": null,
+  "memberships": [],
+  "mesh_id": "khaos-brain-public",
+  "mesh_schema_version": "researchguard.logic.model-mesh.v1",
+  "metadata": {
+    "authority_schema": "khaos-brain.logicguard-authority.v1",
+    "authority_scope": "public",
+    "created_by_owner": "khaos-brain.organization-source-builder",
+    "unresolved_relationships": []
+  },
+  "parent_revision": null,
+  "provenance": [
+    {
+      "actor": "khaos-brain.organization-source-builder",
+      "content_hash": "sha256:42b9744c3dd43789705b3186a520cd1708da616059f2598d253caffb4b4f9dcf",
+      "independence_group": "ind-e012cd1ba22365eb4ecf90ea9f12acfbdb93aaaba56f39c7035982e35891f789",
+      "origin_kind": "derived",
+      "source_id": "khaos-brain:public:sleep-model-mesh",
+      "source_reference": "local_kb.model_maintenance"
+    }
+  ],
+  "registry": [
+    {
+      "content_digest": "sha256:479c4d591478c4c41c12bfb51c8101b960f1ca3f4659815c6381f5831a02657d",
+      "model_ref": {
+        "model_id": "khaos-card-model-004-9cc02e5d21bc",
+        "revision": "rev-52badf506d9d68d97e51d63fadc07f95bc77e19445f344cf84c312af879687d5"
+      },
+      "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
+      "store_schema_version": "researchguard.logic.model-store.v1"
+    }
+  ],
+  "registry_digest": "sha256:2a624be0371d095368cfec99e61013a7662fd38f09b499054f6b91ae88467bd2",
+  "revision": "mesh-rev-98b4535f73f381446651ea2c5cabd9d29e9036d66f48a02364f3dd31d5340e7e",
+  "shard_sets": [
+    {
+      "kind": "cross-adjacency-in",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 395,
+          "digest": "sha256:3342c85dabb2c7e96b9b2ff5a67d0e7e3ccb6642abf4c2b37b1a00e9b3041fd9",
+          "kind": "cross-adjacency-in",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "cross-adjacency-out",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 396,
+          "digest": "sha256:9e29774f30dfc610eee42a75578fbbeea364687d34a75594ae99bf73e667bf22",
+          "kind": "cross-adjacency-out",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "evidence-contribution-by-key",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 405,
+          "digest": "sha256:941aff5b501f1ab49746c24276ae5e6f6b48bbd5364052603cbc3bc93f86650c",
+          "kind": "evidence-contribution-by-key",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "evidence-contribution-by-node",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 406,
+          "digest": "sha256:d293f4abb12b36c2aff96629b58805fa725117fe47f10fa1da29ba9ae6dae7bd",
+          "kind": "evidence-contribution-by-node",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "membership-forward",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 395,
+          "digest": "sha256:8ba190a494f6ad67a53112294fdeabdf079d3730abe41e1a7777446ad576fcd2",
+          "kind": "membership-forward",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "membership-reverse",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 395,
+          "digest": "sha256:556f75ca2fd49fe0a7c5eb10e8484ac737d6fbb54976943f88220a2e6c62a57b",
+          "kind": "membership-reverse",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "model-dependency",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 393,
+          "digest": "sha256:b490ccbd5e1f9cd12b7b759035d6eca971cda977582fefeb888493052e7e9f9d",
+          "kind": "model-dependency",
+          "partition": "all",
+          "record_count": 0
+        }
+      ]
+    },
+    {
+      "kind": "registry",
+      "partition_scheme": "single-explicit-v1",
+      "partitions": [
+        {
+          "byte_count": 747,
+          "digest": "sha256:7d5fe0cc2611a4f1be28890603c9baee4312d73e72c032b1fd09ccdf69e0f83f",
+          "kind": "registry",
+          "partition": "all",
+          "record_count": 1
+        }
+      ]
+    }
+  ]
+}

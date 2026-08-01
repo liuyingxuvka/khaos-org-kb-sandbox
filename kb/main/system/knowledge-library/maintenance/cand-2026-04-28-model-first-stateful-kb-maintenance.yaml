@@ -90,3 +90,22 @@ organization_cleanup:
   promoted_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
   moved_to_main_from: kb/imports/inst677836cf/cand-2026-04-28-model-first-stateful-kb-maintenance.yaml
   updated_at: '2026-04-29T13:36:41+00:00'
+organization_migration_gaps:
+- kind: ambiguous-legacy-related-id
+  old_entry_id: cand-2026-04-28-model-first-stateful-kb-maintenance
+  resolution: unresolved
+authority_scope: public
+logicguard_model_id: khaos-card-cand-2026-04-28-model-first-stateful-kb-maintena-49166ed3b4d7
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-46888fbc5a947aa40f55180ab8a80cec1bc18e7dd1372a678c4b1961a8b3e06f
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-68aba33288e5f1f8a6c367702a4436c6f2e521303de0ecdea2bd723d52767cc8
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+projection_digest: sha256:8ca674b0b45c431be322d21fd274ef621d0ca06bc813cca1a1f53c4549fa24c5

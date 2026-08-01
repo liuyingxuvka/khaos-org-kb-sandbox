@@ -1,0 +1,100 @@
+{
+  "action": {
+    "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
+  },
+  "authority_generation_id": "org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92",
+  "authority_scope": "public",
+  "confidence": 0.92,
+  "cross_index": [
+    "system/knowledge-library/maintenance"
+  ],
+  "domain_path": [
+    "system",
+    "knowledge-library",
+    "installation"
+  ],
+  "i18n": {
+    "zh-CN": {
+      "action": {
+        "description": "在普通测试之后运行仓库安装器，再运行安装器健康检查；同时确认变更的提示词是已安装的外层 Skill 文件，还是仓库内部读取的提示词。"
+      },
+      "if": {
+        "notes": "当仓库管理的 KB Skill 提示词或面向自动化的 Skill 文件发生变化，且用户询问本地软件是否已同步或就绪时适用。"
+      },
+      "predict": {
+        "expected_result": "已安装的外层 Skills 和自动化会被刷新，内部仓库读取的提示词会在仓库中被验证，机器报告健康安装状态。"
+      },
+      "title": "仓库管理的 Skill 变更需要刷新安装器并检查仓库提示词",
+      "use": {
+        "guidance": "不要把仓库 diff 本身当成已经生效的本地行为。此 KB 项目中，外层维护 Skills 和自动化安装在 Codex home 下，而 local-kb-retrieve 等内部提示词由这些 Skills 从仓库读取；只有两侧都检查后才报告本地同步完成。"
+      }
+    }
+  },
+  "id": "cand-20260429T071120Z-inst677836cf-771be5",
+  "if": {
+    "notes": "When repository-managed KB skill prompts or automation-facing skill files are changed and the user asks whether the local software is synced or ready."
+  },
+  "logicguard_block_id": "card-argument",
+  "logicguard_mesh_id": "khaos-brain-public",
+  "logicguard_mesh_revision_id": "mesh-rev-e50e8762797f760ec2762b753b9b2387baf825322e49feb159b9b3ec9fb97d82",
+  "logicguard_model_id": "khaos-card-cand-20260429t071120z-inst677836cf-771be5-e8740bb43979",
+  "logicguard_node_id": "claim-root",
+  "logicguard_open_role_gaps": [
+    "evidence",
+    "warrant",
+    "assumption",
+    "opposition",
+    "boundary"
+  ],
+  "logicguard_revision_id": "rev-70a256aed50a0d43f550afc0798b0220ff701f7f88b3503382c3d0ef29355ace",
+  "organization_cleanup": {
+    "last_action_id": "promote-card-7d772dedfdbb",
+    "last_action_type": "promote-card",
+    "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+    "moved_to_main_from": "kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml",
+    "promoted_from": "kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml",
+    "updated_at": "2026-05-14T13:35:36+00:00"
+  },
+  "organization_proposal": {
+    "adoption_state": "diverged",
+    "content_hash": "d264d317a757b9645fbd4114f736b61790d389deaef0865ac85390e12c396d15",
+    "created_at": "2026-05-14T11:12:39Z",
+    "organization_id": "sandbox",
+    "original_status": "trusted",
+    "proposal_kind": "adopted-feedback",
+    "source_commit": "ffc87f84c59d8be8a7e1e6178062bec7a86bccaa",
+    "source_entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
+    "source_path": "kb\\candidates\\adopted\\sandbox\\cand-20260429T071120Z-inst677836cf-771be5.yaml",
+    "source_repo": "https://github.com/liuyingxuvka/khaos-org-kb-sandbox"
+  },
+  "predict": {
+    "alternatives": [],
+    "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
+  },
+  "projection_digest": "sha256:60d4dce89bd4e6471ea89fbf745869ffbaff2398e9f3e35706bdfce23ee1fb35",
+  "projection_schema_version": "khaos-brain.card-projection.v1",
+  "related_cards": [],
+  "scope": "public",
+  "source": [
+    {
+      "date": "2026-04-27",
+      "origin": "Current review of GitHub-added CI/license files and Architect prompt action"
+    }
+  ],
+  "status": "trusted",
+  "tags": [
+    "install",
+    "skills",
+    "local-sync",
+    "validation"
+  ],
+  "title": "Repository-managed skill changes need installer refresh plus repo prompt checks",
+  "trigger_keywords": [
+    "skill prompt change local software sync install check repository prompt"
+  ],
+  "type": "heuristic",
+  "updated_at": "2026-05-12",
+  "use": {
+    "guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts."
+  }
+}

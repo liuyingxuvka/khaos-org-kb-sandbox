@@ -1,0 +1,239 @@
+{
+  "acceptance": {
+    "claim-root": {
+      "no_undefeated_rebuttal": true,
+      "scope_match": true,
+      "warrant_required": true
+    }
+  },
+  "blocks": {
+    "card-argument": {
+      "acceptance_conditions": {
+        "root_claim": "claim-root"
+      },
+      "authority_scope": "public",
+      "card_id": "cand-20260429T071120Z-inst677836cf-771be5",
+      "diagnostics": [
+        "missing_role:evidence",
+        "missing_role:warrant",
+        "missing_role:assumption",
+        "missing_role:opposition",
+        "missing_role:boundary"
+      ],
+      "id": "card-argument",
+      "input_nodes": [
+        "context",
+        "action"
+      ],
+      "level": "card",
+      "member_nodes": [
+        "claim-root",
+        "context",
+        "action"
+      ],
+      "model_card_role": "argument_card",
+      "open_role_gaps": [
+        "evidence",
+        "warrant",
+        "assumption",
+        "opposition",
+        "boundary"
+      ],
+      "output_claims": [
+        "claim-root"
+      ],
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+          "independence_group": "ind-2d325fa4fa005fd469c8a42742a947fff340f5f4f64bf9f35c75de23ab28921c",
+          "origin_kind": "imported_record",
+          "source_date": "2026-04-27",
+          "source_id": "card:cand-20260429T071120Z-inst677836cf-771be5:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-20260429T071120Z-inst677836cf-771be5.yaml"
+        }
+      ],
+      "root_claim": "claim-root",
+      "title": "Repository-managed skill changes need installer refresh plus repo prompt checks"
+    }
+  },
+  "edges": [
+    {
+      "explanation": "Applicability context bounds the prediction.",
+      "id": "edge-001-context-contextualizes-claim-root",
+      "source": "context",
+      "target": "claim-root",
+      "type": "contextualizes",
+      "weight": 1.0
+    },
+    {
+      "explanation": "The predicted result is conditional on this action or input.",
+      "id": "edge-002-action-derives-claim-root",
+      "source": "action",
+      "target": "claim-root",
+      "type": "derives",
+      "weight": 1.0
+    }
+  ],
+  "hierarchy": {},
+  "model": {
+    "alternatives": [],
+    "authority_schema": "khaos-brain.logicguard-authority.v1",
+    "authority_scope": "public",
+    "builder": "local_kb.logicguard_models:v1",
+    "card_id": "cand-20260429T071120Z-inst677836cf-771be5",
+    "card_type": "heuristic",
+    "confidence": 0.92,
+    "cross_index": [
+      "system/knowledge-library/maintenance"
+    ],
+    "declared_scope": "public",
+    "display_source": [
+      {
+        "date": "2026-04-27",
+        "origin": "Current review of GitHub-added CI/license files and Architect prompt action"
+      }
+    ],
+    "domain_path": [
+      "system",
+      "knowledge-library",
+      "installation"
+    ],
+    "i18n": {
+      "zh-CN": {
+        "action": {
+          "description": "在普通测试之后运行仓库安装器，再运行安装器健康检查；同时确认变更的提示词是已安装的外层 Skill 文件，还是仓库内部读取的提示词。"
+        },
+        "if": {
+          "notes": "当仓库管理的 KB Skill 提示词或面向自动化的 Skill 文件发生变化，且用户询问本地软件是否已同步或就绪时适用。"
+        },
+        "predict": {
+          "expected_result": "已安装的外层 Skills 和自动化会被刷新，内部仓库读取的提示词会在仓库中被验证，机器报告健康安装状态。"
+        },
+        "title": "仓库管理的 Skill 变更需要刷新安装器并检查仓库提示词",
+        "use": {
+          "guidance": "不要把仓库 diff 本身当成已经生效的本地行为。此 KB 项目中，外层维护 Skills 和自动化安装在 Codex home 下，而 local-kb-retrieve 等内部提示词由这些 Skills 从仓库读取；只有两侧都检查后才报告本地同步完成。"
+        }
+      }
+    },
+    "id": "khaos-card-cand-20260429t071120z-inst677836cf-771be5-e8740bb43979",
+    "legacy_content_digest": "a2a3290f05bf6df58459a80ded75596a9a1021f75dfe4de209ef42169a33282e",
+    "legacy_related_card_candidates": [],
+    "open_role_gaps": [
+      "evidence",
+      "warrant",
+      "assumption",
+      "opposition",
+      "boundary"
+    ],
+    "operational_guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts.",
+    "projection_extensions": {
+      "organization_cleanup": {
+        "last_action_id": "promote-card-7d772dedfdbb",
+        "last_action_type": "promote-card",
+        "last_reason": "High-confidence candidate is eligible for reviewed organization promotion.",
+        "moved_to_main_from": "kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml",
+        "promoted_from": "kb/imports/inst677836cf/cand-20260429T071120Z-inst677836cf-771be5.yaml",
+        "updated_at": "2026-05-14T13:35:36+00:00"
+      },
+      "organization_proposal": {
+        "adoption_state": "diverged",
+        "content_hash": "d264d317a757b9645fbd4114f736b61790d389deaef0865ac85390e12c396d15",
+        "created_at": "2026-05-14T11:12:39Z",
+        "organization_id": "sandbox",
+        "original_status": "trusted",
+        "proposal_kind": "adopted-feedback",
+        "source_commit": "ffc87f84c59d8be8a7e1e6178062bec7a86bccaa",
+        "source_entry_id": "cand-2026-04-27-skill-prompt-changes-nee",
+        "source_path": "kb\\candidates\\adopted\\sandbox\\cand-20260429T071120Z-inst677836cf-771be5.yaml",
+        "source_repo": "https://github.com/liuyingxuvka/khaos-org-kb-sandbox"
+      }
+    },
+    "root_claim": "claim-root",
+    "schema_version": "researchguard.logic.model-store.v1",
+    "status": "trusted",
+    "structured_extension_fields": {},
+    "tags": [
+      "install",
+      "skills",
+      "local-sync",
+      "validation"
+    ],
+    "title": "Repository-managed skill changes need installer refresh plus repo prompt checks",
+    "trigger_keywords": [
+      "skill prompt change local software sync install check repository prompt"
+    ],
+    "updated_at": "2026-05-12"
+  },
+  "nodes": {
+    "action": {
+      "active": false,
+      "card_id": "cand-20260429T071120Z-inst677836cf-771be5",
+      "confidence": 0.92,
+      "id": "action",
+      "importance": 0.6,
+      "projection_role": "action_under_consideration",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+          "independence_group": "ind-2d325fa4fa005fd469c8a42742a947fff340f5f4f64bf9f35c75de23ab28921c",
+          "origin_kind": "imported_record",
+          "source_date": "2026-04-27",
+          "source_id": "card:cand-20260429T071120Z-inst677836cf-771be5:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-20260429T071120Z-inst677836cf-771be5.yaml"
+        }
+      ],
+      "role": "action_under_consideration",
+      "scope": "public",
+      "text": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt.",
+      "type": "Method"
+    },
+    "claim-root": {
+      "active": false,
+      "card_id": "cand-20260429T071120Z-inst677836cf-771be5",
+      "confidence": 0.92,
+      "id": "claim-root",
+      "importance": 0.9,
+      "projection_role": "predicted_result",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+          "independence_group": "ind-2d325fa4fa005fd469c8a42742a947fff340f5f4f64bf9f35c75de23ab28921c",
+          "origin_kind": "imported_record",
+          "source_date": "2026-04-27",
+          "source_id": "card:cand-20260429T071120Z-inst677836cf-771be5:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-20260429T071120Z-inst677836cf-771be5.yaml"
+        }
+      ],
+      "role": "predicted_result",
+      "scope": "public",
+      "text": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state.",
+      "type": "Claim"
+    },
+    "context": {
+      "active": false,
+      "card_id": "cand-20260429T071120Z-inst677836cf-771be5",
+      "confidence": 0.92,
+      "id": "context",
+      "importance": 0.6,
+      "projection_role": "applicability_context",
+      "provenance": [
+        {
+          "actor": "khaos-brain.organization-source-builder",
+          "content_hash": "sha256:21cfa4f9797ab69a46e808d3640d08c0676d8e28eef99b3c2f45ef58ba381b75",
+          "independence_group": "ind-2d325fa4fa005fd469c8a42742a947fff340f5f4f64bf9f35c75de23ab28921c",
+          "origin_kind": "imported_record",
+          "source_date": "2026-04-27",
+          "source_id": "card:cand-20260429T071120Z-inst677836cf-771be5:source:1",
+          "source_reference": "cbac37a8bf735ae034cf2932b244ec19e45f07bb:kb/main/system/knowledge-library/installation/cand-20260429T071120Z-inst677836cf-771be5.yaml"
+        }
+      ],
+      "role": "applicability_context",
+      "scope": "public",
+      "text": "When repository-managed KB skill prompts or automation-facing skill files are changed and the user asks whether the local software is synced or ready.",
+      "type": "Context"
+    }
+  }
+}

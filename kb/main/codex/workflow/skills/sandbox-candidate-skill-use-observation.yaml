@@ -3,36 +3,58 @@ title: Record meaningful Skill-use evidence before sharing a Skill
 type: model
 scope: public
 domain_path:
-  - codex
-  - workflow
-  - skills
+- codex
+- workflow
+- skills
 cross_index:
-  - codex/skill-use/organization-sharing
-  - product/architecture/organization-kb
+- codex/skill-use/organization-sharing
+- product/architecture/organization-kb
 tags:
-  - skills
-  - organization-kb
-  - evidence
-  - sandbox
+- skills
+- organization-kb
+- evidence
+- sandbox
 trigger_keywords:
-  - skill
-  - registry
-  - organization
-  - evidence
+- skill
+- registry
+- organization
+- evidence
 if:
-  notes: A local Skill appears useful enough to share with an organization, but there is no card or observation explaining when it helps.
+  notes: A local Skill appears useful enough to share with an organization, but there
+    is no card or observation explaining when it helps.
 action:
-  description: Propose the Skill directly to the organization registry without first recording task-conditioned evidence.
+  description: Propose the Skill directly to the organization registry without first
+    recording task-conditioned evidence.
 predict:
-  expected_result: Maintainers are less likely to understand why the Skill should be trusted, installed, or paired with a card.
+  expected_result: Maintainers are less likely to understand why the Skill should
+    be trusted, installed, or paired with a card.
   alternatives:
-    - when: A Skill-use observation or card explains the scenario, action, observed result, and fallback first
-      result: The Skill candidate is easier to review and can be linked to practical organization experience.
+  - when: A Skill-use observation or card explains the scenario, action, observed
+      result, and fallback first
+    result: The Skill candidate is easier to review and can be linked to practical
+      organization experience.
 use:
-  guidance: Treat meaningful Skill-use evidence as a prerequisite for normal organization Skill sharing.
+  guidance: Treat meaningful Skill-use evidence as a prerequisite for normal organization
+    Skill sharing.
 confidence: 0.5
 source:
-  - origin: sanitized organization-mode planning discussion
-    date: 2026-04-24
+- origin: sanitized organization-mode planning discussion
+  date: '2026-04-24'
 status: candidate
-updated_at: 2026-04-24
+updated_at: '2026-04-24'
+related_cards: []
+authority_scope: public
+logicguard_model_id: khaos-card-sandbox-candidate-skill-use-observation-bd6f33db3974
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-e6fe40f28f967166aa4eda3c105116670e4d1d410db44c2f870b3d440adcd2a5
+logicguard_mesh_id: khaos-brain-public
+logicguard_mesh_revision_id: mesh-rev-074cbe0babb94345d6fe76f2c5e95c34734f72a67494222ca9eaea4f33ef2926
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: org-source-4dc2568b3a6aecb7b3d3251cc628eba40549b2b16bfa994168787e0a92feed92
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+projection_digest: sha256:720649949360d16a0c5b7f2b95ecfaed9f41cf508dcbcb8bbf2e13a55c8ef821
