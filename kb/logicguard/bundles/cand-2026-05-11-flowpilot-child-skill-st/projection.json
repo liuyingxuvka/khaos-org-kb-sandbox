@@ -2,7 +2,7 @@
   "action": {
     "description": "Model the risk first, then add active_child_skill_bindings to node acceptance, project those bindings into worker packet metadata with direct-use instructions and source paths, and require Child Skill Use Evidence in worker results plus reviewer checks."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [],
@@ -70,7 +70,7 @@
     "alternatives": [],
     "expected_result": "Workers are instructed to open/use the relevant child skill slice, stricter child-skill standards override the PM floor unless explicitly waived, and router/tests catch missing packet projection."
   },
-  "projection_digest": "sha256:05ed4e4f665780cf29e9dd504f1c577122c35fe3682b0685aac84f1d0f89edf0",
+  "projection_digest": "sha256:2878d5b1117501ec8522b7659de9ebd820f9ed72cb208c46161a85424bdbde48",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

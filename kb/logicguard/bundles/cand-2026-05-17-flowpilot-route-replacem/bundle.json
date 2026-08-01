@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:d11c4c0e49f393d47ad949f868291105376956e444f691cbd199e5183cc3053f",
+  "bundle_digest": "sha256:d9f9a1d449bea7e788aea8a6d8a394a2391e4d532f39242363f9628aa6909557",
   "entry_id": "cand-2026-05-17-flowpilot-route-replacem",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:ab8d80f702413d3e2d296a3cc827310aa27ad212d58253d6db775f3e2d81a54c",
-    "created_at": "2026-08-01T09:03:07.165947Z",
+    "created_at": "2026-08-01T12:30:21.707095Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -396,7 +396,7 @@
     "action": {
       "description": "Record affected siblings and replay scope, supersede the old current-node packet before PM recheck, invalidate stale evidence, and block final route-wide ledger until same-scope replay completes."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.89,
     "cross_index": [
@@ -449,7 +449,7 @@
       "alternatives": [],
       "expected_result": "The replacement branch becomes the only current obligation, stale sibling proof is not reused, PM route recheck is not blocked by an old active packet, and final closure waits for replay evidence."
     },
-    "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+    "projection_digest": "sha256:1487ed850d2f73c17bbf727b246c3a777e54c572ebddaf743aa19ce704dde327",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -477,6 +477,6 @@
       "guidance": "Model route mutation as topology plus obligation disposition. A repair node added to the graph is insufficient if the active packet ledger still treats the old node as current. Include maintenance logs in privacy scans because they can carry local paths."
     }
   },
-  "projection_digest": "sha256:3a2412009c04646b95558efd19815d04ba52910c2da98344462bbb4d87a69135",
+  "projection_digest": "sha256:1487ed850d2f73c17bbf727b246c3a777e54c572ebddaf743aa19ce704dde327",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

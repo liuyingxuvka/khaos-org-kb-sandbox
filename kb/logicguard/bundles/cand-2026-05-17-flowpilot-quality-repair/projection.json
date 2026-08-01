@@ -2,7 +2,7 @@
   "action": {
     "description": "Add in-scope self-check/fix/recheck wording only to executable worker/current-node/repair packets; for research/material/officer prompts limit correction to the agent's own report/model/evidence; for reviewer prompts add anti-repair wording and route target defects back to PM or repair workers."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "authority_scope": "public",
   "confidence": 0.89,
   "cross_index": [
@@ -58,7 +58,7 @@
     "alternatives": [],
     "expected_result": "Workers improve completion quality without giving reviewers, officers, or evidence gatherers authority to directly modify artifacts outside their role."
   },
-  "projection_digest": "sha256:1750975f6b3022e2d47f6413adfd2686414c5fcc2ea3f0f9458c21fdf25799d0",
+  "projection_digest": "sha256:a8ae1f9d44c928f0a259134bfbfef092de87f1e5f25d1a5f41e51710bc25d8e2",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

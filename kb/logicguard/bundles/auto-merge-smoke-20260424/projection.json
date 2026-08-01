@@ -2,7 +2,7 @@
   "action": {
     "description": "Submit a low-risk candidate-only PR with the org-kb:auto-merge label."
   },
-  "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "authority_scope": "public",
   "confidence": 0.25,
   "cross_index": [],
@@ -43,7 +43,7 @@
   "predict": {
     "expected_result": "The organization KB check workflow passes and the cloud merge workflow can merge the PR."
   },
-  "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+  "projection_digest": "sha256:ccbb2a2951163a356b9600cff15192ab972580d892d3d919a1d55e54cbe5f8a2",
   "projection_schema_version": "khaos-brain.card-projection.v1",
   "related_cards": [],
   "scope": "public",

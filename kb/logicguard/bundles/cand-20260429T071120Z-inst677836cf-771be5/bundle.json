@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:ca9d3bbfb60b4a9b8ad9f7df6775cfc6b07c35c467b485278f18296264ac6f88",
+  "bundle_digest": "sha256:f42c7cfff579e98f95f3a6b81a7b829a34cf24f07a6aa5b86e2d239afa68fcfd",
   "entry_id": "cand-20260429T071120Z-inst677836cf-771be5",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:a828d0cc55b94a01fa6a58d6a59e4eb72488cadbd6c833bfc784a924bc311d41",
-    "created_at": "2026-08-01T09:03:07.834906Z",
+    "created_at": "2026-08-01T12:30:22.214776Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -410,7 +410,7 @@
     "action": {
       "description": "Run the repository installer, then run the installer health check, after normal tests; also verify whether the changed prompt is an installed outer skill file or an internal repo-read prompt."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.92,
     "cross_index": [
@@ -479,7 +479,7 @@
       "alternatives": [],
       "expected_result": "Installed outer skills and automations are refreshed, internal repo-read prompts are verified in the repository, and the machine reports a healthy installed state."
     },
-    "projection_digest": "sha256:4a2482b88f0ecc562b7060e0b0223b4dc05d83ea35051e31b977934cbfa1de97",
+    "projection_digest": "sha256:306f654ed6278c5c5c61156fa9c19937f141f7c85b20c4e14303192b9393e119",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -506,6 +506,6 @@
       "guidance": "Do not treat a repository diff alone as applied local behavior. For this KB project,\nouter maintenance skills and automations are installed under the Codex home, while\ninternal prompts such as local-kb-retrieve are read from the repository by those\nskills. Report local synchronization only after checking both surfaces: install/check\nfor outer skills and direct repository verification for internal prompts."
     }
   },
-  "projection_digest": "sha256:4a2482b88f0ecc562b7060e0b0223b4dc05d83ea35051e31b977934cbfa1de97",
+  "projection_digest": "sha256:306f654ed6278c5c5c61156fa9c19937f141f7c85b20c4e14303192b9393e119",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

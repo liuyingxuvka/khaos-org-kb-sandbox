@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:2786ea9fd0709b82437530a242f0767005d0ae5968de456bece868a3a9fe61ed",
+  "bundle_digest": "sha256:547aa4aa953ae979f6c989a972a1799e41ec9c54a292c736aa2ce6d4a025b1ff",
   "entry_id": "auto-merge-smoke-20260424",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:6b5d1979bbc475a496528989d0017bdc346b1090e315088979a9993a1cb9e508",
-    "created_at": "2026-08-01T09:02:57.131033Z",
+    "created_at": "2026-08-01T12:30:16.100841Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -375,7 +375,7 @@
     "action": {
       "description": "Submit a low-risk candidate-only PR with the org-kb:auto-merge label."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.25,
     "cross_index": [],
@@ -416,7 +416,7 @@
     "predict": {
       "expected_result": "The organization KB check workflow passes and the cloud merge workflow can merge the PR."
     },
-    "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+    "projection_digest": "sha256:ccbb2a2951163a356b9600cff15192ab972580d892d3d919a1d55e54cbe5f8a2",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -436,6 +436,6 @@
       "guidance": "Use this candidate only as a sandbox smoke test for the organization KB automation path."
     }
   },
-  "projection_digest": "sha256:f8f03a4844abe3eb88e8093c459210101665abd1999039ac750652c9a98a3f9e",
+  "projection_digest": "sha256:ccbb2a2951163a356b9600cff15192ab972580d892d3d919a1d55e54cbe5f8a2",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

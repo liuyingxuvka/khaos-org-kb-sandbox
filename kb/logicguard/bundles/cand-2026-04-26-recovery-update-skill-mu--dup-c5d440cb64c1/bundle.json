@@ -3,10 +3,10 @@
     "authority_scope": "public",
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-b58589ee04b845b0ac82054abf94bf86efb4f43b163dae87402bacc459ecb6ad",
+    "logicguard_mesh_revision_id": "mesh-rev-546109c58554447e1cf6cb6c6b077a22316a084466130cfb62e5148719d9f039",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
     "logicguard_node_id": "claim-root",
-    "logicguard_revision_id": "rev-e18953bc8c9afc370d8973c7218ded12dc80f44814046a6eb8b0dd464561f0d0"
+    "logicguard_revision_id": "rev-d217ce1c64622ffd2a5ecb336e7540b204dbf114b23136f776dac0b7c3ba029d"
   },
   "builder_identity": {
     "bundle_schema": "khaos-brain.organization-logicguard-bundle.v1",
@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:f6b62004d3b9dde424ef31f9187c054d85cb046e1216f0a5f8545a33d024c210",
+  "bundle_digest": "sha256:19f43af8829850401bdc1561801b8ae88c4d70922b5329059686e4290e6dc1b5",
   "entry_id": "cand-2026-04-26-recovery-update-skill-mu--dup-c5d440cb64c1",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
-    "content_digest": "sha256:e282e4ebb5c25829c38abbbe235281486863e2abff410e9c1ced421848f7772e",
-    "created_at": "2026-08-01T09:02:59.135327Z",
+    "content_digest": "sha256:5c81652517d053b6de503b7755ae5e8d250eba23f7da7c446864d634da814b87",
+    "created_at": "2026-08-01T12:30:17.183632Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -37,8 +37,8 @@
     "provenance": [
       {
         "actor": "khaos-brain.organization-source-builder",
-        "content_hash": "sha256:0d994f473ff554510e9f7c8bad5c3c366d88e95620919b1618e0fd8f5a5cc89b",
-        "independence_group": "ind-a1d3428fbf9b4791c70ea6449454c8f730be3e029c769b01eccb87983b24053c",
+        "content_hash": "sha256:132e60d618fba201e5912491617904ebf9a3b3714fef9190fbd60e6aafa93423",
+        "independence_group": "ind-b9fcb7563090739eda3e355efcb38019415d599f5e3e5ee29a26de9c5d1e8f64",
         "origin_kind": "derived",
         "source_id": "khaos-brain:public:sleep-model-mesh",
         "source_reference": "local_kb.model_maintenance"
@@ -46,17 +46,17 @@
     ],
     "registry": [
       {
-        "content_digest": "sha256:9c0c0b187ff500ee319bb04073985c74f97eedf51a38971a4a957610fae94e0a",
+        "content_digest": "sha256:04bc6247381b6ed0ced3120cb4db4f7d00d0ad1ded38093230f2011de7091f98",
         "model_ref": {
           "model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
-          "revision": "rev-e18953bc8c9afc370d8973c7218ded12dc80f44814046a6eb8b0dd464561f0d0"
+          "revision": "rev-d217ce1c64622ffd2a5ecb336e7540b204dbf114b23136f776dac0b7c3ba029d"
         },
         "snapshot_artifact_schema": "researchguard.logic.model-snapshot.v1",
         "store_schema_version": "researchguard.logic.model-store.v1"
       }
     ],
-    "registry_digest": "sha256:332b30a6f484f4f6ffa663a7a46509804be9666f8cb56b97589fb7c1eee7ad0c",
-    "revision": "mesh-rev-b58589ee04b845b0ac82054abf94bf86efb4f43b163dae87402bacc459ecb6ad",
+    "registry_digest": "sha256:1423b02d45503e44eb71778e79fe530635ca97bb40a3ac78374514467bcd628b",
+    "revision": "mesh-rev-546109c58554447e1cf6cb6c6b077a22316a084466130cfb62e5148719d9f039",
     "shard_sets": [
       {
         "kind": "cross-adjacency-in",
@@ -64,7 +64,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:e5f0c94060d8d0cf016b33e969a7891a3316703f73c1314c6d63691c401e575d",
+            "digest": "sha256:906d611f4768097c2b882e8f1496fc1b07791691360eb505e4c36fbf7abd35c3",
             "kind": "cross-adjacency-in",
             "partition": "all",
             "record_count": 0
@@ -77,7 +77,7 @@
         "partitions": [
           {
             "byte_count": 396,
-            "digest": "sha256:2d50074045013168df46013c83a48965904a395647a553c777d546786fbfe49b",
+            "digest": "sha256:bb335897d911ac282b71c78bfd3be5b62fd4fe1839ca97bdee547f55725db280",
             "kind": "cross-adjacency-out",
             "partition": "all",
             "record_count": 0
@@ -90,7 +90,7 @@
         "partitions": [
           {
             "byte_count": 405,
-            "digest": "sha256:86ff9e304e144440aa0ca6f0e289fc45bc6d51f3788c539e4ba19b0a22687c17",
+            "digest": "sha256:0e2e944c35d2ee8d5d8135761a41af575bea388c1f5b7b6ddfca6f99b74fa23f",
             "kind": "evidence-contribution-by-key",
             "partition": "all",
             "record_count": 0
@@ -103,7 +103,7 @@
         "partitions": [
           {
             "byte_count": 406,
-            "digest": "sha256:4311d0f1cad7108e3030dce99765aab7aaf38d5dcf1fdc0400aa4fda3bf57399",
+            "digest": "sha256:99271f5e5cad254cb2a51d1f91d509fe501bd8140181e7f1a31582e1cbbb9873",
             "kind": "evidence-contribution-by-node",
             "partition": "all",
             "record_count": 0
@@ -116,7 +116,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:fe615a81f21449d30769786e9c182f6dd6b5daa7927a191c9b1c62c7ed7e1249",
+            "digest": "sha256:f1f0e9f2ddba6d35cec0f4291c5d05d371656ee3ed62a15d7bf3fc0037f3ef4e",
             "kind": "membership-forward",
             "partition": "all",
             "record_count": 0
@@ -129,7 +129,7 @@
         "partitions": [
           {
             "byte_count": 395,
-            "digest": "sha256:46ce369484c39b8a8124bd97e425ed47d54f8be227dc543a2bb081325ff4c4d3",
+            "digest": "sha256:7b3d4353e5f93bdb3f2a7884b8c1fa06c6c1de84ad3d739b1442dde59ed6d4e3",
             "kind": "membership-reverse",
             "partition": "all",
             "record_count": 0
@@ -142,7 +142,7 @@
         "partitions": [
           {
             "byte_count": 393,
-            "digest": "sha256:acfaabc032a554fb6d336d1848a6a73e665b002ca386e77bdc646acde5b97ab8",
+            "digest": "sha256:e008b704059d70cd284de4219105788de3784f76c805ecdcb928fd3e53f518be",
             "kind": "model-dependency",
             "partition": "all",
             "record_count": 0
@@ -155,7 +155,7 @@
         "partitions": [
           {
             "byte_count": 786,
-            "digest": "sha256:e1aad64eea4c2b5bc758c830c051e576154141b4de5ab4801a0edd4390402b10",
+            "digest": "sha256:a4126e0b265e64ec32de2f624588be83a248078273250176cc217b7e780edd18",
             "kind": "registry",
             "partition": "all",
             "record_count": 1
@@ -164,7 +164,7 @@
       }
     ]
   },
-  "mesh_digest": "sha256:e282e4ebb5c25829c38abbbe235281486863e2abff410e9c1ced421848f7772e",
+  "mesh_digest": "sha256:5c81652517d053b6de503b7755ae5e8d250eba23f7da7c446864d634da814b87",
   "model": {
     "acceptance": {
       "claim-root": {
@@ -285,11 +285,13 @@
         }
       },
       "id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
-      "legacy_content_digest": "0ab84ef89c1f44bcb1d3c7cdb1de6870ffa8fbe9f81cdd10f83a9bfeb2b47bb1",
+      "legacy_content_digest": "2771fbb082955813a889c3bab3593c502ef3e3382dc6c5136bbe32bae7d35455",
       "legacy_related_card_candidates": [
         "cand-2026-04-26-software-update-coordina",
         "cand-2026-04-28-model-first-stateful-kb-maintenance",
-        "cand-20260426T103923Z-inst677836cf-055bec"
+        "cand-20260426T103923Z-inst677836cf-055bec",
+        "cand-auto-system-knowledge-library-human-u-405e6a6a",
+        "cand-auto-system-knowledge-library-mainten-30e7358e"
       ],
       "open_role_gaps": [
         "evidence",
@@ -415,13 +417,13 @@
       }
     }
   },
-  "model_digest": "sha256:9c0c0b187ff500ee319bb04073985c74f97eedf51a38971a4a957610fae94e0a",
+  "model_digest": "sha256:04bc6247381b6ed0ced3120cb4db4f7d00d0ad1ded38093230f2011de7091f98",
   "organization_id": "sandbox",
   "projection": {
     "action": {
       "description": "Keep the update Skill limited to force-closing the Khaos Brain UI, preserving local state, fast-forwarding source code, and rerunning installer/check. Put version discovery, user intent checks, KB preflight, and scheduling in Architect or UI before invoking the Skill."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.82,
     "cross_index": [
@@ -456,7 +458,7 @@
     },
     "logicguard_block_id": "card-argument",
     "logicguard_mesh_id": "khaos-brain-public",
-    "logicguard_mesh_revision_id": "mesh-rev-b58589ee04b845b0ac82054abf94bf86efb4f43b163dae87402bacc459ecb6ad",
+    "logicguard_mesh_revision_id": "mesh-rev-546109c58554447e1cf6cb6c6b077a22316a084466130cfb62e5148719d9f039",
     "logicguard_model_id": "khaos-card-cand-2026-04-26-recovery-update-skill-mu-dup-c5d-6b40558b4099",
     "logicguard_node_id": "claim-root",
     "logicguard_open_role_gaps": [
@@ -466,7 +468,7 @@
       "opposition",
       "boundary"
     ],
-    "logicguard_revision_id": "rev-e18953bc8c9afc370d8973c7218ded12dc80f44814046a6eb8b0dd464561f0d0",
+    "logicguard_revision_id": "rev-d217ce1c64622ffd2a5ecb336e7540b204dbf114b23136f776dac0b7c3ba029d",
     "organization_cleanup": {
       "last_action_id": "accept-import-4af06e911375",
       "last_action_type": "accept-import",
@@ -498,12 +500,14 @@
       "alternatives": [],
       "expected_result": "The update path remains usable as a clean recovery channel and does not fail just because KB/UI/settings are unavailable."
     },
-    "projection_digest": "sha256:0a57b72e15943a57ed2026fb6a52c3d95d163956a3108ca9204a3470b0d3c4b1",
+    "projection_digest": "sha256:9543670da6b4c16691653b7ecc850efe39bd3ac3ce3c93492656b1b848866fdb",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [
       "cand-2026-04-26-software-update-coordina",
       "cand-2026-04-28-model-first-stateful-kb-maintenance",
-      "cand-20260426T103923Z-inst677836cf-055bec"
+      "cand-20260426T103923Z-inst677836cf-055bec",
+      "cand-auto-system-knowledge-library-human-u-405e6a6a",
+      "cand-auto-system-knowledge-library-mainten-30e7358e"
     ],
     "scope": "public",
     "source": [
@@ -528,6 +532,6 @@
       "guidance": "Do not make the update Skill depend on predictive KB reads, desktop settings reads, organization repository reads, or card retrieval. Architect may do those healthy-path checks before it explicitly calls the update Skill."
     }
   },
-  "projection_digest": "sha256:0a57b72e15943a57ed2026fb6a52c3d95d163956a3108ca9204a3470b0d3c4b1",
+  "projection_digest": "sha256:9543670da6b4c16691653b7ecc850efe39bd3ac3ce3c93492656b1b848866fdb",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

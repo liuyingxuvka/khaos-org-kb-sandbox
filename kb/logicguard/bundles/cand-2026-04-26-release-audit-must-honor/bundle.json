@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:752eea88c63a72330e32056c62d8de6fca20f6b780f793ec26d2019020abc486",
+  "bundle_digest": "sha256:88ed2760588c5d9fb23c47acbcf9a52bc3dfa25e8b5f74052b87c56bd0dc3b94",
   "entry_id": "cand-2026-04-26-release-audit-must-honor",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:7589a2250387f244b6928e5615a76e84baa27f0da4228e3e7d34ba6165e48e94",
-    "created_at": "2026-08-01T09:02:59.827736Z",
+    "created_at": "2026-08-01T12:30:17.703090Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -412,7 +412,7 @@
     "action": {
       "description": "Audit the public download contract before creating the release, build the promised asset when feasible, upload it to the GitHub Release, and include checksum or digest information in the release notes."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.74,
     "cross_index": [
@@ -482,7 +482,7 @@
       "alternatives": [],
       "expected_result": "The released source tag and the human-facing GitHub Release stay consistent; users following README download instructions receive the current binary instead of an older or missing asset."
     },
-    "projection_digest": "sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b",
+    "projection_digest": "sha256:14dbfce4680f94b628b96bf701d5a54b6c55be151c385de7c38a3f0380519ef1",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -510,6 +510,6 @@
       "guidance": "Do not stop at committing, tagging, and pushing source when public docs promise a release asset. Treat that promise as part of the release boundary, verify previous release asset state, build/check the binary, upload it, and confirm the remote asset digest."
     }
   },
-  "projection_digest": "sha256:371c9d6f285e42f0111dd067428ab32fea7982ed18270184a768c0b71a5b497b",
+  "projection_digest": "sha256:14dbfce4680f94b628b96bf701d5a54b6c55be151c385de7c38a3f0380519ef1",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }

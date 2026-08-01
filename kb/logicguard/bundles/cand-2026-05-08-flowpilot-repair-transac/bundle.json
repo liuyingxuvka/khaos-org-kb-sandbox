@@ -14,13 +14,13 @@
     "name": "khaos-brain.organization-source-builder",
     "version": 1
   },
-  "bundle_digest": "sha256:44a56c450d0679327ac7ad1047d4039f15824f584c3685f0df6f85967c27ce11",
+  "bundle_digest": "sha256:5c91e99347b49e2f15e3a00d5fc3f460f28c00c5ad4b97aab629e46eb274f799",
   "entry_id": "cand-2026-05-08-flowpilot-repair-transac",
-  "generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+  "generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
   "mesh": {
     "artifact_schema": "researchguard.logic.model-mesh-snapshot.v1",
     "content_digest": "sha256:09d54280e00dbae66197069efc7c8437bc41a1333948af7acbdd0f3c84dd73c5",
-    "created_at": "2026-08-01T09:03:05.224801Z",
+    "created_at": "2026-08-01T12:30:19.977007Z",
     "created_by": "khaos-brain.organization-source-builder",
     "cross_model_edges": [],
     "invalidation_baseline": null,
@@ -412,7 +412,7 @@
     "action": {
       "description": "Classify packet envelopes versus result envelopes by schema/completed_by_role rather than by result_body_path alone, finalize event_replay repair transactions on the actual successful rerun event including already-recorded events, and clear only the repair transaction's stale pending/action state while scoping material lane cleanup to material outcomes."
     },
-    "authority_generation_id": "org-source-e5f72a939fdbd839360f0fc3e1e5ab5a91ff12d9e133ac1be437aae389b166d3",
+    "authority_generation_id": "org-source-0a527f2a9033312cb9f27fbdd06c1765925bc0ebbede227ccb3e41ae8610c273",
     "authority_scope": "public",
     "confidence": 0.95,
     "cross_index": [],
@@ -479,7 +479,7 @@
       "alternatives": [],
       "expected_result": "Successful repair returns to the main flow without active_repair_transaction or stale repair pending_action; packet reissue envelopes and ledgers can expose explicit result_body_path without being mistaken for result envelopes."
     },
-    "projection_digest": "sha256:f338605499a37035c598a8870b4e4740df43250b67d88b3f469f48fca3a2e413",
+    "projection_digest": "sha256:0ff99c16b670f56f387ff609a09c5be21b724d95dc35b3b2b6eaeff619e72207",
     "projection_schema_version": "khaos-brain.card-projection.v1",
     "related_cards": [],
     "scope": "public",
@@ -510,6 +510,6 @@
       "guidance": "Add executable model and router runtime tests for role-name completed_by_agent_id blocker, event_replay success resume, packet_reissue result_body_path/write target, reviewer blocker/protocol blocker exits, and stale repair lane cleanup before committing."
     }
   },
-  "projection_digest": "sha256:f338605499a37035c598a8870b4e4740df43250b67d88b3f469f48fca3a2e413",
+  "projection_digest": "sha256:0ff99c16b670f56f387ff609a09c5be21b724d95dc35b3b2b6eaeff619e72207",
   "schema_version": "khaos-brain.organization-logicguard-bundle.v1"
 }
