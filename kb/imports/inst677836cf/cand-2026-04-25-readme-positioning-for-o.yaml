@@ -1,0 +1,82 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-04-25-readme-positioning-for-o-ddc00a2e3070
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-22c1f20427e50989f1008b1ad89cbc3c8f00bc36be523d9e1f0f1096736463d7
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-04-25-readme-positioning-for-o
+title: README positioning for organization KB should be agent-generic but host-honest
+type: heuristic
+scope: public
+domain_path:
+- repository
+- readme
+- presentation
+cross_index:
+- agent/memory/organization
+- github/publishing/screenshots
+related_cards: []
+tags:
+- readme
+- organization-mode
+- public-screenshots
+- agent-positioning
+trigger_keywords:
+- README organization mode screenshots Codex AI agent positioning
+if:
+  notes: When updating public README or release screenshots for Khaos Brain after
+    adding organization KB and Skill-sharing features.
+action:
+  description: Frame the product as an AI-agent experience layer while clearly stating
+    the current implementation is Codex-first; generate public screenshots from a
+    sanitized demo fixture rather than live local or private organization KB data.
+predict:
+  expected_result: The README remains broadly credible for non-Codex readers without
+    overstating support, and screenshots demonstrate organization capability without
+    leaking private cards or paths.
+  alternatives: []
+use:
+  guidance: For future public presentation updates, avoid saying the project is only
+    a Codex plugin. Say Codex is the first supported host and list the required host-agent
+    capabilities. Build screenshots from a disposable public-safe fixture, then inspect
+    for UI defects before publishing.
+confidence: 0.82
+source:
+- date: '2026-04-25'
+  origin: README organization-mode update 2026-04-25
+status: candidate
+updated_at: '2026-04-25'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 将产品表述为 AI 智能体体验层，同时明确当前实现以 Codex 为首个支持宿主；使用经过清理的演示数据生成公开截图，而不是使用真实本地或私有组织
+        KB 数据。
+    if:
+      notes: 当 Khaos Brain 新增组织 KB 和 Skill 共享功能后，需要更新公开 README 或发布截图时适用。
+    predict:
+      expected_result: README 对非 Codex 读者仍然可信而不过度承诺，截图能够展示组织能力，同时不泄露私有卡片或本地路径。
+    title: 组织 KB 的 README 定位应面向通用智能体，同时诚实说明当前宿主
+    use:
+      guidance: 未来更新公开展示时，不要把项目说成只属于 Codex 的插件。应说明 Codex 是第一个支持宿主，并列出宿主智能体需要具备的能力。截图应从一次性公开安全演示夹具生成，发布前再检查
+        UI 缺陷。
+projection_digest: sha256:ba15320269dfe52ca9a9e8b5b733bc5f6f7045ecf58ac27fda4ff443924c1473
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-25-readme-positioning-for-o.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: a29479a1117b49a2a193d69f468daf2e524edc5b6712049c7fc21c0a4dfc566a
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-25-readme-positioning-for-o
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

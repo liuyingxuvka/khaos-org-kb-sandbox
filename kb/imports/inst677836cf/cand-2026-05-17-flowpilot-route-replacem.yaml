@@ -1,0 +1,85 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-05-17-flowpilot-route-replacem-ac14657f7fbe
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-503397b2220f2f832030c12fa6b010e2b9a9d15baf9eb5d92669b4d90a391087
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-05-17-flowpilot-route-replacem
+title: FlowPilot route replacement must dispose old active packets
+type: heuristic
+scope: public
+domain_path:
+- engineering
+- flowguard
+- flowpilot
+- route-mutation
+cross_index:
+- repo-maintenance/pre-release-flowpilot
+related_cards: []
+tags:
+- flowpilot
+- flowguard
+- route-mutation
+- packet-ledger
+- privacy-preflight
+trigger_keywords:
+- FlowPilot route replacement;sibling_branch_replacement;route mutation;pre-release
+  maintenance;privacy scan
+if:
+  notes: When a FlowPilot route mutation supersedes or replaces a current node or
+    sibling branch and packet-ledger obligations may still point at the old node.
+action:
+  description: Record affected siblings and replay scope, supersede the old current-node
+    packet before PM recheck, invalidate stale evidence, and block final route-wide
+    ledger until same-scope replay completes.
+predict:
+  expected_result: The replacement branch becomes the only current obligation, stale
+    sibling proof is not reused, PM route recheck is not blocked by an old active
+    packet, and final closure waits for replay evidence.
+  alternatives: []
+use:
+  guidance: Model route mutation as topology plus obligation disposition. A repair
+    node added to the graph is insufficient if the active packet ledger still treats
+    the old node as current. Include maintenance logs in privacy scans because they
+    can carry local paths.
+confidence: 0.86
+source:
+- date: '2026-05-17'
+  origin: FlowPilot 2026-05-16 pre-release repair/privacy maintenance
+status: candidate
+updated_at: '2026-05-19'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 记录受影响 sibling 和 replay 作用域，在 PM recheck 前 supersede 旧 current-node
+        packet，使陈旧证据失效，并阻塞最终 route-wide ledger，直到同作用域 replay 完成。
+    if:
+      notes: 当 FlowPilot route mutation 取代或替换当前节点或 sibling 分支，而 packet-ledger 义务仍可能指向旧节点时适用。
+    predict:
+      expected_result: 替换分支成为唯一当前义务，陈旧 sibling proof 不会被复用，PM route recheck 不会被旧活跃
+        packet 阻塞，最终关闭会等待 replay 证据。
+    title: FlowPilot route 替换必须处置旧活跃 packet
+    use:
+      guidance: 把 route mutation 建模为拓扑加义务处置。只向图中添加修复节点还不够，如果 active packet ledger
+        仍把旧节点视为当前节点。隐私扫描要包含维护日志，因为它们可能带有本地路径。
+projection_digest: sha256:d8c1d1c51a30a12b510bd2e22486d5692e4728fc653d3e46824a8ad00cabd8ae
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-17-flowpilot-route-replacem.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: ea2c277f1258eb9c5bb41e7edded72bdc226347e4a1cfeecad9884c85c965bd1
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-17-flowpilot-route-replacem
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

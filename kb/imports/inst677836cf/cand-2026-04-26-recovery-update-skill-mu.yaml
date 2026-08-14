@@ -1,0 +1,80 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-04-26-recovery-update-skill-mu-d3a85974cc37
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-deb5bfb1a7082bd86dfeb34d00f0670638728528aaf15d7c4ddaf2c20e291c28
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-04-26-recovery-update-skill-mu
+title: Recovery update Skill must stay independent from KB and UI
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- update
+cross_index:
+- system/knowledge-library/organization
+- system/knowledge-library/maintenance
+related_cards: []
+tags:
+- update-skill
+- recovery
+- architect
+trigger_keywords:
+- software update skill; recovery update; auto update
+if:
+  notes: When defining or invoking the Khaos Brain software update Skill itself, especially
+    for recovery paths where local KB, UI, settings, or organization cache may be
+    broken.
+action:
+  description: Keep the update Skill limited to force-closing the Khaos Brain UI,
+    preserving local state, fast-forwarding source code, and rerunning installer/check.
+    Put version discovery, user intent checks, KB preflight, and scheduling in Architect
+    or UI before invoking the Skill.
+predict:
+  expected_result: The update path remains usable as a clean recovery channel and
+    does not fail just because KB/UI/settings are unavailable.
+  alternatives: []
+use:
+  guidance: Do not make the update Skill depend on predictive KB reads, desktop settings
+    reads, organization repository reads, or card retrieval. Architect may do those
+    healthy-path checks before it explicitly calls the update Skill.
+confidence: 0.82
+source:
+- date: '2026-04-26'
+  origin: 'postflight: created khaos-brain-update repo-managed Skill'
+status: candidate
+updated_at: '2026-05-05'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。
+    if:
+      notes: 当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。
+    predict:
+      expected_result: 后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。
+    title: 系统 / 知识库 / 更新 的候选经验
+    use:
+      guidance: 把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文
+        canonical 字段和来源事件复核。
+projection_digest: sha256:d51abd953e002c72dff762e66fe56d924efc09e892edfd4268481a30d58b65a3
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-26-recovery-update-skill-mu.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: d11c23b92afb4419b1eeca22451eca6aa6a6401c462ff98859bbbac7ea998a4a
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-26-recovery-update-skill-mu
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

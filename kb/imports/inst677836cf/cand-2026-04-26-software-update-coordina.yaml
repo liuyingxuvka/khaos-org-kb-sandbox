@@ -1,0 +1,82 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-04-26-software-update-coordina-4c5438d0692d
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-a01acdcfe9fd0a3a152b3c37d720068cf0f0efd82e68effc59bc9ed374c592df
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-04-26-software-update-coordina
+title: Software update coordination should be state-file mediated
+type: heuristic
+scope: public
+domain_path:
+- system
+- knowledge-library
+- update
+cross_index:
+- system/knowledge-library/organization
+- system/knowledge-library/maintenance
+related_cards: []
+tags:
+- software-update
+- ui-state
+- architect
+- skills
+trigger_keywords:
+- update capsule; prepared update; architect update gate; UI updating block
+if:
+  notes: When adding Khaos Brain software update UX or automation, especially where
+    the desktop UI, Architect automation, and update Skill need to cooperate without
+    making the recovery update path depend on the UI.
+action:
+  description: Use a small ignored .local update-state file as the handoff. Let the
+    UI show current/available/prepared/upgrading state and toggle the user's prepared
+    request. Let Architect check remote version and UI-process presence, and invoke
+    the recovery update Skill only when the user prepared the update and the UI is
+    closed.
+predict:
+  expected_result: The update flow is visible and reversible for the user, but actual
+    software replacement stays quiet, scheduled, and recoverable.
+  alternatives: []
+use:
+  guidance: Do not let the UI perform the update directly. Do not let Architect upgrade
+    while a desktop UI process is running. While status is upgrading, launchers should
+    refuse to open the UI and show a short updating message.
+confidence: 0.86
+source:
+- date: '2026-04-26'
+  origin: 'postflight: implemented Khaos Brain UI/Architect update gate'
+status: candidate
+updated_at: '2026-05-05'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 处理「系统 / 知识库 / 更新」相关任务时，先参考来源观察中的修正路径，并保持候选状态直到后续维护复核。
+    if:
+      notes: 当历史观察指向「系统 / 知识库 / 更新」且该卡仍处于候选阶段时适用。此中文文本只用于显示；英文 canonical 字段和来源观察仍是后续提升、合并或拆分的审查依据。
+    predict:
+      expected_result: 后续相似任务更容易从「系统 / 知识库 / 更新」找到可复用方向，但在成为 trusted 规则前仍需要复核证据、边界和路线质量。
+    title: 系统 / 知识库 / 更新 的候选经验
+    use:
+      guidance: 把此卡作为「系统 / 知识库 / 更新」的中文显示层和候选检索入口使用；不要把它当作 trusted 规则。提升、合并、拆分或重写前，应回到英文
+        canonical 字段和来源事件复核。
+projection_digest: sha256:f0928f7c555f73bb234fd994b5733418d9879d186bce5bf791d55bb9bd4dd573
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-04-26-software-update-coordina.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: 013b30b5cec19feb4f5001fbdfc453a9f92fc5a64ca97393e18df3d4921691bf
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-04-26-software-update-coordina
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

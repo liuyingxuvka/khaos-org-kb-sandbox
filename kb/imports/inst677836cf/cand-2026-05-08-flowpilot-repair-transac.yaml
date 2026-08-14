@@ -1,0 +1,87 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-05-08-flowpilot-repair-transac-8a0185c29dab
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-03b923a184b412cda7fe7e3e9339de7e60ea0f3b5839cceb122bb929b5f95710
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-05-08-flowpilot-repair-transac
+title: FlowPilot repair transactions need schema-based packet/result classification
+type: heuristic
+scope: public
+domain_path:
+- projects
+- flowpilot
+- control-plane
+cross_index: []
+related_cards: []
+tags:
+- flowpilot
+- router
+- repair-transaction
+- packet-runtime
+trigger_keywords:
+- FlowPilot repair transaction
+- event_replay
+- result_body_path
+- packet envelope
+- stale pending_action
+if:
+  notes: When FlowPilot router or packet runtime changes expose result_body_path on
+    packet envelopes or finalize repair transaction success paths.
+action:
+  description: Classify packet envelopes versus result envelopes by schema/completed_by_role
+    rather than by result_body_path alone, finalize event_replay repair transactions
+    on the actual successful rerun event including already-recorded events, and clear
+    only the repair transaction's stale pending/action state while scoping material
+    lane cleanup to material outcomes.
+predict:
+  expected_result: Successful repair returns to the main flow without active_repair_transaction
+    or stale repair pending_action; packet reissue envelopes and ledgers can expose
+    explicit result_body_path without being mistaken for result envelopes.
+  alternatives: []
+use:
+  guidance: Add executable model and router runtime tests for role-name completed_by_agent_id
+    blocker, event_replay success resume, packet_reissue result_body_path/write target,
+    reviewer blocker/protocol blocker exits, and stale repair lane cleanup before
+    committing.
+confidence: 0.92
+source:
+- date: '2026-05-08'
+  origin: FlowPilot repair transaction recovery fix, commit 6e99104
+status: candidate
+updated_at: '2026-05-10'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 用 schema 和 completed_by_role 区分页包信封与结果信封，而不是只依据 result_body_path；在实际成功重跑事件上最终化
+        event_replay 修复事务，包括已记录事件；只清理该修复事务的陈旧 pending/action 状态，并把物料通道清理限制在物料结果范围内。
+    if:
+      notes: 当 FlowPilot 路由器或包运行时变更在包信封上暴露 result_body_path，或最终化修复事务成功路径时适用。
+    predict:
+      expected_result: 成功修复会回到主流程，不留下 active_repair_transaction 或陈旧修复 pending_action；包重发信封和账本可以显式暴露
+        result_body_path，而不会被误判为结果信封。
+    title: FlowPilot 修复事务需要基于 schema 区分页包和结果
+    use:
+      guidance: 在提交前，为 role-name completed_by_agent_id 阻塞、event_replay 成功恢复、packet_reissue
+        的 result_body_path/写入目标、reviewer blocker/protocol blocker 退出，以及陈旧修复通道清理，添加可执行模型和路由器运行时测试。
+projection_digest: sha256:91f5eb33520dca4ed8111020c6e4be704bf1268ad192c83e6c467f9cccd260a6
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-08-flowpilot-repair-transac.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: 1ab08f4f85ed9ed904496c1063ad6d33cdc32e65c30111fb84e659a48570ef57
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-08-flowpilot-repair-transac
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate

@@ -1,0 +1,77 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-ab7d05d699ee1bf3430dd39b7d1b8581
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-05-02-flowpilot-watchdog-super-ce32a0f358c9
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-109cf8aa9a183028c2f5941e0eace369dcd4e53a78c479a28c4498b43dc89ad7
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-c1bf72bb7057c828d54371eb18015eb081cdba957c7acc2827b699a6ffd02e29
+id: cand-2026-05-02-flowpilot-watchdog-super
+title: FlowPilot watchdog supervisor runbook
+type: heuristic
+scope: public
+domain_path: []
+cross_index: []
+related_cards: []
+tags:
+- flowpilot
+- watchdog
+- supervisor
+trigger_keywords:
+- global watchdog supervisor
+- heartbeat stale
+- automation reset
+if:
+  notes: Need to revalidate FlowPilot heartbeat staleness from local .flowpilot state
+    without mutating routes.
+action:
+  description: 'Run: python scripts/flowpilot_global_supervisor.py --write-healthy-event
+    --json'
+predict:
+  expected_result: Emits per-project decision reset_required/no_reset_required and
+    writes supervisor evidence under .flowpilot/watchdog and CODEX_HOME/flowpilot/watchdog.
+  alternatives: []
+use:
+  guidance: 'Prefer the script over hand-editing watchdog JSON. If reset_required=true,
+    use the Codex app automation UI to PAUSE then ACTIVATE the route heartbeat automation;
+    a reset is not recovery proof until a newer heartbeat file appears. Note: this
+    harness may not expose an automation_update tool (tool_search(''automation_update'')
+    can return none).'
+confidence: 0.62
+source:
+- date: '2026-05-02'
+  origin: FlowGuardProjectAutopilot_20260430 supervisor run 2026-05-02
+status: candidate
+updated_at: '2026-05-03'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+i18n:
+  zh-CN:
+    action:
+      description: 运行 python scripts/flowpilot_global_supervisor.py --write-healthy-event
+        --json。
+    if:
+      notes: 需要从本地 .flowpilot 状态重新验证 FlowPilot 心跳陈旧度且不改动路线时适用。
+    predict:
+      expected_result: 输出每个项目的 reset_required 或 no_reset_required 决策，并在 .flowpilot/watchdog
+        与 CODEX_HOME/flowpilot/watchdog 下写入主管证据。
+    title: FlowPilot 看护主管运行手册
+    use:
+      guidance: 优先使用脚本而不是手工编辑看护 JSON。若 reset_required 为 true，用 Codex 应用自动化 UI 暂停再激活心跳自动化；只有出现更新的心跳文件，才算恢复已证明。
+projection_digest: sha256:d23fc2643a3bae7f4a5c67ba5a0c084eba83b4da2cc98b6f785d2d1db44e8ed3
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-05-02-flowpilot-watchdog-super.yaml
+  created_at: '2026-07-15T01:26:08Z'
+  content_hash: a11bb042278f5e42c05d048fcdb3a6166cfab546d457371ac155a84b2f79c29d
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-05-02-flowpilot-watchdog-super
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
