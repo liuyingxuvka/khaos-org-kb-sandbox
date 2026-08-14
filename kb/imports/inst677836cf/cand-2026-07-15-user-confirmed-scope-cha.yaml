@@ -1,0 +1,73 @@
+projection_schema_version: khaos-brain.card-projection.v1
+authority_generation_id: generation-2f87262cb581369dd3818f7ead25646d
+authority_scope: candidates
+logicguard_model_id: khaos-card-cand-2026-07-15-user-confirmed-scope-cha-4db0705e823d
+logicguard_node_id: claim-root
+logicguard_block_id: card-argument
+logicguard_revision_id: rev-be1b38cab23209aec5eeda7833c1cec54d9f7cdfa78f54f31539181a3e272b2c
+logicguard_mesh_id: khaos-brain-candidates
+logicguard_mesh_revision_id: mesh-rev-951b34b2e41e34f122fc3d8ab7066141f7bc764a403f852b0978d88b3865854f
+id: cand-2026-07-15-user-confirmed-scope-cha
+title: User-confirmed scope changes stale downstream portfolio evidence
+type: heuristic
+scope: public
+domain_path:
+- skill-maintenance
+- portfolio-authority
+cross_index:
+- SkillGuard
+- FlowGuard
+- OpenSpec
+related_cards: []
+tags:
+- portfolio
+- scope
+- lifecycle
+- authority
+- freshness
+trigger_keywords:
+- user-confirmed scope
+- portfolio merge
+- superseded skill
+- stale registry
+if:
+  notes: A reviewed scope manifest is the declared authority and a user changes active,
+    retired, superseded, or excluded membership.
+action:
+  description: Create a new scope revision, validate its hash and lifecycle, and leave
+    registry, impact receipts, frozen plans, and other downstream evidence untouched
+    so their old scope binding fails closed.
+predict:
+  expected_result: The new boundary is authoritative while every old downstream success
+    is visibly stale and can be rebuilt only by its single execution owner.
+  alternatives: []
+use:
+  guidance: First trace whether the named file is an authority input or a runtime
+    receipt. For skill merges, keep the replacement active, retire old skills with
+    an explicit superseded-by link and zero installation/router authority, preserve
+    unrelated exclusions, then verify installed and router absence read-only. Never
+    edit downstream receipt hashes or statuses to manufacture freshness.
+confidence: 0.98
+source:
+- date: '2026-07-15'
+  origin: SkillGuard portfolio-scope lifecycle repair
+status: candidate
+updated_at: '2026-07-15'
+logicguard_open_role_gaps:
+- evidence
+- warrant
+- assumption
+- opposition
+- boundary
+projection_digest: sha256:8ce944927d6ec7849a7c0431cd15526ff1c0a3c77b838cc1a8fe19b7f9b075b2
+organization_proposal:
+  organization_id: sandbox
+  source_path: kb\candidates\cand-2026-07-15-user-confirmed-scope-cha.yaml
+  created_at: '2026-07-15T17:25:54Z'
+  content_hash: ab5e27227b2c445cc888ac4bee054a03cab24db613d7a4e0f76cc1c8942dc10c
+  proposal_kind: new-card
+  adoption_state: ''
+  source_entry_id: cand-2026-07-15-user-confirmed-scope-cha
+  source_commit: ''
+  source_repo: ''
+  original_status: candidate
